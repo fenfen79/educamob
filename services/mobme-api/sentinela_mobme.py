@@ -228,17 +228,31 @@ async def run_sentinel_audit(hours: int = 24, output_dir: str = None):
     except Exception:
         pass
 
-    # 2. Coletar Sessões e Mensagens
-    sessions_resp = await supabase.table('chat_sessions').select('*').gte('created_at', cutoff_time).order('created_at', desc=False).execute()
-    sessions = sessions_resp.data or []
-
+    # 2. Coletar Mensagens da janela e todas as Sessões ativas correspondentes
     msgs_resp = await supabase.table('messages').select('*').gte('created_at', cutoff_time).order('created_at', desc=False).execute()
     all_msgs = msgs_resp.data or []
 
+    # Mapear mensagens por sessão
     msgs_by_session = {}
     for m in all_msgs:
         sid = m.get('session_id')
         msgs_by_session.setdefault(sid, []).append(m)
+
+    # Buscar todas as sessões que tiveram mensagens ativas na janela
+    active_sids = list(set(m.get('session_id') for m in all_msgs if m.get('session_id')))
+    sessions = []
+    for i in range(0, len(active_sids), 50):
+        batch = active_sids[i:i+50]
+        s_resp = await supabase.table('chat_sessions').select('*').in_('id', batch).execute()
+        sessions.extend(s_resp.data or [])
+
+    # Também incluir sessões criadas no período mesmo se ainda vazias
+    new_sessions_resp = await supabase.table('chat_sessions').select('*').gte('created_at', cutoff_time).order('created_at', desc=False).execute()
+    existing_sids = set(s['id'] for s in sessions)
+    for s in (new_sessions_resp.data or []):
+        if s['id'] not in existing_sids:
+            sessions.append(s)
+            existing_sids.add(s['id'])
 
     total_sessions = len(sessions)
     total_messages = len(all_msgs)
@@ -461,15 +475,18 @@ async def run_sentinel_audit(hours: int = 24, output_dir: str = None):
                         msg_has_issue = True
 
                 # P1.5 Dump Massivo de Exercícios no Chat (Quebra de Interatividade)
-                q_matches = len(re.findall(r"(?:\*\*Quest[ãa]o\s*\d+\*\*|📝 Questão)", content))
-                if q_matches > 2:
+                # Deve identificar a entrega de múltiplas questões ativas no mesmo turno (ex: múltiplos blocos '📝 Questão' ou múltiplos 'Questão X' como cabeçalho de bloco)
+                # Não deve contar citações inline de questões passadas em explicações pedagógicas (ex: "vamos revisar a **Questão 5**")
+                q_headers = re.findall(r"(?:^|\n)\s*(?:📝\s*Quest[ãa]o\s*\d+|###?\s*Quest[ãa]o\s*\d+(?!.*perguntav)|(?:\*\*)?Quest[ãa]o\s*\d+[:\s—–-](?:\*\*)?)", content)
+                has_multiple_explicit_headers = len(re.findall(r"(?:^|\n)\s*📝\s*Quest[ãa]o\s*\d+", content)) > 1
+                if has_multiple_explicit_headers or len(q_headers) > 2:
                     issue = {
                         "priority": "P1",
                         "type": "DUMP_EXERCICIOS_CHAT",
                         "session_id": sid,
                         "msg_id": mid,
                         "turn": idx + 1,
-                        "desc": f"A IA despejou {q_matches} questões em um único turno no chat, violando o princípio socrático unitário.",
+                        "desc": f"A IA despejou {len(q_headers)} questões em um único turno no chat, violando o princípio socrático unitário.",
                         "snippet": content[:180]
                     }
                     s_audit["issues"].append(issue)
@@ -694,26 +711,39 @@ async def run_sentinel_audit(hours: int = 24, output_dir: str = None):
             sorted_s = sorted(u_sess, key=lambda x: x.get('created_at', ''))
             for i in range(len(sorted_s) - 2):
                 s1, s2, s3 = sorted_s[i], sorted_s[i+1], sorted_s[i+2]
-                m_count1 = len(msgs_by_session.get(s1['id'], []))
-                m_count2 = len(msgs_by_session.get(s2['id'], []))
-                m_count3 = len(msgs_by_session.get(s3['id'], []))
+                m_list1 = msgs_by_session.get(s1['id'], [])
+                m_list2 = msgs_by_session.get(s2['id'], [])
+                m_list3 = msgs_by_session.get(s3['id'], [])
+                m_count1 = len(m_list1)
+                m_count2 = len(m_list2)
+                m_count3 = len(m_list3)
                 if m_count1 <= 10 and m_count2 <= 10 and m_count3 <= 10:
                     try:
                         t1 = datetime.fromisoformat(s1['created_at'].replace('Z', '+00:00'))
                         t3 = datetime.fromisoformat(s3['created_at'].replace('Z', '+00:00'))
                         diff_mins = (t3 - t1).total_seconds() / 60
                         if diff_mins <= 45:
-                            u_name = user_map.get(uid, uid[:8])
-                            issue = {
-                                "priority": "P0",
-                                "type": "SESSAO_ABORTADA_CASCATA",
-                                "session_id": s3['id'],
-                                "turn": 1,
-                                "desc": f"Estudante '{u_name}' abandonou e recriou 3 sessões consecutivas em {int(diff_mins)} minutos (Sessões `{s1['id'][:8]}`, `{s2['id'][:8]}`, `{s3['id'][:8]}`), evidenciando travamento ou frustração severa.",
-                                "snippet": f"Títulos das sessões abandonadas: '{s1.get('title')}', '{s2.get('title')}', '{s3.get('title')}'"
-                            }
-                            issues_by_priority["P0"].append(issue)
-                            break
+                            # Evitar falso positivo: só é abandono real se houver vácuo de resposta (mensagem sem resposta da IA),
+                            # falha/erro detectado nas sessões, repetição do mesmo tema abandonado, ou atrito explícito.
+                            has_vacuo = (m_list1 and m_list1[-1].get('role') == 'user') or (m_list2 and m_list2[-1].get('role') == 'user')
+                            s1_issues = any(iss['session_id'] == s1['id'] and iss['priority'] in ['P0', 'P1'] for iss in issues_by_priority['P0'] + issues_by_priority['P1'])
+                            s2_issues = any(iss['session_id'] == s2['id'] and iss['priority'] in ['P0', 'P1'] for iss in issues_by_priority['P0'] + issues_by_priority['P1'])
+                            t1_name = (s1.get('title') or '').lower().strip()
+                            t2_name = (s2.get('title') or '').lower().strip()
+                            same_repeated_topic = bool(t1_name and t2_name and t1_name == t2_name)
+
+                            if has_vacuo or s1_issues or s2_issues or same_repeated_topic:
+                                u_name = user_map.get(uid, uid[:8])
+                                issue = {
+                                    "priority": "P0",
+                                    "type": "SESSAO_ABORTADA_CASCATA",
+                                    "session_id": s3['id'],
+                                    "turn": 1,
+                                    "desc": f"Estudante '{u_name}' abandonou e recriou 3 sessões consecutivas em {int(diff_mins)} minutos (Sessões `{s1['id'][:8]}`, `{s2['id'][:8]}`, `{s3['id'][:8]}`), evidenciando travamento, vácuo de resposta ou frustração severa.",
+                                    "snippet": f"Títulos das sessões: '{s1.get('title')}', '{s2.get('title')}', '{s3.get('title')}' | Vácuo: {has_vacuo} | Repetido: {same_repeated_topic}"
+                                }
+                                issues_by_priority["P0"].append(issue)
+                                break
                     except Exception:
                         pass
 

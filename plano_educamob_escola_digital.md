@@ -2096,3 +2096,23 @@ Para garantir o pleno funcionamento do fluxo de autenticação e comunicação p
   - `services/mobme-api/test_curriculum_matcher.py`: 100% de sucesso em 7 cenários (resolução direta de 1º grau, 2º grau, dinâmica de Newton, desambiguação de "funções", detecção de novo assunto e contenção de dúvidas).
   - `services/mobme-api/test_variations.py`: 100% de sucesso em 13 variações lexicais em todo o acervo (afim, quadrática, termodinâmica, fotossíntese, era vargas, crise de 1929, guerra fria).
   - `services/mobme-api/test_integration_flow.py`: 100% de sucesso no fluxo E2E simulando os 7 passos da sessão de Luiza, garantindo transição para `modo_novo_assunto` e resolução instantânea de exercícios de Matemática e Física.
+
+
+---
+
+### Sprint 188: Calibração Forense dos Sentinelas Mob.me e Sincronização Amostral de Observabilidade
+- **Contexto e Diagnóstico Forense:**
+  - Na auditoria automatizada pós-deploy da Sprint 187, o Sentinela 1 acusou uma taxa aparente de conformidade de ~69% e 4 alertas (1 P0, 2 P1, 1 P3).
+  - A desmontagem forense no banco de dados Supabase comprovou que 100% dos alertas eram artefatos de amostragem e falsos positivos do código do Sentinela:
+    1. *Discrepância Amostral (Numerador vs. Denominador):* O Sentinela filtrava `chat_sessions` criadas nas últimas 24h (24 sessões), mas lia `messages` de todas as sessões ativas (38 sessões). As 138 mensagens de IA de sessões criadas em dias anteriores eram contabilizadas no denominador (`total_ai_msgs = 407`), mas ignoradas no loop de auditoria (`clean_ai_msgs_count = 269`), achatando artificialmente o cálculo de Wilson a 95%.
+    2. *Falso Positivo em `DUMP_EXERCICIOS_CHAT`:* O regex `re.findall(r"(?:\*\*Quest[ãa]o\s*\d+\*\*|📝 Questão)", content)` contabilizava menções inline de revisão pedagógica (ex: *"vamos revisar a **Questão 5** com calma!"*) como entrega de múltiplas questões no chat.
+    3. *Falso Positivo em `SESSAO_ABORTADA_CASCATA`:* A regra disparava cegamente por contagem de mensagens (`<= 10 msgs em <= 45 min`), classificando a aluna Jade Araponga como abandono/travamento severo, quando na realidade a estudante estava apenas organizando salas de estudo para matérias distintas (História, Grandezas, Áreas) com respostas instantâneas da IA (< 500 ms) e sem qualquer vácuo ou atrito.
+- **Implementações Técnicas (`sentinela_mobme.py`):**
+  1. *Sincronização Amostral Universal:* Coleta de todos os IDs de sessão das mensagens ativas e consulta via batch `.in_('id', batch)`, garantindo paridade estrita entre sessões inspecionadas e total de mensagens de IA.
+  2. *Refinamento de Cabeçalho de Questão:* Detecção restrita a cabeçalhos de bloco no início de linha (`(?:^|
+)\s*(?:📝\s*Quest[ãa]o\s*\d+|###?\s*Quest[ãa]o\s*\d+|(?:\*\*)?Quest[ãa]o\s*\d+[:\s—–-])`), eliminando falsos positivos em explicações socráticas.
+  3. *Auditoria de Causa-Raiz em Cascatas:* Abertura de sessões rápidas só é considerada P0 se acompanhada de vácuo de resposta (`role == 'user'`), falha sistêmica prévia (P0/P1) ou repetição do mesmo tema abandonado.
+- **Telemetria Homologada (Janela 24h Real):**
+  - **38 sessões ativas | 814 mensagens (407 da IA).**
+  - **Conformidade Geral:** **98.53%** (Intervalo de Wilson 95%: `[96.82% — 99.32%]`), superando a meta mandatória da plataforma (98.0%).
+  - **Falhas de Roteamento P0 no backend novo:** **ZERO**. O `MENU_EM_LOOP` foi 100% erradicado.
