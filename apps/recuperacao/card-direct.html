@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Card Operação Aprovação 1080x1080</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 1080px;
+      height: 1080px;
+      overflow: hidden;
+      background: #f8fafc;
+      font-family: 'Inter', -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card-container {
+      width: 1080px;
+      height: 1080px;
+      padding: 64px 68px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      background: radial-gradient(circle at 85% 15%, rgba(255, 107, 0, 0.12) 0%, transparent 50%),
+                  radial-gradient(circle at 10% 90%, rgba(255, 107, 0, 0.05) 0%, transparent 40%),
+                  #f8fafc;
+      border: 3px solid #e2e8f0;
+    }
+
+    /* Ambient glow elements */
+    .glow-circle {
+      position: absolute;
+      width: 450px;
+      height: 450px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 107, 0, 0.14) 0%, transparent 70%);
+      top: -100px;
+      right: 50px;
+      filter: blur(60px);
+      pointer-events: none;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .logo-img {
+      height: 56px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: linear-gradient(135deg, #ff6b00 0%, #e65100 100%);
+      color: #ffffff;
+      padding: 0.6rem 1.4rem;
+      border-radius: 9999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.92rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 20px rgba(255, 107, 0, 0.42);
+      border: 1.5px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 0 10px #ffffff;
+    }
+
+    /* Hero Text */
+    .hero {
+      z-index: 2;
+      margin-top: 4px;
+    }
+
+    .hero-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 3.45rem;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -1.4px;
+      color: #0f172a;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero-title .brand-orange {
+      color: #ff6b00;
+      display: inline-block;
+    }
+
+    .hero-subtitle {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      color: #ea580c;
+      letter-spacing: -0.3px;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-desc {
+      font-size: 1.22rem;
+      color: #475569;
+      line-height: 1.45;
+      max-width: 920px;
+    }
+
+    /* 4 Pillars Grid */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      z-index: 2;
+    }
+
+    .card-item {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 18px;
+      padding: 1.35rem 1.45rem;
+      position: relative;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .card-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 18px;
+      bottom: 18px;
+      width: 4.5px;
+      background: #ff6b00;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .tag-row {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .card-tag {
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #c2410c;
+      background: #fff7ed;
+      border: 1px solid #ffedd5;
+      padding: 0.2rem 0.6rem;
+      border-radius: 9999px;
+    }
+
+    .card-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.2px;
+    }
+
+    .card-desc {
+      font-size: 0.95rem;
+      color: #475569;
+      line-height: 1.38;
+    }
+
+    /* Manifesto Box */
+    .manifesto {
+      background: #fff7ed;
+      border: 1.5px solid #fed7aa;
+      border-radius: 18px;
+      padding: 1.2rem 1.6rem;
+      z-index: 2;
+    }
+
+    .manifesto-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #c2410c;
+      margin-bottom: 0.25rem;
+    }
+
+    .manifesto-body {
+      font-size: 0.98rem;
+      color: #475569;
+      line-height: 1.38;
+    }
+
+    /* Bottom CTA & Info */
+    .footer {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 2;
+    }
+
+    .cta-bar {
+      background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+      color: #ffffff;
+      padding: 1.25rem 2rem;
+      border-radius: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 6px 24px rgba(22, 163, 74, 0.38);
+    }
+
+    .cta-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cta-tagline {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #bbf7d0;
+      margin-bottom: 2px;
+    }
+
+    .cta-text {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .cta-phone-badge {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.22);
+      padding: 0.45rem 1.15rem;
+      border-radius: 14px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      letter-spacing: -0.2px;
+    }
+
+    .info-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1rem;
+      color: #64748b;
+      padding: 0 8px;
+    }
+
+    .info-address {
+      font-weight: 500;
+    }
+
+    .info-domain {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      color: #ff6b00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card-container">
+    <div class="glow-circle"></div>
+
+    <!-- Header -->
+    <div class="header">
+      <img src="assets/logo-educamob.png" alt="Educamob" class="logo-img">
+      <div class="badge">
+        <span class="pulse-dot"></span>
+        Operação Aprovação 2026
+      </div>
+    </div>
+
+    <!-- Hero Headline -->
+    <div class="hero">
+      <h1 class="hero-title">
+        Seu filho(a) aprovado<br>
+        <span class="brand-orange">na Recuperação.</span>
+      </h1>
+      <p class="hero-subtitle">
+        A tranquilidade da sua família de volta.
+      </p>
+      <p class="hero-desc">
+        Acompanhamento estruturado em Salvador para superar as defasagens escolares com acolhimento, diagnóstico cirúrgico e foco no resultado.
+      </p>
+    </div>
+
+    <!-- 4 Pilares -->
+    <div class="grid">
+      <div class="card-item">
+        <div class="tag-row">
+          <span class="card-tag">Diagnóstico</span>
+        </div>
+        <h3 class="card-title">Raio-X no Boletim</h3>
+        <p class="card-desc">Mapeamento preciso na 1ª aula para atuar nas reais defasagens.</p>
+      </div>
+
+      <div class="card-item">
+        <div class="tag-row">
+          <span class="card-tag">Carga Horária</span>
+        </div>
+        <h3 class="card-title">Aulas Semanais por Matéria</h3>
+        <p class="card-desc">4 aulas/sem no Fundamental e 6 aulas/sem no Médio.</p>
+      </div>
+
+      <div class="card-item">
+        <div class="tag-row">
+          <span class="card-tag">Completude</span>
+        </div>
+        <h3 class="card-title">Presencial + Mob.me</h3>
+        <p class="card-desc">Sala no Shopping Ateliê Place + tutor IA para estudar em casa 24h.</p>
+      </div>
+
+      <div class="card-item">
+        <div class="tag-row">
+          <span class="card-tag">Comprovado</span>
+        </div>
+        <h3 class="card-title">100% de Aprovados</h3>
+        <p class="card-desc">Mais de 500 aprovações nos últimos 5 anos nas escolas de Salvador.</p>
+      </div>
+    </div>
+
+    <!-- Manifesto Box -->
+    <div class="manifesto">
+      <div class="manifesto-title">"Escute com carinho. Você NÃO falhou."</div>
+      <div class="manifesto-body">A Recuperação não é castigo: é a oportunidade de sanar lacunas com o método correto e preservar a paz na sua casa.</div>
+    </div>
+
+    <!-- Footer CTA -->
+    <div class="footer">
+      <div class="cta-bar">
+        <div class="cta-left">
+          <span class="cta-tagline">Plantão de Recuperação 2026</span>
+          <span class="cta-text">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/></svg>
+            Falar com a Coordenação no WhatsApp
+          </span>
+        </div>
+        <div class="cta-phone-badge">
+          (71) 98838-1139
+        </div>
+      </div>
+
+      <div class="info-bar">
+        <span class="info-address">Shopping Ateliê Place, Pituba, Salvador - BA • Vagas Limitadas</span>
+        <span class="info-domain">recuperacao.educamob.com.br</span>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

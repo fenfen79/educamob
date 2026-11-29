@@ -1,0 +1,792 @@
+---
+série: "Ensino Médio"
+disciplina: "Língua Portuguesa"
+objeto_de_conhecimento: "O Romance de 30 e o Regionalismo Crítico (Graciliano Ramos, Jorge Amado, Rachel de Queiroz e José Lins do Rego)"
+ebook_fonte: "em-lp-c53-obj1-romance-de-30-graciliano-jorge-amado-rachel.md"
+habilidades: "EM13LP46, EM13LP48, EM13LP49, EM13LP52"
+total_exercicios: 60
+distribuicao:
+  basico: 20
+  intermediario: 20
+  dificil: 20
+---
+
+# Exercícios: O Romance de 30 e o Regionalismo Crítico do Nordeste
+
+## Nível Básico (Questões 1-20)
+
+<!-- id: q01 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**1.** O Romance de 30 consagrou-se no Modernismo brasileiro por inaugurar a vertente do regionalismo crítico, caracterizada por:
+
+a) Denunciar com realismo documental as contradições sociais, a opressão fundiária e a miséria humana do sertão e dos canaviais.
+b) Retratar as paisagens rurais como paraísos idílicos povoados por pastores bucólicos que cantavam cantigas medievais.
+c) Celebrar os barões cafeeiros do Sudeste como heróis abnegados que distribuíam terras aos imigrantes europeus.
+d) Compor narrativas sentimentais focadas exclusivamente nos bailes de gala da alta aristocracia imperial.
+e) Exaltar o desenvolvimento científico das grandes capitais através de relatórios de engenharia sanitária.
+
+**Gabarito:** A
+**Resolução:** O Romance de 30 rompeu com o pitoresco romântico para desmistificar o mundo rural, expondo a violência do coronelismo e o abandono dos retirantes e operários da terra.
+
+<!-- id: q02 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**2.** A obra 'O Quinze' (1930), que abriu com brilhantismo a prosa da Geração de 30, foi escrita pela jovem cearense:
+
+a) Cecília Meireles.
+b) Rachel de Queiroz.
+c) Clarice Lispector.
+d) Maria Firmina dos Reis.
+e) Adélia Prado.
+
+**Gabarito:** B
+**Resolução:** Rachel de Queiroz projetou-se aos dezenove anos com 'O Quinze', romance inaugural do ciclo de 30 que retrata o flagelo da grande seca de 1915 no Ceará.
+
+<!-- id: q03 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**3.** No romance 'Vidas Secas' (1938), de Graciliano Ramos, a família de retirantes que foge da estiagem é liderada pelo vaqueiro:
+
+a) Chico Bento.
+b) Paulo Honório.
+c) Fabiano.
+d) Pedro Bala.
+e) Mestre José Amaro.
+
+**Gabarito:** C
+**Resolução:** Fabiano é o protagonista de 'Vidas Secas', acompanhado de sua mulher Sinhá Vitória, dois filhos pequenos e a leal cachorra Baleia.
+
+<!-- id: q04 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**4.** Uma das características mais marcantes da construção estética de 'Vidas Secas' é a inversão de papéis humanos e animais que se expressa em:
+
+a) A transformação mágica de camponeses em seres angelicais dotados de asas reluzentes.
+b) A vitória pacífica dos retirantes contra as tropas federais por meio de sermões religiosos.
+c) O enriquecimento repentino da família graças à descoberta de pepitas de ouro no rio seco.
+d) A zoomorfização do vaqueiro Fabiano e a comovente humanização dos sentimentos da cachorra Baleia.
+e) O desaparecimento voluntário dos sertanejos nas cavernas profundas da floresta amazônica.
+
+**Gabarito:** D
+**Resolução:** Enquanto Fabiano é rebaixado à condição de bicho pela falta de fala e pela opressão social, a cachorra Baleia pensa, sonha e demonstra compaixão humana.
+
+<!-- id: q05 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**5.** No romance 'São Bernardo' (1934), o narrador-personagem Paulo Honório personifica a seguinte postura social:
+
+a) O idealismo abolicionista de um bacharel que renuncia à sua fazenda para fundar colônias agrícolas.
+b) A resignação religiosa de um monge capuchinho que dedica seus dias à oração na capela local.
+c) A defesa apaixonada das reformas sindicais operárias nas linhas de montagem industriais.
+d) A fuga sonhadora de um poeta lírico que viaja pelo mundo colecionando tecidos orientais.
+e) A obsessão capitalista pela posse de terras que coisifica os seres humanos e destrói o casamento com Madalena.
+
+**Gabarito:** E
+**Resolução:** Paulo Honório enxerga a vida exclusivamente pela lógica do lucro e do domínio; ao tentar tratar a esposa Madalena como propriedade, leva-a ao suicídio e termina na mais amarga solidão.
+
+<!-- id: q06 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**6.** Em 'Memórias do Cárcere' (1953), Graciliano Ramos registra com sobriedade testemunhal o seguinte fato de sua biografia:
+
+a) Sua participação armada como oficial de artilharia durante os confrontos da Guerra do Paraguai.
+b) Sua prisão arbitrária pelo governo de Getúlio Vargas em 1936 e o confinamento nos porões de navios e presídios.
+c) Sua fuga espetacular para a Europa a bordo de um submarino clandestino durante a Primeira Guerra.
+d) Sua eleição vitoriosa para o cargo de governador de Alagoas com apoio dos coronéis do sertão.
+e) Sua atuação como capelão militar na catequese de indígenas da bacia do Alto Xingu.
+
+**Gabarito:** B
+**Resolução:** 'Memórias do Cárcere' narra os meses em que Graciliano esteve preso sem acusação formal pelo regime varguista, convivendo com o horror carcerário e com outros perseguidos políticos.
+
+<!-- id: q07 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**7.** No romance 'Capitães da Areia' (1937), de Jorge Amado, o refúgio comunitário dos meninos em situação de rua de Salvador é:
+
+a) O porão luxuoso da mansão de um comendador de escravos.
+b) Uma biblioteca pública desativada no centro histórico.
+c) Um velho trapiche abandonado nas praias da cidade.
+d) O reformatório juvenil administrado pela polícia militar.
+e) Uma carruagem de trem que circulava na ferrovia suburbana.
+
+**Gabarito:** C
+**Resolução:** Os Capitães da Areia habitam um trapiche abandonado nas areias da praia, onde constroem laços fraternos de solidariedade para sobreviver à miséria e à perseguição policial.
+
+<!-- id: q08 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**8.** O líder dos meninos no romance 'Capitães da Areia', que ao final da narrativa ingressa na militância sindical operária, é:
+
+a) Chico Bento.
+b) Fabiano.
+c) Paulo Honório.
+d) Pedro Bala.
+e) Ricardo Coração dos Outros.
+
+**Gabarito:** D
+**Resolução:** Pedro Bala lidera o bando do trapiche e, ao amadurecer, canaliza sua revolta contra as injustiças sociais ingressando na luta operária revolucionária como militante da liberdade.
+
+<!-- id: q09 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**9.** No ciclo do cacau de Jorge Amado, o romance clássico que retrata a guerra sangrenta pela posse das terras de Ilhéus é:
+
+a) 'Vidas Secas'.
+b) 'O Quinze'.
+c) 'Fogo Morto'.
+d) 'São Bernardo'.
+e) 'Terras do Sem-Fim'.
+
+**Gabarito:** E
+**Resolução:** 'Terras do Sem-Fim' (1943) narra a epopeia dramática e violenta da disputa pela mata virgem do Sequeiro Grande entre os coronéis Horácio da Silveira e Sinhô Badaró.
+
+<!-- id: q10 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**10.** Em 'O Quinze', a narrativa acompanha dois núcleos fundamentais que se entrelaçam durante a grande seca:
+
+a) O drama dos retirantes chefiados por Chico Bento e o romance problemático entre a professora Conceição e seu primo Vicente.
+b) A revolta dos marinheiros da esquadra de guerra e as disputas diplomáticas entre diplomatas europeus.
+c) A saga de garimpeiros clandestinos no sertão de Goiás e as conspirações monarquistas na corte.
+d) A travessia de imigrantes alemães no porto de Santos e a fundação de fábricas de tecidos finos.
+e) A peregrinação religiosa de eremitas nas montanhas do Tibete e o estudo de templos budistas.
+
+**Gabarito:** A
+**Resolução:** Rachel de Queiroz une o sofrimento cruel da migração sertaneja na estrada à análise psicológica e afetiva de Conceição, mulher independente que desafia os costumes da época.
+
+<!-- id: q11 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**11.** Em 'O Quinze', os retirantes que chegam esfarrapados a Fortaleza são confinados pelas autoridades públicas em:
+
+a) Hotéis de luxo mantidos pela caridade das famílias ricas da aristocracia litorânea.
+b) Navios mercantes fretados pelo governo britânico para transporte de operários para a Europa.
+c) 'Campos de concentração' cercados por arame farpado e sentinelas armadas no bairro do Alagadiço.
+d) Fazendas estatais modelo com moradia de alvenaria e assistência médica universal gratuita.
+e) Mosteiros católicos de portas abertas onde todos recebiam terras agricultáveis imediatamente.
+
+**Gabarito:** C
+**Resolução:** Rachel registra o episódio histórico vergonhoso dos campos de concentração criados em Fortaleza para isolar as massas flageladas pela seca e mantê-las longe da vista dos ricos.
+
+<!-- id: q12 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**12.** A protagonista Conceição, de 'O Quinze', destaca-se como marco pioneiro na literatura brasileira por:
+
+a) Defender a prisão imediata de todos os operários grevistas das indústrias da capital cearense.
+b) Dedicar-se exclusivamente ao bordado de tecidos e à obediência cega aos chefes políticos locais.
+c) Renunciar à leitura de livros socialistas e feministas para se casar por conveniência financeira.
+d) Afirmar sua autonomia intelectual e recusar o casamento convencional que exigiria submissão patriarcal.
+e) Fundar uma ordem armada de voluntárias para expulsar retirantes das praias de Fortaleza.
+
+**Gabarito:** D
+**Resolução:** Conceição é uma mulher emancipada, professora e leitora crítica, que cuida dos desvalidos da seca e recusa abdicar de sua liberdade mental ao lado do conservador primo Vicente.
+
+<!-- id: q13 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**13.** O romancista paraibano José Lins do Rego celebrizou-se na literatura nacional por compor o ciclo de obras sobre:
+
+a) O ciclo da mineração de prata e esmeraldas nas galerias subterrâneas de Ouro Preto.
+b) O ciclo da exploração da borracha amazônica nas matas profundas do território do Acre.
+c) O ciclo do café nos casarões da Avenida Paulista durante as reformas de Pereira Passos.
+d) O ciclo da navegação baleeira nas águas geladas da costa de Santa Catarina.
+e) O Ciclo da Cana-de-Açúcar e a decadência dos engenhos banguês na Zona da Mata nordestina.
+
+**Gabarito:** E
+**Resolução:** José Lins do Rego retratou a agonia do mundo patriarcal dos velhos engenhos de açúcar perante o avanço impessoal das usinas industriais modernas ('Menino de Engenho', 'Fogo Morto').
+
+<!-- id: q14 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**14.** A obra-prima definitiva de José Lins do Rego, publicada em 1943 e estruturada ao redor de três personagens trágicos, intitula-se:
+
+a) 'Fogo Morto'.
+b) 'Vidas Secas'.
+c) 'Terras do Sem-Fim'.
+d) 'Capitães da Areia'.
+e) 'O Quinze'.
+
+**Gabarito:** A
+**Resolução:** 'Fogo Morto' constrói um magistral painel da ruína do patriarcalismo canavieiro na Paraíba através das trajetórias de Mestre José Amaro, Coronel Lula de Holanda e Capitão Vitorino.
+
+<!-- id: q15 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**15.** Em 'Fogo Morto', a expressão 'fogo morto' alude metaforicamente a:
+
+a) O incêndio acidental que destruiu a capela barroca da paróquia de Santa Fé durante a noite.
+b) A chaminé do engenho que parou de moer cana e de deitar fumaça, marcando a falência do senhor de terras.
+c) O calor sufocante das queimadas florestais provocadas por madeireiros estrangeiros no sertão.
+d) A revolta armada de marinheiros que bombardearam as caldeiras a vapor dos navios da armada.
+e) O fim da temporada de festas juninas nos arraiais populares da comarca de Pilar.
+
+**Gabarito:** B
+**Resolução:** O engenho que vira 'fogo morto' é aquele cujas fornalhas se apagaram pela ruína econômica, simbolizando a morte histórica da aristocracia rural açucareira.
+
+<!-- id: q16 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**16.** No romance 'Fogo Morto', o personagem Capitão Vitorino Carneiro da Cunha ('Papa-Rabo') destaca-se como:
+
+a) O delegado sanguinário responsável pela prisão e tortura de todos os lavradores sem-terra da várzea.
+b) O proprietário bilionário que comprou todas as usinas de açúcar do estado da Paraíba à vista.
+c) Um soldado desertor que roubou as joias da sacristia da igreja matriz para fugir para a capital.
+d) Uma figura nobre e empobrecida, zombada como louca, mas a única com coragem ética para desafiar a tirania dos coronéis.
+e) Um pregador religioso fanático que anunciava o apocalipse cósmico para o final do ano corrente.
+
+**Gabarito:** D
+**Resolução:** Vitorino é o 'Dom Quixote do Nordeste': montado em seu cavalo manco e esfarrapado, tem a grandeza moral de levantar a voz contra delegados corruptos em defesa dos injustiçados.
+
+<!-- id: q17 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**17.** A linguagem empregada por Graciliano Ramos em seus romances é consagrada na literatura por seu traço de:
+
+a) Prolixidade barroca cheia de metáforas ornatórias e trocadilhos bíblicos medievais.
+b) Uso obrigatório de redondilhas em prosa poética para imitar cantigas pastoris lusitanas.
+c) Preciosismos acadêmicos com abuso de mesóclises raras e arcaísmos latinos eruditos.
+d) Incorporação desordenada de gírias modernas em língua estrangeira em todos os parágrafos.
+e) Secura verbal, eliminação cirúrgica de adjetivos supérfluos e precisão contundente das palavras.
+
+**Gabarito:** E
+**Resolução:** Graciliano praticou a 'estética da secura': frases curtas, enxutas e desprovidas de sentimentalismo oco, onde cada vocábulo carrega o peso exato e doloroso da realidade.
+
+<!-- id: q18 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**18.** Em 'Vidas Secas', a relação de Fabiano com o fazendeiro patrão demonstra que o vaqueiro é explorado principalmente através de:
+
+a) Contas fraudulentas no papel que Fabiano não consegue conferir por desconhecer a matemática e a escrita formal.
+b) Descontos salariais compulsórios para financiar viagens de lazer dos capatazes à Europa.
+c) Obrigatoriedade de comprar joias de ouro importadas para presentear os juízes da comarca.
+d) Multas abusivas aplicadas pelo governo federal sobre a exportação de couros bovinos tratados.
+e) Desapropriação armada de seus cavalos de raça registrados no cartório de títulos e documentos.
+
+**Gabarito:** A
+**Resolução:** A ignorância da escrita desarma Fabiano: o patrão branco põe 'um traço no papel' e inventa dívidas, forçando o vaqueiro a abaixar a cabeça e se conformar com a extorsão.
+
+<!-- id: q19 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**19.** A queima pública de exemplares de 'Capitães da Areia' e de outros livros de Jorge Amado em 1937 decorreu de:
+
+a) Uma revolta de livreiros comerciais que exigiam a devolução do dinheiro pago pelas edições impressas.
+b) A perseguição ideológica e censura implacável imposta pela ditadura do Estado Novo contra obras de teor social e revolucionário.
+c) A acusação de que o autor havia copiado integralmente romances de cavalaria da Idade Média ibérica.
+d) Um decreto municipal sanitário que determinava a destruição de papéis contaminados por febre tifóide.
+e) O repúdio de sindicatos de estivadores que não admitiam a presença de crianças nas praias de Salvador.
+
+**Gabarito:** B
+**Resolução:** Com o golpe do Estado Novo em 1937, o governo de Vargas queimou centenas de exemplares de 'Capitães da Areia' em praça pública em Salvador, tachando o livro de ameaça à ordem social.
+
+<!-- id: q20 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: basico | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**20.** A principal diferença entre a ficção do Romance de 30 e os romances naturalistas do final do século XIX reside no fato de que em 30:
+
+a) Os autores defendiam a superioridade das leis da hereditariedade física sobre as escolhas morais dos indivíduos.
+b) As narrativas abandonaram os problemas sociais para retratar unicamente dilemas místicos e teológicos da corte.
+c) As personagens não são tratadas como aberrações biológicas determinadas pelo instinto animal, mas como seres com dignidade e consciência social.
+d) Os protagonistas conquistavam o enriquecimento fácil através de casamentos arranjados com fidalgos portugueses.
+e) A natureza foi descrita como um paraíso mágico onde os trabalhadores rurais viviam em perfeita harmonia divina.
+
+**Gabarito:** C
+**Resolução:** O Romance de 30 superou a frieza do Naturalismo: o sofrimento de Fabiano, Chico Bento e Pedro Bala decorre da injustiça política e fundiária, e não de taras genéticas incuráveis.
+
+## Nível Intermediário (Questões 21-40)
+
+<!-- id: q21 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**21.** A estrutura de 'Vidas Secas' como narrativa desmontável (treze capítulos que operam de modo quase autônomo) reflete estilisticamente:
+
+a) A fragmentação da própria existência dos retirantes, cujos dias se repetem em ciclos desconexos de fuga e sobrevivência.
+b) A incapacidade de Graciliano Ramos de planejar romances longos com enredos lineares convencionais.
+c) A exigência dos jornais diários que compravam contos semanais sem se importar com a continuidade temática.
+d) A cópia deliberada de fábulas pastoris orientais traduzidas por viajantes da corte imperial inglesa.
+e) O desejo de agradar aos censores do Estado Novo para evitar a apreensão das matrizes tipográficas da obra.
+
+**Gabarito:** A
+**Resolução:** Cada capítulo é um quadro fechado da itinerância sertaneja; a descontinuidade narrativa traduz a falta de perspectiva histórica e a vida partida da família de Fabiano.
+
+<!-- id: q22 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**22.** No capítulo 'Cadeia', de 'Vidas Secas', a prisão de Fabiano pelo Soldado Amarelo evidencia que:
+
+a) O vaqueiro fora detido por liderar uma facção armada de cangaceiros procurada pela justiça em três províncias.
+b) O aparelho estatal e suas forças repressivas operavam como agentes arbitrários de intimidação e desumanização do homem pobre.
+c) A polícia agia estritamente dentro da legalidade para proteger o patrimônio público contra furtos de animais.
+d) O confronto resultou de desavenças comerciais sobre a venda de terras registradas na comarca metropolitana.
+e) O soldado agiu em legítima defesa após ter sido desarmado e ferido gravemente por uma foice de colheita.
+
+**Gabarito:** B
+**Resolução:** Fabiano é preso simplesmente por ter encarado a autoridade fardada e hesitado em um jogo; a arbitrariedade do Soldado Amarelo simboliza a violência impune do Estado contra o sertanejo desarmado.
+
+<!-- id: q23 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**23.** O desfecho incerto de 'Vidas Secas' ('E a cidade grande os engoliria...') afasta o romance de ilusões ufanistas porque:
+
+a) Garante que Fabiano e Sinhá Vitória se tornarão proprietários industriais prósperos no centro da capital paulista.
+b) Comprova que o êxodo sertanejo foi solucionado com sucesso pela criação de vilas agrícolas estatais na serra.
+c) Sugere que a migração para o Sul apenas substituirá a servidão do latifúndio rural pela marginalização nas favelas urbanas.
+d) Mostra que a família encontrou refúgio imediato em mansões burguesas que lhes garantiram pensões vitalícias.
+e) Afirma o triunfo definitivo dos trabalhadores sobre todas as dificuldades materiais por meio da fé religiosa.
+
+**Gabarito:** C
+**Resolução:** Graciliano não oferece saídas mágicas: a cidade grande não é a terra prometida de fartura; é a nova engrenagem que explorará os corpos dos retirantes nas periferias metropolitanas.
+
+<!-- id: q24 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**24.** Em 'São Bernardo', a incapacidade de Paulo Honório em compreender os sentimentos de Madalena decorre do fato de que:
+
+a) Madalena pertencia a uma quadrilha de falsificadores de moeda que tentava usurpar a fazenda da família.
+b) O casal compartilhava a mesma obsessão fanática por ritos litúrgicos que exigiam o silêncio perpétuo no lar.
+c) Paulo Honório desejava abandonar as terras para se dedicar aos estudos da botânica na Amazônia Ocidental.
+d) Ele foi deformado pela lógica capitalista predatória e tenta enquadrar a subjetividade humana nos moldes de contratos contábeis.
+e) A esposa recusava-se a aprender a ler e escrever para manter-se na ignorância sobre os negócios agrícolas.
+
+**Gabarito:** D
+**Resolução:** Paulo Honório comprou tudo na vida: terras, bois, juízes e capatazes. Quando se casa com Madalena, espera que ela funcione como mais um bem de sua fazenda; sua lucidez moral o desespera e o enlouquece de ciúmes.
+
+<!-- id: q25 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**25.** A representação da infância marginalizada em 'Capitães da Areia' desafia a moral conservadora da época porque:
+
+a) Afirma que os meninos de rua nasceram naturalmente desprovidos de sentimentos humanos de amizade ou compaixão.
+b) Defende a ampliação dos castigos físicos no reformatório como única técnica pedagógica eficaz de correção moral.
+c) Comprova que as crianças praticavam roubos com o objetivo premeditado de comprar ingressos para espetáculos de ópera.
+d) Sustenta que as famílias nobres de Salvador deveriam deportar os órfãos para trabalhos em minas de carvão no Sul.
+e) Mostra que a delinquência dos menores é consequência direta do abandono familiar, da fome e da negligência do Estado burguês.
+
+**Gabarito:** E
+**Resolução:** Jorge Amado expõe a raiz social do problema: ninguém nasce bandido; as crianças do trapiche furtam para comer e sobrevivem como podem em uma cidade que lhes fechou todas as portas legítimas.
+
+<!-- id: q26 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**26.** A presença das entidades e rituais do Candomblé na ficção de Jorge Amado (como em 'Capitães da Areia') exerce a função de:
+
+a) Demonstrar a superioridade das leis eclesiásticas do catolicismo romano sobre quaisquer cultos populares de rua.
+b) Valorizar a sabedoria ancestral e a rede de acolhimento e resistência espiritual das populações negras de Salvador.
+c) Ridicularizar as práticas tradicionais afro-brasileiras como heresias perigosas que deveriam ser banidas pela polícia.
+d) Comprovar que as divindades das religiões de matriz africana eram criações fictícias inventadas por viajantes europeus.
+e) Desestimular a organização política dos trabalhadores estivadores através da pregação do conformismo passivo.
+
+**Gabarito:** B
+**Resolução:** O candomblé em Jorge Amado é força viva de identidade e abrigo: Iemanjá é a mãe protetora dos desvalidos, e Ogum guia a coragem das lutas populares contra a prepotência dos poderosos.
+
+<!-- id: q27 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**27.** A cena da morte da criança que come raiz de mandioca-brava em 'O Quinze', de Rachel de Queiroz, sintetiza no romance:
+
+a) O sucesso de campanhas de vacinação infantil organizadas pela diretoria de higiene pública de Fortaleza.
+b) A imprudência de pais abastados que permitiam que seus herdeiros brincassem nas matas sem supervisão de amas.
+c) A extrema violência biológica imposta pela fome aos retirantes durante a travessia das estradas secas.
+d) A descoberta de novas espécies vegetais comestíveis para abastecer os mercados atacadistas da comarca.
+e) O castigo divino enviado à família por ter abandonado as práticas piedosas da paróquia sertaneja.
+
+**Gabarito:** C
+**Resolução:** O episódio é de uma crueza cortante: a fome extrema obriga a criança a comer a raiz venenosa por puro desespero biológico, revelando o martírio sem filtro a que a seca submetia os flagelados.
+
+<!-- id: q28 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**28.** Em 'O Quinze', o distanciamento afetivo final entre Conceição e seu primo Vicente apoia-se em:
+
+a) A recusa de Vicente em aceitar que uma mulher de sua família soubesse ler e escrever tratados de matemática.
+b) A traição financeira de Conceição que vendeu clandestinamente o gado da fazenda da avó para comerciantes ingleses.
+c) A expulsão de Vicente da comarca pelo comissário de polícia em virtude de dívidas de jogo contraídas na capital.
+d) A incompatibilidade de projetos de vida: Conceição preza sua autonomia intelectual e crítica, enquanto Vicente é apegado ao tradicionalismo patriarcal da terra.
+e) A decisão de ambos de ingressarem simultaneamente em ordens monásticas de clausura no interior do Ceará.
+
+**Gabarito:** D
+**Resolução:** O desencontro não é melodramático: Conceição compreende que casar-se com Vicente significaria ser engolida pela rotina provinciana e pelo papel submisso da esposa de fazendeiro, optando por sua soberania interior.
+
+<!-- id: q29 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**29.** A postura do senhor de engenho Coronel Lula de Holanda em 'Fogo Morto' representa sociologicamente:
+
+a) O triunfo inovador de fazendeiros que implantaram turbinas elétricas modernas nas caldeiras banguês.
+b) A solidariedade entre patrões e trabalhadores que dividiam igualmente os lucros das colheitas no final da safra.
+c) O compromisso cívico de homens de negócios que financiaram a construção de hospitais públicos na Paraíba.
+d) A liderança operária combativa que organizou as primeiras ligas camponesas contra o latifúndio monocultor.
+e) A agonia e a ruína da aristocracia rural tradicional do açúcar que se recusou a modernizar seus métodos produtivos.
+
+**Gabarito:** E
+**Resolução:** Lula de Holanda é a caricatura amarga da decadência: doente, fanático e orgulhoso de títulos mortos, assiste passivamente à falência do Engenho Santa Fé enquanto as usinas modernas dominam a região.
+
+<!-- id: q30 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**30.** O drama pessoal do seleiro Mestre José Amaro em 'Fogo Morto' reflete a contradição social do artesão que:
+
+a) Orgulha-se de não se dobrar perante os poderosos, mas reproduz a violência e o autoritarismo dentro de seu próprio lar.
+b) Enriquece rapidamente com a fabricação industrial de arreios e compra as terras de todos os coronéis da várzea.
+c) Lidera greves pacíficas de sapateiros para exigir aposentadoria estatal na comarca do Pilar.
+d) Abandona sua oficina para se dedicar exclusivamente à pintura sacra nas paredes da capela local.
+e) Converte-se em conselheiro diplomático dos governadores republicanos durante as revoltas de quartéis.
+
+**Gabarito:** A
+**Resolução:** José Amaro tem a dignidade de quem não lambe as botas dos coronéis, mas seu rancor de classe vira veneno doméstico: massacra psicologicamente a mulher e a filha Sinhá, terminando na mais trágica desolação.
+
+<!-- id: q31 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**31.** Em 'Terras do Sem-Fim', a disputa armada pela posse da mata do Sequeiro Grande demonstra que:
+
+a) O cultivo das lavouras no sul da Bahia seguiu estritamente as determinações das leis trabalhistas democráticas.
+b) A ocupação das terras férteis realizou-se pacificamente por meio de doações filantrópicas da cúria metropolitana.
+c) A riqueza da economia do cacau foi erguida sobre a violência sangrenta do latifúndio, a grilagem e a impunidade dos coronéis.
+d) Os posseiros pobres foram indenizados com vultosas quantias em dinheiro pagas pelos bancos estrangeiros.
+e) O governo federal interveio militarmente para desarmar os jagunços e distribuir terras aos pequenos camponeses.
+
+**Gabarito:** C
+**Resolução:** Jorge Amado expõe a gênese do poder coronelista no Sul da Bahia: o sangue dos posseiros e o trabuco dos jagunços adubaram a terra da qual brotaram a opulência dos palacetes de Ilhéus.
+
+<!-- id: q32 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**32.** No capítulo 'O Menino Mais Velho', de 'Vidas Secas', a curiosidade da criança sobre o significado da palavra 'inferno' revela:
+
+a) A erudição teológica precoce da criança que debatia tratados filosóficos com o vigário da paróquia.
+b) A intenção premeditada da mãe de matricular o filho em seminários eclesiásticos da capital federal.
+c) O medo de que a fazenda fosse atacada por espíritos malignos anunciados pelas profecias populares.
+d) A carência de mediação cultural e educacional no ambiente do sertão, onde a linguagem formal é território inacessível.
+e) O sucesso de programas governamentais de alfabetização infantil nas áreas rurais do Nordeste.
+
+**Gabarito:** D
+**Resolução:** A criança ouve a palavra 'inferno' e quer saber o que é; a mãe Sinhá Vitória, ignorante e ocupada na lida bruta, responde com um cascudo, mostrando que a miséria priva o sertanejo até da curiosidade da infância.
+
+<!-- id: q33 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**33.** A morte da cachorra Baleia em 'Vidas Secas' ganha dimensão de tragédia cósmica porque:
+
+a) A cadela era um cão pastor premiado importado da Europa para vigiar os rebanhos da comarca.
+b) A família pretendia vender o animal para proprietários de circos que excursionavam pela capital.
+c) O sacrifício foi ordenado formalmente pelo juiz de paz em virtude de queixas de vizinhos fazendeiros.
+d) Fabiano cometeu o ato com frieza sádica para demonstrar coragem e força física aos filhos.
+e) O animal era o elo afetivo mais puro e luminoso da família, sacrificado pelo dono em um ato doloroso de desespero.
+
+**Gabarito:** E
+**Resolução:** Baleia era como uma filha para Sinhá Vitória e a amiga dos meninos; Fabiano atira nela com o coração sangrando de culpa, temendo a hidrofobia. O delírio da cadela morrendo é o ápice da compaixão graciliânica.
+
+<!-- id: q34 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**34.** A adaptação cinematográfica de 'Vidas Secas' (1963), dirigida por Nelson Pereira dos Santos, consolidou na cultura nacional:
+
+a) A 'Estética da Fome' do Cinema Novo, filmando com luz natural estourada e realismo cru as feridas do subdesenvolvimento.
+b) O cinema de aventuras fantasiosas nos moldes das superproduções coloridas dos estúdios norte-americanos.
+c) A criação de documentários turísticos para promover a venda de imóveis rurais a investidores estrangeiros.
+d) A substituição dos atores profissionais por desenhos animados cômicos destinados ao público infantil.
+e) O elogio à modernização das fazendas e à harmonia pacífica entre vaqueiros e grandes latifundiários.
+
+**Gabarito:** A
+**Resolução:** O filme de Nelson Pereira dos Santos levou a prosa despojada de Graciliano para a tela grande: sem maquiagem, sob o sol implacável da caatinga, inaugurando a linguagem visceral do Cinema Novo.
+
+<!-- id: q35 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**35.** A personagem Dora, que ingressa no grupo dos 'Capitães da Areia', exerce sobre os meninos uma influência de:
+
+a) Incentivo à violência armada para planejar assassinatos de membros da congregação católica local.
+b) Afeto maternal, ternura humana e dignidade, preenchendo a carência emocional que a orfandade lhes impusera.
+c) Espionagem a serviço do reformatório policial para entregar o esconderijo do trapiche às autoridades.
+d) Tentativa de desviar os recursos obtidos pelo bando para comprar roupas de gala em lojas do centro.
+e) Pregação de que todos os órfãos deveriam abandonar a cidade de Salvador para trabalhar no garimpo.
+
+**Gabarito:** B
+**Resolução:** Dora traz a delicadeza e a ternura para o trapiche: ela cuida dos doentes, limpa os ferimentos e se torna a mãe e a irmã dos meninos abandonados, sendo respeitada como sagrada por todo o bando.
+
+<!-- id: q36 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**36.** Em 'Fogo Morto', a atitude de Capitão Vitorino perante o sargento da polícia na feira do Pilar comprova que:
+
+a) Os militares exerciam suas funções com moderação exemplar e respeito irrestrito aos direitos individuais.
+b) A população local apoiava unanimemente as ordens de prisão sumária sem julgamento na feira pública.
+c) Vitorino desejava impressionar as senhoras ricas da comarca para obter empréstimos bancários a juros baixos.
+d) A dignidade cidadã e a coragem ética de defender um fraco não dependem de armas, riqueza material ou aprovação social.
+e) Os coronéis da várzea haviam autorizado expressamente o seleiro a desarmar os destacamentos da capital.
+
+**Gabarito:** D
+**Resolução:** Vitorino enfrenta o fuzil da autoridade a peito aberto: enquanto a elite acovarda-se, o homem esfarrapado e tido por doido afirma os direitos de um irmão humilhado, salvando a honra da humanidade.
+
+<!-- id: q37 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**37.** No romance 'Angústia' (1936), de Graciliano Ramos, o sufocamento psíquico do protagonista Luís da Silva decorre de:
+
+a) A perseguição movida por credores internacionais em virtude da falência de suas fábricas automotivas.
+b) O desespero de um jovem monarquista que pretendia restaurar o império através de revoltas armadas na Bahia.
+c) A ingestão involuntária de substâncias químicas em experimentos realizados em laboratórios universitários.
+d) A convocação compulsória para comandar pelotões de infantaria em guerras nas fronteiras platinas.
+e) A mediocridade do funcionalismo público mal remunerado, a perda da mulher amada e o rancor de classe contra o rival burguês.
+
+**Gabarito:** E
+**Resolução:** 'Angústia' disseca a mente torturada do pequeno-burguês provinciano que vive de esmolas salariais e vê seu rival Julião Tavares ostentar dinheiro e seduzir Marina, explodindo no crime trágico.
+
+<!-- id: q38 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**38.** O cenário dos 'campos de concentração' descrito em 'O Quinze' evidencia que o poder público brasileiro historicamente tratava a miséria como:
+
+a) Caso de polícia e problema de ordem pública que devia ser reprimido, isolado e escondido das elites urbanas.
+b) Prioridade humanitária atendida com reformas estruturais imediatas na distribuição de terras produtivas.
+c) Oportunidade cívica para promover o pleno emprego industrial com salários dignos a todos os retirantes.
+d) Acontecimento temporário solucionado com a concessão graciosa de passagens gratuitas de navio para a Europa.
+e) Motivo de celebração patriótica com banquetes públicos oferecidos nas praças centrais de Fortaleza.
+
+**Gabarito:** A
+**Resolução:** A segregação do Alagadiço expõe a faceta higienista do Estado: em vez de socorrer os cidadãos feridos pela seca, cerca-os com arame farpado para que sua visão miserável não perturbe a elite da capital.
+
+<!-- id: q39 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**39.** A trajetória do menino Sem-Pernas em 'Capitães da Areia' ilustra o drama da marginalidade que engendra:
+
+a) O enriquecimento vertiginoso por meio de investimentos no mercado financeiro da bolsa de Salvador.
+b) O ódio profundo contra a sociedade opressora que o mutilou e perseguiu, culminando em sua escolha de morrer antes de se entregar à polícia.
+c) A reconciliação pacífica com o diretor do reformatório que o adotou legalmente como herdeiro universal.
+d) A fundação de uma congregação religiosa dedicada à oração pacífica pelas almas de policiais corruptos.
+e) A partida voluntária para estudar direito penal nas faculdades tradicionais do continente europeu.
+
+**Gabarito:** B
+**Resolução:** Sem-Pernas é a ferida aberta da injustiça: manco, espancado desde cedo, finge ser órfão desamparado para roubar os ricos e se atira no abismo do morro rindo da polícia antes de deixar que o prendam novamente.
+
+<!-- id: q40 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: intermediario | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**40.** A relevância coletiva do Romance de 30 para a historiografia literária brasileira fundamenta-se no fato de que essas obras:
+
+a) Convenceram o governo federal a suspender todas as atividades industriais para restabelecer a economia colonial de subsistência.
+b) Provaram que a literatura de ficção devia ater-se à imitação dos romances psicológicos franceses do século dezenove.
+c) Constituíram a mais vigorosa e desmistificadora radiografia das desigualdades estruturais e das lutas sociais do interior do país.
+d) Foram rejeitadas pelo público leitor por utilizarem termos excessivamente eruditos e latinizantes em todas as páginas.
+e) Demonstraram a inutilidade de discutir a questão fundiária e a cidadania dos trabalhadores em livros de arte.
+
+**Gabarito:** C
+**Resolução:** O Romance de 30 foi a consciência crítica do Brasil: desnudou o latifúndio, a seca, a miséria dos menores de rua e o fim dos engenhos, transformando o romance em instrumento cívico de combate social.
+
+## Nível Difícil (Questões 41-60)
+
+<!-- id: q41 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**41.** A alienação linguística e social de Fabiano no capítulo 'Mudança' de 'Vidas Secas' desdobra-se em duas etapas interpretativas:
+
+a) Demonstra como a privação do código escrito impede o vaqueiro de fiscalizar as contas do fazendeiro e evidencia que a linguagem formal atua como instrumento de dominação de classe.
+b) Comprova que o protagonista recusava a instrução escolar por considerar a escrita uma invenção prejudicial à lida com os rebanhos.
+c) Revela o plano do vaqueiro de falsificar títulos da dívida pública para adquirir o domínio judicial de todas as terras da bacia do rio.
+d) Confirma que os proprietários rurais do sertão remuneravam os trabalhadores com moedas de ouro importadas do continente europeu.
+e) Evidencia a tentativa do coronel de ensinar latim clássico aos filhos dos empregados para integrá-los à diplomacia imperial.
+
+**Gabarito:** A
+**Resolução:**
+- **Etapa 1:** Constatar a vulnerabilidade cognitiva imposta: Fabiano é um trabalhador eficiente na caatinga, mas sua fala é rústica e fragmentada; ele não sabe fazer contas complexas no papel, dependendo da boa-fé do patrão.
+- **Etapa 2:** Analisar a violência simbólica do poder: o patrão branco, que usa terno e relógio e 'sabe latim', trapaceia nas contas da colheita; ao ser confrontado, humilha Fabiano, provando que o monopólio da escrita pelas elites serve para perpetuar a exploração econômica do sertanejo analfabeto.
+
+<!-- id: q42 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**42.** A construção do narrador em primeira pessoa em 'São Bernardo' (Paulo Honório) articula-se em duas etapas de análise psicológica e social:
+
+a) Celebra a harmonia pacífica entre patrão e meeiros e comprova o sucesso das cooperativas agrícolas comunitárias no interior alagoano.
+b) Expõe a brutalização de um proprietário que venceu pela violência da acumulação primitiva e revela a tragédia de sua lucidez tardia ao perceber-se desumanizado pela própria ganância.
+c) Mostra a conversão religiosa voluntária do fazendeiro que doa todos os seus bens para mosteiros beneditinos da capital.
+d) Limita o relato a um manual técnico de contabilidade rural desprovido de conflitos éticos ou reflexões dramáticas íntimas.
+e) Afirma a vitória moral de Paulo Honório sobre a aristocracia arruinada através do casamento harmonioso e eterno com Madalena.
+
+**Gabarito:** B
+**Resolução:**
+- **Etapa 1:** Investigar a gênese do carrasco: Paulo Honório começou de baixo, foi preso, puxou faca e usou calúnias e agiotagem para comprar a fazenda São Bernardo; para ele, tudo no mundo tem um preço e deve produzir dividendos.
+- **Etapa 2:** Evidenciar o colapso subjetivo: ao tentar domesticar Madalena como se ela fosse um lote de terras ou uma junta de bois, ele a empurra para o suicídio; ao final, sozinho na casa escura, ele escreve o livro para tentar entender como se transformou em uma fera oca e desgraçada.
+
+<!-- id: q43 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**43.** A evolução ideológica de Pedro Bala ao longo de 'Capitães da Areia' estrutura-se em duas etapas de conscientização política:
+
+a) Abandona os companheiros do trapiche para ingressar na guarda civil como comissário especial de perseguição a menores.
+b) Enriquece através de transações de câmbio negro no porto e passa a financiar campanhas de candidatos da oligarquia baiana.
+c) Transita dos pequenos delitos marginais de sobrevivência individual para a liderança consciente da luta operária e grevista por emancipação coletiva.
+d) Decide recolher-se a conventos de clausura na Itália para se dedicar exclusivamente à pintura de afrescos sacros.
+e) Converte-se em advogado particular de comerciantes ricos de Salvador encarregado de expulsar famílias dos cortiços urbanos.
+
+**Gabarito:** C
+**Resolução:**
+- **Etapa 1:** Despertar da solidariedade no trapiche: no início, Pedro Bala lidera as ações do bando para garantir comida e abrigo aos órfãos, atuando nos limites da criminalidade marginal permitida pela sobrevivência imediata.
+- **Etapa 2:** Integrar a revolta à história social: ao compreender que a polícia e o reformatório são braços da ordem burguesa que condena os pobres, Pedro descobre as assembleias operárias, assumindo a herança do pai (líder grevista assassinado no cais) e tornando-se comandante da revolução proletária pela liberdade real.
+
+<!-- id: q44 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**44.** A tensão entre fatalidade climática e determinação social em 'O Quinze' analisa-se em duas etapas críticas:
+
+a) A estiagem é demonstrada como a única e exclusiva responsável por todas as desigualdades econômicas existentes no Nordeste.
+b) O poder público revela-se exemplarmente generoso ao distribuir títulos de terras irrigadas a todas as famílias flageladas da capital.
+c) As mortes nas estradas decorrem exclusivamente da recusa dos retirantes em aceitar os alimentos oferecidos pelas autoridades civis.
+d) A seca opera como o detonador imediato do sofrimento físico e a estrutura fundiária excludente desvela-se como a verdadeira causa da miséria e expulsão dos retirantes.
+e) Os fazendeiros sertanejos dividem igualmente suas reservas financeiras com os vaqueiros para impedir a migração rumo ao litoral.
+
+**Gabarito:** D
+**Resolução:**
+- **Etapa 1:** Constatar o rigor da natureza: o sol inclemente seca os pastos, queima o gado e esteriliza o solo, tornando a vida biológica impossível no sertão e impelindo Chico Bento à marcha desesperada.
+- **Etapa 2:** Desmascarar a raiz política da tragédia: a seca é um fato meteorológico natural, mas o abandono de Chico Bento na estrada, a fome das crianças e o confinamento desumano no campo de concentração de Fortaleza são construções sociais das elites governantes que negam terra e dignidade ao povo humilde.
+
+<!-- id: q45 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**45.** A dimensão quixotesca do Capitão Vitorino Carneiro da Cunha em 'Fogo Morto' articula-se em duas etapas interpretativas:
+
+a) Utiliza uma armadura de ferro medieval para atacar moinhos mecânicos instalados nas margens do Rio Paraíba do Norte.
+b) Trai a confiança dos camponeses pobres ao vender seus cavalos de carga aos generais da infantaria republicana.
+c) Foge covardemente da feira pública ao primeiro sinal de aproximação das tropas enviadas pelo governador do estado.
+d) Defende que os senhores de engenho deveriam restabelecer o comércio negreiro atlântico para aumentar a safra de açúcar.
+e) Enfrenta a zombaria da comunidade montado em seu cavalo manco e afirma uma coragem moral desinteressada que destrona a autoridade ilegítima dos poderosos da várzea.
+
+**Gabarito:** E
+**Resolução:**
+- **Etapa 1:** Assumir a máscara do ridículo: com a casaca velha cheia de remendos, sapatos furados e montado em um pangaré manco, Vitorino é chamado de louco e de 'Papa-Rabo' por toda a gente do Pilar, parecendo uma figura cômica e inofensiva.
+- **Etapa 2:** Resgatar a nobreza da ética pura: quando a injustiça acontece diante de seus olhos, sua figura agiganta-se; ele peita o sargento armado e o coronel tirano, arriscando a própria vida para defender um desvalido e provando que a verdadeira nobreza está na coragem civil de quem não se cala diante do crime.
+
+<!-- id: q46 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**46.** A técnica do discurso indireto livre empregada por Graciliano Ramos em 'Vidas Secas' desdobra-se em duas etapas de inovação estilística:
+
+a) Exigir o uso de diálogos em versos decassílabos heroicos cantados em coro pelos trabalhadores rurais da fazenda.
+b) Fundir a voz austera do narrador às hesitações rudimentares da consciência do vaqueiro sem marcas gráficas rígidas e conferir dignidade interior a um homem privado da fala formal.
+c) Separar formalmente com aspas e notas de rodapé eruditas cada exclamação emitida pelas personagens no romance.
+d) Proibir qualquer referência aos pensamentos íntimos das figuras femininas para manter o foco exclusivo no protagonista masculino.
+e) Substituir a narrativa em terceira pessoa por transcrições de laudos psiquiátricos emitidos por médicos do litoral.
+
+**Gabarito:** B
+**Resolução:**
+- **Etapa 1:** Desarmar a fronteira narrativa: o narrador em terceira pessoa de Graciliano não olha Fabiano de cima como um cientista burguês; ele mergulha nas dores íntimas do vaqueiro, fazendo as perguntas e angústias de Fabiano ressoarem diretamente na tessitura da prosa.
+- **Etapa 2:** Dar voz ao silenciado: porque Fabiano não domina o português dos doutores, a sociedade o julga incapaz de pensar; o discurso indireto livre resgata a complexidade psicológica e o lirismo doloroso que habitam a alma do sertanejo por trás de sua mudez aparente.
+
+<!-- id: q47 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**47.** O contraste ético e estético entre Madalena e Paulo Honório em 'São Bernardo' desdobra-se em duas etapas críticas:
+
+a) Comprova que as mulheres letradas eram incapazes de gerenciar orçamentos domésticos em propriedades rurais do interior.
+b) Demonstra a união perfeita de objetivos comerciais entre duas personalidades que buscavam unicamente a acumulação financeira.
+c) Opõe a sensibilidade humana solidária com os trabalhadores agrícolas à ganância patrimonial desalmada e revela a incompatibilidade entre o amor e a tirania do lucro.
+d) Evidencia o desinteresse de Madalena pela sorte dos colonos e sua exigência de reformas luxuosas na sede da fazenda.
+e) Afirma a superioridade da força física do fazendeiro sobre quaisquer tentativas de modernização pedagógica da região.
+
+**Gabarito:** C
+**Resolução:**
+- **Etapa 1:** Reconhecer o choque de visões de mundo: Madalena é uma professora culta, generosa e atenta à miséria dos empregados da fazenda (o pequeno Marciano, as crianças sem escola), defendendo a dignidade dos humildes; Paulo Honório enxerga os trabalhadores como meros braços mecânicos de colheita.
+- **Etapa 2:** O desfecho trágico da coisificação: incomodado pela independência moral da esposa, o fazendeiro cerca-a de espionagens e humilhações; a morte de Madalena é o preço terrível que comprova que o afeto e a consciência não podem ser comprados ou escravizados pelo dinheiro.
+
+<!-- id: q48 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**48.** A crítica contundente às instituições disciplinares e ao reformatório em 'Capitães da Areia' analisa-se em duas etapas:
+
+a) Elogia a dedicação dos guardas policiais que ensinavam noções de etiqueta e línguas clássicas aos menores infratores.
+b) Demonstra que as instituições carcerárias eram mantidas por donativos generosos oferecidos por comerciantes operários de Salvador.
+c) Comprova que as crianças do trapiche preferiam o confinamento nas celas do Estado à vida em liberdade nas praias baianas.
+d) Desmascara o reformatório como masmorra de tortura física que corrompe e brutaliza a infância e aponta a comunidade do trapiche como o verdadeiro espaço de afeto e cidadania.
+e) Sustenta que a repressão policial sobre os menores abandonados extinguiu em definitivo os índices de violência urbana na Bahia.
+
+**Gabarito:** D
+**Resolução:**
+- **Etapa 1:** Desvelar a hipocrisia carcerária: o Reformatório oficial é retratado por Jorge Amado como um inferno de humilhação, chibata, comida podre e isolamento sombrio, criado não para educar, mas para vingar a sociedade burguesa contra os órfãos que ela própria gerou.
+- **Etapa 2:** Consagrar o trapiche libertário: é na praia, ao lado dos companheiros de abandono, sob o amor de Dora e as cantigas de violão, que esses meninos experimentam a honra, a lealdade e a fraternidade que as instituições do Estado lhes negaram.
+
+<!-- id: q49 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**49.** A recusa de Conceição ao matrimônio com Vicente em 'O Quinze' desdobra-se em duas etapas de sentido emancipatório:
+
+a) Demonstra a aversão da protagonista ao convívio social e seu desejo de viver isolada em fazendas desertas do sertão.
+b) Comprova que as mulheres letradas da época deveriam ingressar compulsoriamente na vida religiosa para preservar sua honra.
+c) Confirma que Conceição planejava mudar-se para a Europa com o objetivo exclusivo de contrair matrimônio com fidalgos monarquistas.
+d) Afirma a superioridade financeira da família de Vicente sobre as rendas obtidas pela professora nas escolas públicas da corte.
+e) Rompe com o destino doméstico compulsório imposto à mulher pelo patriarcalismo sertanejo e afirma o direito à realização pessoal autônoma pelo trabalho e pelo estudo.
+
+**Gabarito:** E
+**Resolução:**
+- **Etapa 1:** Desafiar a convenção social: na sociedade agrária do início do século XX, o casamento era visto como o único destino honroso para a mulher, à custa de sua total submissão aos desmandos do marido.
+- **Etapa 2:** Consagrar a independência intelectual: Rachel de Queiroz cria uma protagonista forte que ama o primo, mas tem a clareza de não sacrificar seus livros, suas ideias socialistas e sua liberdade por um casamento provinciano, adotando uma criança flagelada e afirmando sua soberania como mulher moderna.
+
+<!-- id: q50 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**50.** A crise do artesanato tradicional personificada por Mestre José Amaro em 'Fogo Morto' analisa-se em duas etapas históricas:
+
+a) Retrata o esmagamento do pequeno produtor independente pela mecanização das usinas industriais e evidencia sua amargura impotente perante as transformações econômicas.
+b) Celebra o enriquecimento rápido dos fabricantes de arreios de couro que monopolizaram as ferrovias estaduais.
+c) Demonstra que os seleiros do interior recebiam subsídios financeiros generosos outorgados pela Coroa portuguesa.
+d) Comprova a superioridade das oficinas manuais sobre os modernos complexos industriais de moagem de cana-de-açúcar.
+e) Afirma a harmonia fraterna e pacífica estabelecida entre os artesãos da vila e os grandes proprietários de terras da várzea.
+
+**Gabarito:** A
+**Resolução:**
+- **Etapa 1:** Compreender a obsolescência material: Mestre José Amaro é um seleiro primoroso, mas o mundo dos cavalos de sela e dos senhores patriarcais está morrendo perante o avanço impessoal das usinas a vapor e dos transportes modernos.
+- **Etapa 2:** Analisar a revolta psíquica: sem terra, sem dinheiro e sem poder, o seleiro recusa a vassalagem servil aos coronéis, mas sua revolta vira fel e rancor; incapaz de mudar as estruturas históricas, ele autodestrói sua família em um espasmo trágico de desamparo e orgulho ferido.
+
+<!-- id: q51 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**51.** A agonia da cachorra Baleia no capítulo homônimo de 'Vidas Secas' desdobra-se em duas etapas de maestria narrativa:
+
+a) Limita o relato à descrição anatômica dos efeitos clínicos da hidrofobia segundo compêndios de medicina veterinária.
+b) Transcreve diálogos rimados entre a cadela e os santos católicos que descem dos céus para confortar os retirantes.
+c) Adota o ponto de vista sensorial e afetivo do animal moribundo e projeta um paraíso de preás gordos como denúncia poética da brutalidade do cativeiro da fome na terra.
+d) Comprova que o sacrifício do animal decorreu do desejo de Fabiano de vender a pele do cão a curtumes da capital.
+e) Afirma a indiferença moral do vaqueiro diante da morte de seres vivos que não produziam rendimentos agrícolas diretos.
+
+**Gabarito:** C
+**Resolução:**
+- **Etapa 1:** Mergulhar na alma do bicho: Graciliano realiza o prodígio lírico de narrar a morte a partir da perspectiva de Baleia; a cadela sente o peso do chumbo, lambe as patas, olha para o dono com amor perdoador e não compreende por que foi ferida por quem sempre protegeu.
+- **Etapa 2:** Erigir a utopia do paraíso: no delírio da morte, Baleia não sonha com riquezas humanas; sonha com preás gordos correndo em uma caatinga farta onde ninguém passa fome; sua morte comovente acusa a violência dos homens e a crueldade do mundo com uma força lírica inesquecível.
+
+<!-- id: q52 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**52.** O choque dramático entre a natureza e a ganância humana em 'Terras do Sem-Fim' estrutura-se em duas etapas:
+
+a) Descreve a mata do Sequeiro Grande como um jardim botânico pacífico cultivado por monges beneditinos da corte.
+b) Comprova que os coronéis de Ilhéus agiam movidos exclusivamente por sentimentos humanitários de preservação ambiental.
+c) Demonstra a vitória pacífica dos pequenos posseiros através de acordos judiciais homologados pelo Supremo Tribunal Federal.
+d) Apresenta a floresta equatorial como força telúrica imensa e hostil e desvenda como a corrida pelo enriquecimento do cacau transforma homens em feras assassinas ensopadas de sangue.
+e) Afirma que o cultivo do cacau foi abandonado pelos fazendeiros em favor da pecuária leiteira extensiva na serra.
+
+**Gabarito:** D
+**Resolução:**
+- **Etapa 1:** Pintar a grandeza trágica da mata: a floresta do Sequeiro Grande é uma muralha verde colossal, impenetrável, chuvosa e cheia de perigos naturais, desafiando a presunção dos desbravadores.
+- **Etapa 2:** Expor a ferocidade da cobiça: na ânsia de derrubar as árvores e plantar o fruto de ouro do cacau, os coronéis armam jagunços, queimam casebres e degolam famílias inteiras de caboclos; o cacau que brota doce para exportação é amargo do sangue dos que morreram sob as árvores tombadas.
+
+<!-- id: q53 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**53.** A abordagem sociológica do fenômeno da seca na obra de Rachel de Queiroz desdobra-se em duas etapas:
+
+a) Afirma que a ausência de chuvas no Ceará foi uma invenção de jornais de oposição para desestabilizar o governo da República.
+b) Comprova que os retirantes possuíam poupanças bancárias seguras que lhes permitiram comprar passagens de primeira classe em paquetes a vapor.
+c) Propõe que a população sertaneja seja convertida a cultos místicos para atrair chuvas miraculosas por meio de danças rituais.
+d) Sustenta que as famílias flageladas deveriam permanecer em suas terras calcinadas para não incomodar os veranistas das praias de Fortaleza.
+e) Recusa o melodrama lacrimoso piegas e expõe com contenção documental como o flagelo climático revela a fratura social entre as elites indiferentes e os desvalidos da terra.
+
+**Gabarito:** E
+**Resolução:**
+- **Etapa 1:** Despir a narrativa de sentimentalismo fácil: Rachel escreve com a sobriedade de quem testemunhou a seca aos cinco anos de idade; suas frases são limpas, contidas e diretas, sem adjetivações excessivas ou choradeiras retóricas.
+- **Etapa 2:** Evidenciar o abismo de classes: o livro mostra o retirante bebendo água de lama enquanto os ricos passeiam de automóvel na cidade alta; a secura do estilo torna o choque das desigualdades ainda mais perturbador e indiscutível.
+
+<!-- id: q54 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**54.** A decadência física e mental do Coronel Lula de Holanda em 'Fogo Morto' analisa-se em duas etapas de sentido alegórico:
+
+a) Seus ataques de epilepsia e autoritarismo fanático simbolizam a degeneração biológica e moral de uma classe senhorial que perdeu sua função histórica e econômica.
+b) Revelam o sucesso de suas políticas públicas sanitárias que erradicaram epidemias de febre amarela nas terras do engenho Santa Fé.
+c) Comprovam sua dedicação incansável ao trabalho manual na lavoura ao lado de colonos e trabalhadores assalariados.
+d) Demonstram a conversão pacífica do proprietário aos ideais do anarquismo operário após viagens formativas à Europa.
+e) Evidenciam sua capacidade inovadora de renegociar dívidas bancárias e modernizar as caldeiras da fábrica de açúcar.
+
+**Gabarito:** A
+**Resolução:**
+- **Etapa 1:** Mapear a decrepitude do patriarca: Lula de Holanda vive de aparências em um casarão caindo aos pedaços, trancado com sua bíblia e atormentado por convulsões epilépticas, enquanto trata com grosseria a esposa e os vizinhos.
+- **Etapa 2:** Decodificar a alegoria do banguê: a ruína do senhor é a ruína do próprio sistema do engenho banguê arcaico; incapaz de se adaptar às usinas mecanizadas, a aristocracia senhorial apodrece em seu orgulho estéril até que suas chaminés se apaguem para sempre.
+
+<!-- id: q55 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**55.** A postura de Fabiano no capítulo 'O Mundo Coberto de Penas' em 'Vidas Secas' estrutura-se em duas etapas de desespero trágico:
+
+a) Comemora a aproximação dos pássaros como sinal milagroso de chuvas torrenciais que fecundarão as pastagens do vale.
+b) Contempla a chegada das aves migratórias (arribações) como anúncio fatal da nova seca e toma a dolorosa decisão de abandonar novamente a terra antes da aniquilação total.
+c) Decide vender todos os seus rebanhos para construir um santuário religioso dedicado a São Francisco nas montanhas.
+d) Confirma a intenção de sua família de permanecer na fazenda mesmo sem água potável ou alimentos para o gado.
+e) Afirma a confiança inabalável do vaqueiro na proteção legal das autoridades policiais da comarca metropolitana.
+
+**Gabarito:** B
+**Resolução:**
+- **Etapa 1:** Reconhecer o presságio da morte: ao ver os bandos de arribações descendo para beber a pouca água da cacimba e devorar as sementes que restavam, Fabiano atira nas aves, mas percebe o horror inevitável: elas são o aviso alado de que a seca está de volta.
+- **Etapa 2:** Reiniciar o ciclo infernal da retirada: não há trégua para os desvalidos; juntando a trouxa magra de farinha e os filhos esqueléticos, a família põe o pé na poeira da estrada novamente, condenada a uma fuga sem fim sob o sol causticante.
+
+<!-- id: q56 | tipo: multipla-escolha | habilidade: EM13LP48 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**56.** O destino individual de cada um dos membros dos 'Capitães da Areia' ao final do romance desdobra-se em duas etapas de sentido sociológico:
+
+a) Obriga todos os meninos a ingressarem compulsoriamente nas academias de oficiais da Marinha de Guerra do Brasil.
+b) Comprova que todas as crianças abandonadas terminam inevitavelmente nas penitenciárias de segurança máxima do Estado.
+c) Revela o enriquecimento homogêneo de todo o grupo através da herança de títulos territoriais na comarca de Ilhéus.
+d) Distribui os jovens por diferentes caminhos da vida social (a luta operária, o sacerdócio, as artes plásticas, a malandragem urbana e o crime) e demonstra que a infância periférica encerra potências múltiplas sufocadas pela opressão de classe.
+e) Mostra a decisão coletiva dos órfãos de abandonarem a cidade para viver em aldeias indígenas isoladas no sertão baiano.
+
+**Gabarito:** D
+**Resolução:**
+- **Etapa 1:** Diversificar os caminhos dos excluídos: Jorge Amado não reduz os meninos a um estereótipo único; Pedro Bala vai para o sindicato; Professor torna-se um grande pintor que retrata a dor de seu povo; Pirulito vira padre; Volta Seca ingressa no cangaço de Lampião; Gato vira malandro de cassino.
+- **Etapa 2:** Resgatar a dignidade dos marginalizados: essa dispersão comprova a tese central do livro: os meninos do trapiche eram seres cheios de talento, sensibilidade e imaginação que só precisavam de uma oportunidade justa para brilhar na sociedade.
+
+<!-- id: q57 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**57.** A linguagem despojada de 'O Quinze', despida de adjetivos melodramáticos, analisa-se em duas etapas de intenção comunicativa:
+
+a) Demonstra a falta de vocabulário da jovem autora que desconhecia as regras de concordância sintática da língua culta.
+b) Pretende imitar as bulas de remédios e manuais farmacêuticos importados da Alemanha pela cúria episcopal.
+c) Afirma a superioridade dos relatórios contábeis sobre as obras de criação literária ou reflexão artística.
+d) Busca evitar a censura governamental suprimindo qualquer referência aos acontecimentos reais ocorridos no Ceará.
+e) Potencializa a gravidade e o horror da estiagem ao confiar na força nua dos fatos descritos e aproxima a prosa de ficção do testemunho documental inquestionável.
+
+**Gabarito:** E
+**Resolução:**
+- **Etapa 1:** A força da secura documental: em vez de dizer ao leitor como ele deve se sentir com adjetivos sentimentais ('terrível', 'monstruoso', 'pavoroso'), Rachel apenas mostra o fato nu: o menino chupando o seio murcho que só deita pus, a trouxa de farinha acabando, a poeira cobrindo os pés em sangue.
+- **Etapa 2:** O impacto ético da verdade: a frieza cirúrgica da descrição desmascara qualquer tentativa de dourar a pílula; a realidade sertaneja fala por si mesma com uma gravidade que dispensa qualquer artifício de retórica.
+
+<!-- id: q58 | tipo: multipla-escolha | habilidade: EM13LP49 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**58.** A representação das relações de trabalho no campo em 'São Bernardo' e 'Vidas Secas' articula-se em duas etapas de crítica à ordem fundiária:
+
+a) Desmascara as práticas de endividamento forçado, a ausência de direitos e a violência física e simbólica como pilares de sustentação do latifúndio no Brasil.
+b) Comprova o funcionamento harmônico e exemplar dos contratos de trabalho regidos pelas leis de proteção social da época imperial.
+c) Demonstra que os camponeses e vaqueiros eram os verdadeiros proprietários dos lucros gerados pela colheita do algodão e do milho.
+d) Elogia o papel da polícia militar como mediadora neutra e pacífica nas disputas entre fazendeiros e colonos rurais.
+e) Afirma a necessidade de transferir todas as terras produtivas para o controle de corporações financeiras estrangeiras.
+
+**Gabarito:** A
+**Resolução:**
+- **Etapa 1:** Revelar a engrenagem do cativeiro por dívida: tanto em São Bernardo quanto na fazenda onde Fabiano trabalha, o trabalhador nunca consegue juntar um tostão; o patrão cobra pela comida, cobra pelo rancho, altera os cadernos de contas e mantém o homem eternamente preso à terra alheia.
+- **Etapa 2:** Desvelar a cumplicidade do Estado: se o vaqueiro ou o meeiro tenta reclamar seus direitos, a resposta do patrão é a polícia ou o capanga; o romance de 30 foi o primeiro a provar que a escravidão formal acabou em 1888, mas continuou viva nas estruturas semifeudais do latifúndio brasileiro.
+
+<!-- id: q59 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**59.** O conflito trágico de classes em 'Fogo Morto' através da figura de Mestre José Amaro estrutura-se em duas etapas de tensão social:
+
+a) O artesão enriquece através de transações de gado e torna-se o novo senhor do Engenho Santa Fé com aplausos de toda a várzea.
+b) O seleiro encarna a recusa altiva da submissão servil aos senhores de engenho e, ao mesmo tempo, experimenta o desespero e o isolamento de quem não tem poder econômico para transformar a ordem opressiva.
+c) José Amaro converte-se em espião das forças policiais encarregado de delatar os planos de fuga de camponeses pobres.
+d) O protagonista aceita pacientemente as humilhações impostas pelos coronéis em troca de doações para a festa da padroeira.
+e) O artesão lidera um movimento armado vitorioso que desapropria todas as usinas industriais de açúcar da Paraíba.
+
+**Gabarito:** B
+**Resolução:**
+- **Etapa 1:** A revolta da dignidade plebeia: José Amaro diz na cara dos poderosos que não tem rabo preso com ninguém, não pede favores ao coronel Lula e não se curva diante da empáfia dos latifundiários, afirmando o valor de seu ofício honrado.
+- **Etapa 2:** O beco sem saída do individualismo rancoroso: sozinho, sem organização política coletiva e amargurado pela decadência, o seleiro é esmagado pelo isolamento social; sua recusa vira ódio destrutivo dentro de casa, provando a tragédia de um homem com consciência de classe, mas sem horizonte histórico de libertação.
+
+<!-- id: q60 | tipo: multipla-escolha | habilidade: EM13LP46 | dificuldade: dificil | objeto: romance-de-30-graciliano-jorge-amado-rachel -->
+**60.** A atualidade sociológica e política do Romance de 30 no Brasil do século XXI analisa-se em duas etapas de reflexão crítica:
+
+a) Demonstra que todas as questões agrárias e desigualdades urbanas retratadas na década de 1930 foram integralmente erradicadas no país.
+b) Comprova que a literatura regionalista perdeu qualquer interesse formativo após a industrialização completa da agricultura contemporânea.
+c) Constata a permanência da concentração fundiária, da vulnerabilidade da infância periférica e da violência institucional e reafirma essas obras como patrimônio indispensável de conscientização e cidadania.
+d) Afirma que os romances da Geração de 30 devem ser lidos unicamente como peças de entretenimento exótico sobre o folclore do passado.
+e) Sustenta que as narrativas de Graciliano e Jorge Amado devem ser substituídas por manuais de gestão corporativa e finanças digitais.
+
+**Gabarito:** C
+**Resolução:**
+- **Etapa 1:** Reconhecer a atualidade dolorosa das feridas sociais: o Brasil do século XXI ainda convive com o trabalho escravo contemporâneo no campo, com a violência policial nas favelas contra jovens negros parecidos com os Capitães da Areia e com o desamparo de famílias sem teto como a de Fabiano.
+- **Etapa 2:** Celebrar o poder transformador da literatura: ler Graciliano Ramos, Jorge Amado, Rachel de Queiroz e José Lins do Rego não é olhar para o passado; é adquirir lucidez crítica e empatia ética para lutar por um país verdadeiramente justo, onde nenhuma criança tenha de chorar de fome em um trapiche abandonado e nenhum vaqueiro seja tratado como bicho.
+
+## Referências Bibliográficas
+
+- AMADO, Jorge. *Capitães da areia*. Rio de Janeiro: José Olympio, 1937. Edição comemorativa: São Paulo: Companhia das Letras, 2008.
+- AMADO, Jorge. *Terras do sem-fim*. São Paulo: Martins, 1943. Edição comentada: São Paulo: Companhia das Letras, 2009.
+- BRASIL. Ministério da Educação. *Base Nacional Comum Curricular (BNCC): Ensino Médio*. Brasília: MEC/SEB, 2018.
+- CANDIDO, Antonio. *Ficção e confissão: ensaio sobre Graciliano Ramos*. Rio de Janeiro: Editora 34, 1992.
+- CANDIDO, Antonio. *Os bichos do subterrâneo*. In: *Tese e antítese*. 5. ed. Rio de Janeiro: Ouro sobre Azul, 2004.
+- QUEIROZ, Rachel de. *O Quinze*. Fortaleza: Estabelecimento Gráfico Urânia, 1930. Edição comemorativa: Rio de Janeiro: José Olympio, 2015.
+- RAMOS, Graciliano. *Vidas secas*. Rio de Janeiro: José Olympio, 1938. Edição comentada: Rio de Janeiro: Record, 2019.
+- RAMOS, Graciliano. *São Bernardo*. Rio de Janeiro: Ariel, 1934. Edição crítica: Rio de Janeiro: Record, 2018.
+- REGO, José Lins do. *Fogo morto*. Rio de Janeiro: José Olympio, 1943. Edição crítica: São Paulo: Global, 2015.

@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Card 1:1 • Operação Aprovação 2026 | Educamob</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #0f172a;
+      font-family: 'Inter', -apple-system, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 1rem;
+      color: #ffffff;
+    }
+
+    .toolbar {
+      margin-bottom: 1.5rem;
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-download {
+      background: linear-gradient(135deg, #ff6b00 0%, #e65100 100%);
+      color: #ffffff;
+      border: none;
+      padding: 0.85rem 1.8rem;
+      border-radius: 9999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 4px 20px rgba(255, 107, 0, 0.4);
+      transition: all 0.2s ease;
+    }
+
+    .btn-download:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(255, 107, 0, 0.55);
+    }
+
+    .btn-back-link {
+      color: #94a3b8;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.6rem 1rem;
+      border-radius: 9999px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: all 0.2s ease;
+    }
+
+    .btn-back-link:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    /* Container de visualização com escala responsiva */
+    .preview-wrapper {
+      width: 1080px;
+      height: 1080px;
+      max-width: 92vw;
+      max-height: 92vw;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7);
+      border-radius: 28px;
+    }
+
+    /* O Card Real de 1080x1080 px */
+    #social-card {
+      width: 1080px;
+      height: 1080px;
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      border-radius: 28px;
+      padding: 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      color: #0f172a;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    /* Ambient Glow no topo */
+    .card-ambient-glow {
+      position: absolute;
+      top: -160px;
+      right: 15%;
+      width: 500px;
+      height: 500px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 107, 0, 0.12) 0%, transparent 70%);
+      pointer-events: none;
+      filter: blur(80px);
+    }
+
+    /* Header */
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 2;
+    }
+
+    .card-logo-img {
+      height: 54px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .card-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: linear-gradient(135deg, #ff6b00 0%, #e65100 100%);
+      color: #ffffff;
+      padding: 0.55rem 1.3rem;
+      border-radius: 9999px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.88rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.9px;
+      box-shadow: 0 4px 20px rgba(255, 107, 0, 0.4);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .card-pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #ffffff;
+      box-shadow: 0 0 8px #ffffff;
+    }
+
+    /* Hero Headline */
+    .card-hero {
+      z-index: 2;
+      margin: 10px 0;
+    }
+
+    .card-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 3.3rem;
+      font-weight: 800;
+      line-height: 1.12;
+      letter-spacing: -1.2px;
+      color: #0f172a;
+      margin-bottom: 0.7rem;
+    }
+
+    .card-title .highlight {
+      color: #ff6b00;
+    }
+
+    .card-subtitle {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      color: #ea580c;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.3px;
+    }
+
+    .card-desc {
+      font-size: 1.25rem;
+      color: #475569;
+      line-height: 1.45;
+      max-width: 900px;
+    }
+
+    /* Grid de Pilares (4 Quadrantes) */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      z-index: 2;
+      margin: 10px 0;
+    }
+
+    .grid-item {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      padding: 1.25rem 1.4rem;
+      position: relative;
+      box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
+    }
+
+    .grid-item::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 16px;
+      bottom: 16px;
+      width: 4px;
+      background: #ff6b00;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .grid-tag {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #c2410c;
+      background: #fff7ed;
+      padding: 0.2rem 0.55rem;
+      border-radius: 9999px;
+      margin-bottom: 0.4rem;
+    }
+
+    .grid-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 0.25rem;
+    }
+
+    .grid-desc {
+      font-size: 0.95rem;
+      color: #475569;
+      line-height: 1.35;
+    }
+
+    /* Manifesto Box */
+    .card-manifesto {
+      background: #fff7ed;
+      border: 1px solid #fed7aa;
+      border-radius: 16px;
+      padding: 1.2rem 1.6rem;
+      z-index: 2;
+    }
+
+    .manifesto-quote {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.3rem;
+      font-weight: 800;
+      color: #c2410c;
+      margin-bottom: 0.25rem;
+    }
+
+    .manifesto-sub {
+      font-size: 0.98rem;
+      color: #475569;
+      line-height: 1.35;
+    }
+
+    /* Footer & CTA */
+    .card-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      z-index: 2;
+    }
+
+    .card-cta-bar {
+      background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+      color: #ffffff;
+      padding: 1.15rem 1.8rem;
+      border-radius: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 6px 20px rgba(22, 163, 74, 0.35);
+    }
+
+    .cta-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .cta-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: #bbf7d0;
+    }
+
+    .cta-main {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .cta-phone {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.55rem;
+      font-weight: 800;
+      background: rgba(255, 255, 255, 0.2);
+      padding: 0.4rem 1rem;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .card-info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.98rem;
+      color: #64748b;
+      padding: 0 6px;
+    }
+
+    .card-info-address {
+      font-weight: 500;
+    }
+
+    .card-info-url {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      color: #ff6b00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <button class="btn-download" onclick="downloadCard()">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+      Baixar Card PNG (1080x1080)
+    </button>
+    <a href="index.html" class="btn-back-link">
+      ← Ver Landing Page
+    </a>
+  </div>
+
+  <div class="preview-wrapper" id="preview-wrapper">
+    <!-- Card de 1080x1080 -->
+    <div id="social-card">
+      
+      <div class="card-ambient-glow"></div>
+
+      <!-- Header: Logo + Badge Operação Aprovação -->
+      <div class="card-header">
+        <img src="assets/logo-educamob.png" alt="Educamob" class="card-logo-img">
+        <div class="card-badge">
+          <span class="card-pulse-dot"></span>
+          Operação Aprovação 2026
+        </div>
+      </div>
+
+      <!-- Hero Headline -->
+      <div class="card-hero">
+        <h1 class="card-title">
+          Seu filho(a) aprovado<br>
+          <span class="highlight">na Recuperação.</span>
+        </h1>
+        <p class="card-subtitle">
+          A tranquilidade da sua família de volta.
+        </p>
+        <p class="card-desc">
+          Método estruturado para superar as defasagens escolares em Salvador com acolhimento, diagnóstico cirúrgico e foco no resultado.
+        </p>
+      </div>
+
+      <!-- 4 Pilares -->
+      <div class="card-grid">
+        <div class="grid-item">
+          <span class="grid-tag">Diagnóstico</span>
+          <h3 class="grid-title">Raio-X no Boletim</h3>
+          <p class="grid-desc">Mapeamento preciso na 1ª aula para atuar nas reais defasagens.</p>
+        </div>
+        <div class="grid-item">
+          <span class="grid-tag">Carga Horária</span>
+          <h3 class="grid-title">Aulas por Matéria</h3>
+          <p class="grid-desc">Carga semanal dedicada (4 aulas Fundamental / 6 aulas Médio).</p>
+        </div>
+        <div class="grid-item">
+          <span class="grid-tag">Completude</span>
+          <h3 class="grid-title">Presencial + Mob.me</h3>
+          <p class="grid-desc">Sala no Shopping Ateliê Place + tutor IA 24h para estudar em casa.</p>
+        </div>
+        <div class="grid-item">
+          <span class="grid-tag">Comprovado</span>
+          <h3 class="grid-title">100% de Aprovados</h3>
+          <p class="grid-desc">Mais de 500 aprovações registradas nos últimos 5 anos em Salvador.</p>
+        </div>
+      </div>
+
+      <!-- Manifesto Box -->
+      <div class="card-manifesto">
+        <div class="manifesto-quote">"Escute com carinho. Você NÃO falhou."</div>
+        <div class="manifesto-sub">A Recuperação não é castigo: é a oportunidade de sanar lacunas com o método correto e preservar a paz na sua casa.</div>
+      </div>
+
+      <!-- Footer CTA WhatsApp -->
+      <div class="card-footer">
+        <div class="card-cta-bar">
+          <div class="cta-left">
+            <span class="cta-label">Plantão de Recuperação 2026</span>
+            <span class="cta-main">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2Z"/></svg>
+              Falar com a Coordenação
+            </span>
+          </div>
+          <div class="cta-phone">
+            (71) 98838-1139
+          </div>
+        </div>
+
+        <div class="card-info-row">
+          <span class="card-info-address">Shopping Ateliê Place, Pituba, Salvador - BA • Vagas Limitadas</span>
+          <span class="card-info-url">recuperacao.educamob.com.br</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script>
+    // Ajuste responsivo de escala para caber na tela sem distorcer o 1080x1080
+    function scaleCard() {
+      const card = document.getElementById('social-card');
+      const wrapper = document.getElementById('preview-wrapper');
+      const availWidth = wrapper.clientWidth;
+      const scale = availWidth / 1080;
+      card.style.transform = `scale(${scale})`;
+      card.style.transformOrigin = 'top left';
+    }
+
+    window.addEventListener('resize', scaleCard);
+    window.addEventListener('load', scaleCard);
+
+    // Download em 1080x1080 nativo
+    function downloadCard() {
+      const card = document.getElementById('social-card');
+      const currentTransform = card.style.transform;
+      card.style.transform = 'none';
+
+      html2canvas(card, {
+        width: 1080,
+        height: 1080,
+        scale: 1,
+        useCORS: true,
+        backgroundColor: '#f8fafc'
+      }).then(canvas => {
+        card.style.transform = currentTransform;
+        const link = document.createElement('a');
+        link.download = 'card-operacao-aprovacao-educamob-1080x1080.png';
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      }).catch(err => {
+        card.style.transform = currentTransform;
+        alert('Erro ao exportar. Utilize a imagem PNG gerada no servidor.');
+      });
+    }
+  </script>
+</body>
+</html>

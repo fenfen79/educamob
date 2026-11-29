@@ -1,8 +1,24 @@
+# Variáveis de ambiente e segredos
 .env
-.env
+*.env
+server.env
 services/mobme-api/.env
-# Laboratorio
+
+# Laboratório
 env.lab.js
 .env.lab
 services/mobme-api/.env.lab
 **/.env.lab
+
+# Rascunhos, caches, logs e arquivos temporários
+scratch/
+scratch_puppeteer/
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.log
+temp_*.md
+temp.py
+test_write.txt
+backup_*/
