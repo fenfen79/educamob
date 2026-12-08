@@ -12,6 +12,8 @@ palavras_chave: ["Equações trigonométricas", "Transformações", "Fórmulas d
 fonte_bibliografica: "BNCC; Fundamentos de Matemática Elementar (Iezzi); Matemática Paiva"
 ---
 
+# Equações e Transformações Trigonométricas
+
 ## Conceitos
 
 O estudo das equações e transformações trigonométricas constitui um dos pilares avançados da matemática no Ensino Médio. Este campo trata da manipulação algébrica de expressões envolventes de funções circulares e da busca por valores angulares que satisfaçam igualdades ou desigualdades. O rigor matemático exige uma compreensão profunda do ciclo trigonométrico e das identidades fundamentais.

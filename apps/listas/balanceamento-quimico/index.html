@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Balanceamento de Equações Químicas — 15 Exercícios Resolvidos | Educamob · Mob.me</title>
+  <meta name="description" content="15 exercícios oficiais do acervo Mob.me de balanceamento de equações químicas (5 fáceis, 5 médios e 5 difíceis) com método MACHO, contagem de átomos e resolução passo a passo.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Balanceamento de Equações Químicas — 15 Exercícios | Mob.me">
+  <meta property="og:description" content="5 equações fáceis, 5 médias e 5 difíceis do acervo Mob.me com resolução detalhada e conferência de átomos.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6b00'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='34'%3EM%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --primary: #ff6b00;
+      --primary-soft: rgba(255, 107, 0, 0.09);
+      --primary-border: rgba(255, 107, 0, 0.30);
+
+      --accent-blue: #2563eb;
+      --accent-blue-soft: rgba(37, 99, 235, 0.08);
+
+      --easy-bg: #ecfdf5; --easy-text: #047857; --easy-border: #a7f3d0;
+      --med-bg: #fffbeb;  --med-text: #b45309;  --med-border: #fde68a;
+      --hard-bg: #fef2f2; --hard-text: #b91c1c; --hard-border: #fecaca;
+
+      --bg: #f4f6fa;
+      --bg-card: #ffffff;
+      --bg-elevated: #f8fafc;
+      --bg-math: #ffffff;
+      --bg-header: rgba(255, 255, 255, 0.93);
+
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --ok-bg: #ecfdf5; --ok-border: #10b981; --ok-text: #065f46;
+      --err-bg: #fef2f2; --err-border: #ef4444; --err-text: #991b1b;
+
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.07);
+      --radius-md: 16px;
+      --radius-lg: 22px;
+
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #090d16;
+      --bg-card: #111827;
+      --bg-elevated: #172033;
+      --bg-math: #0d1320;
+      --bg-header: rgba(9, 13, 22, 0.93);
+
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+
+      --easy-bg: rgba(16, 185, 129, 0.14); --easy-text: #34d399; --easy-border: rgba(52, 211, 153, 0.35);
+      --med-bg: rgba(245, 158, 11, 0.14);  --med-text: #fbbf24;  --med-border: rgba(251, 191, 36, 0.35);
+      --hard-bg: rgba(239, 68, 68, 0.14);  --hard-text: #f87171; --hard-border: rgba(248, 113, 113, 0.35);
+
+      --ok-bg: rgba(16, 185, 129, 0.14); --ok-border: #10b981; --ok-text: #6ee7b7;
+      --err-bg: rgba(239, 68, 68, 0.14); --err-border: #ef4444; --err-text: #fca5a5;
+      --accent-blue: #60a5fa; --accent-blue-soft: rgba(96, 165, 250, 0.12);
+
+      --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body); background: var(--bg); color: var(--text);
+      line-height: 1.65; min-height: 100vh; -webkit-font-smoothing: antialiased;
+    }
+    .container { width: 100%; max-width: 940px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* Topbar & Subbar */
+    .topbar {
+      position: sticky; top: 0; z-index: 100; background: var(--bg-header);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; padding: 0.7rem 0; flex-wrap: wrap;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--text); }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #ff6b00 0%, #ff9233 100%);
+      color: #fff; display: grid; place-items: center;
+      font-family: var(--font-display); font-weight: 800; font-size: 1.05rem;
+      box-shadow: 0 4px 12px rgba(255, 107, 0, 0.28); flex-shrink: 0;
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-family: var(--font-display); font-weight: 800; font-size: 1rem; letter-spacing: -0.02em; }
+    .brand-name span { color: var(--primary); }
+    .brand-sub { font-size: 0.74rem; color: var(--text-muted); font-weight: 500; }
+
+    .topbar-actions { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .stat-pill {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      height: 34px; padding: 0 0.75rem; border-radius: 999px;
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      font-size: 0.78rem; font-weight: 600; color: var(--text-secondary);
+    }
+    .stat-pill strong { color: var(--primary); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      height: 34px; padding: 0 0.72rem; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg-card);
+      color: var(--text-secondary); font-family: inherit; font-size: 0.8rem;
+      font-weight: 600; cursor: pointer; transition: all 0.18s ease; text-decoration: none;
+    }
+    .btn-ghost:hover { border-color: var(--primary); color: var(--primary); }
+
+    .subbar { border-top: 1px solid var(--border); background: var(--bg-elevated); padding: 0.42rem 0; }
+    .q-nav { display: flex; align-items: center; gap: 0.35rem; overflow-x: auto; scrollbar-width: none; }
+    .q-nav::-webkit-scrollbar { display: none; }
+    .q-nav-label {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--text-muted); margin-right: 0.25rem; white-space: nowrap;
+    }
+    .q-jump {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 36px; height: 28px; padding: 0 0.5rem; border-radius: 7px;
+      border: 1px solid var(--border); background: var(--bg-card);
+      color: var(--text-secondary); font-family: var(--font-display);
+      font-size: 0.77rem; font-weight: 700; text-decoration: none;
+      transition: all 0.15s ease; flex-shrink: 0;
+    }
+    .q-jump:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
+
+    /* Hero + Regra MACHO */
+    .hero { padding: 2rem 0 1.4rem; }
+    .hero-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-md);
+      position: relative; overflow: hidden;
+    }
+    .hero-card::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+      background: linear-gradient(90deg, #ff6b00 0%, #ff9233 55%, #f59e0b 100%);
+    }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.85rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      padding: 0.26rem 0.7rem; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+    }
+    .badge-primary { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--primary-border); }
+    .badge-neutral { background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border); }
+
+    .hero h1 {
+      font-family: var(--font-display); font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 800; line-height: 1.18; letter-spacing: -0.025em; margin-bottom: 0.6rem;
+    }
+    .hero p { color: var(--text-muted); font-size: 0.96rem; max-width: 72ch; margin-bottom: 1.4rem; }
+
+    .macho-grid {
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.6rem; margin-bottom: 1.4rem;
+    }
+    .macho-card {
+      background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 13px;
+      padding: 0.8rem 0.6rem; text-align: center; display: flex; flex-direction: column;
+      align-items: center; gap: 0.3rem;
+    }
+    .macho-letter {
+      width: 30px; height: 30px; border-radius: 9px; background: var(--primary); color: #fff;
+      font-family: var(--font-display); font-weight: 800; font-size: 0.95rem;
+      display: grid; place-items: center;
+    }
+    .macho-name { font-family: var(--font-display); font-weight: 800; font-size: 0.82rem; color: var(--text); }
+    .macho-ex { font-size: 0.73rem; color: var(--text-muted); line-height: 1.3; }
+
+    .controls-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.85rem; flex-wrap: wrap; padding-top: 1.1rem; border-top: 1px solid var(--border);
+    }
+    .segmented {
+      display: inline-flex; background: var(--bg-elevated); padding: 4px;
+      border-radius: 12px; border: 1px solid var(--border); gap: 4px; flex-wrap: wrap;
+    }
+    .seg-btn {
+      border: none; background: transparent; color: var(--text-muted);
+      font-family: inherit; font-size: 0.81rem; font-weight: 600;
+      padding: 0.44rem 0.85rem; border-radius: 8px; cursor: pointer; transition: all 0.18s ease;
+    }
+    .seg-btn.active { background: var(--bg-card); color: var(--primary); box-shadow: var(--shadow-sm); }
+    .seg-btn:hover:not(.active) { color: var(--text); }
+
+    /* Question Cards */
+    .q-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.8rem; margin-bottom: 1.45rem;
+      box-shadow: var(--shadow-sm); scroll-margin-top: 112px;
+    }
+    .q-card.hidden { display: none; }
+    .q-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.95rem;
+    }
+    .q-head-left { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .q-num {
+      font-family: var(--font-display); font-weight: 800; font-size: 0.85rem;
+      color: #fff; background: linear-gradient(135deg, #ff6b00 0%, #f97316 100%);
+      padding: 0.26rem 0.74rem; border-radius: 8px;
+    }
+    .q-tag {
+      font-size: 0.73rem; font-weight: 700; padding: 0.22rem 0.64rem;
+      border-radius: 999px; background: var(--bg-elevated);
+      color: var(--text-secondary); border: 1px solid var(--border);
+    }
+    .q-tag.lvl-facil { background: var(--easy-bg); color: var(--easy-text); border-color: var(--easy-border); }
+    .q-tag.lvl-medio { background: var(--med-bg); color: var(--med-text); border-color: var(--med-border); }
+    .q-tag.lvl-dificil { background: var(--hard-bg); color: var(--hard-text); border-color: var(--hard-border); }
+    .q-source { font-size: 0.72rem; font-weight: 600; color: var(--text-muted); }
+
+    .q-stem { font-size: 1rem; font-weight: 500; color: var(--text); margin-bottom: 1rem; line-height: 1.7; }
+
+    /* Highlighted Unbalanced Equation Box */
+    .eq-banner {
+      display: flex; flex-direction: column; align-items: center; gap: 0.45rem;
+      margin: 0.85rem 0 1.2rem; padding: 1.05rem 1.2rem;
+      background: var(--bg-elevated); border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-md); text-align: center; overflow-x: auto;
+    }
+    .eq-banner-lbl {
+      font-family: var(--font-display); font-size: 0.68rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.08em; color: var(--primary);
+      background: var(--primary-soft); padding: 0.16rem 0.6rem; border-radius: 999px;
+    }
+    .eq-banner-math { font-size: 1.12rem; color: var(--text); white-space: nowrap; }
+
+    /* Options */
+    .options-grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.55rem; margin-bottom: 0.8rem; }
+    .options-grid-1 { display: grid; grid-template-columns: 1fr; gap: 0.5rem; margin-bottom: 0.8rem; }
+
+    .opt-btn {
+      display: flex; align-items: center; gap: 0.65rem; width: 100%; text-align: left;
+      padding: 0.74rem 0.9rem; border-radius: 12px; border: 1.5px solid var(--border);
+      background: var(--bg-elevated); color: var(--text); font-family: inherit;
+      font-size: 0.94rem; font-weight: 500; line-height: 1.45; cursor: pointer;
+      transition: all 0.16s ease; overflow-x: auto;
+    }
+    .opt-btn:hover { border-color: var(--primary); background: var(--primary-soft); transform: translateY(-1px); }
+    .opt-letter {
+      width: 26px; height: 26px; border-radius: 7px; background: var(--bg-card);
+      border: 1px solid var(--border-strong); color: var(--text-secondary);
+      font-family: var(--font-display); font-weight: 800; font-size: 0.79rem;
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .opt-btn.is-correct { border-color: var(--ok-border); background: var(--ok-bg); color: var(--ok-text); }
+    .opt-btn.is-correct .opt-letter { background: var(--ok-border); border-color: var(--ok-border); color: #fff; }
+    .opt-btn.is-wrong { border-color: var(--err-border); background: var(--err-bg); color: var(--err-text); }
+    .opt-btn.is-wrong .opt-letter { background: var(--err-border); border-color: var(--err-border); color: #fff; }
+
+    .opt-feedback { font-size: 0.87rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .opt-feedback.ok { color: var(--ok-text); }
+    .opt-feedback.err { color: var(--err-text); }
+
+    .res-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.4rem; }
+    .res-toggle {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: var(--primary-soft); border: 1px solid var(--primary-border);
+      color: var(--primary); font-family: inherit; font-size: 0.82rem; font-weight: 700;
+      padding: 0.44rem 0.92rem; border-radius: 9px; cursor: pointer; transition: all 0.18s ease;
+    }
+    .res-toggle:hover { background: var(--primary); color: #fff; }
+
+    .res-box {
+      margin-top: 1rem; padding: 1.35rem 1.45rem; border-radius: var(--radius-md);
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-left: 5px solid var(--primary); display: none;
+    }
+    .res-box.open { display: block; animation: fadeSlide 0.2s ease; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .res-header {
+      font-family: var(--font-display); font-size: 0.8rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary); margin-bottom: 0.9rem;
+    }
+
+    .step-list { list-style: none; display: grid; gap: 0.95rem; }
+    .step-item { display: flex; align-items: flex-start; gap: 0.78rem; font-size: 0.94rem; color: var(--text-secondary); }
+    .step-badge {
+      width: 25px; height: 25px; border-radius: 50%; background: var(--primary); color: #fff;
+      font-family: var(--font-display); font-weight: 800; font-size: 0.76rem;
+      display: grid; place-items: center; flex-shrink: 0; margin-top: 1px;
+    }
+    .step-body { flex: 1; min-width: 0; }
+    .step-body strong { color: var(--text); }
+
+    .eq-stack {
+      margin-top: 0.55rem; padding: 0.8rem 1rem; background: var(--bg-math);
+      border: 1px solid var(--border); border-radius: 12px;
+      display: flex; flex-direction: column; gap: 0.6rem; overflow-x: auto;
+    }
+    .eq-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.85rem; flex-wrap: wrap; padding-bottom: 0.5rem; border-bottom: 1px dashed var(--border);
+    }
+    .eq-row:last-child { padding-bottom: 0; border-bottom: none; }
+    .eq-math { font-size: 1rem; color: var(--text); white-space: nowrap; }
+    .eq-note {
+      font-size: 0.76rem; font-weight: 600; color: var(--text-muted);
+      background: var(--bg-elevated); padding: 0.18rem 0.58rem; border-radius: 999px;
+      border: 1px solid var(--border); white-space: nowrap;
+    }
+
+    /* Atom Conservation Table */
+    .atom-section-lbl {
+      margin-top: 1rem; margin-bottom: 0.45rem;
+      font-family: var(--font-display); font-size: 0.74rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted);
+    }
+    .atom-table {
+      width: 100%; border-collapse: separate; border-spacing: 0;
+      border-radius: 11px; overflow: hidden; border: 1px solid var(--border);
+      background: var(--bg-math); font-size: 0.86rem;
+    }
+    .atom-table th, .atom-table td {
+      padding: 0.52rem 0.75rem; text-align: center;
+      border-bottom: 1px solid var(--border); border-right: 1px solid var(--border);
+    }
+    .atom-table th:first-child, .atom-table td:first-child { text-align: left; }
+    .atom-table tr:last-child td { border-bottom: none; }
+    .atom-table th:last-child, .atom-table td:last-child { border-right: none; }
+    .atom-table thead th { background: var(--bg-elevated); font-family: var(--font-display); font-weight: 800; font-size: 0.78rem; color: var(--text-secondary); }
+    .atom-table .chk-ok { color: var(--ok-text); font-weight: 800; }
+
+    .tip-note {
+      margin-top: 0.85rem; padding: 0.78rem 1rem; border-radius: 11px;
+      background: var(--accent-blue-soft); border-left: 3.5px solid var(--accent-blue);
+      font-size: 0.87rem; color: var(--text-secondary);
+    }
+    .tip-note strong { color: var(--accent-blue); }
+
+    .final-ans {
+      margin-top: 1rem; padding: 0.8rem 1.05rem; border-radius: 12px;
+      background: var(--ok-bg); border: 1.5px solid var(--ok-border); color: var(--ok-text);
+      font-family: var(--font-display); font-weight: 800; font-size: 0.95rem;
+      display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;
+    }
+
+    .gabarito-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.7rem; margin: 2rem 0 2.5rem;
+      box-shadow: var(--shadow-md); scroll-margin-top: 112px;
+    }
+    .gabarito-card h2 { font-family: var(--font-display); font-size: 1.24rem; font-weight: 800; margin-bottom: 1rem; }
+    .gabarito-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 0.55rem; }
+    .gab-item {
+      background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px;
+      padding: 0.6rem 0.8rem; font-size: 0.88rem; font-weight: 600;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .gab-item strong { color: var(--primary); font-family: var(--font-display); }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 1.6rem 0 2.5rem;
+      text-align: center; font-size: 0.84rem; color: var(--text-muted);
+    }
+    footer strong { color: var(--text); }
+
+    .katex { font-size: 1.03em; }
+
+    @media (max-width: 820px) {
+      .macho-grid { grid-template-columns: repeat(3, 1fr); }
+      .options-grid-5 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .hero-card, .q-card { padding: 1.2rem; }
+      .macho-grid { grid-template-columns: repeat(2, 1fr); }
+      .options-grid-5 { grid-template-columns: 1fr; }
+      .res-box { padding: 1.05rem; }
+    }
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .topbar, .controls-bar, .res-toggle { display: none !important; }
+      .q-card, .hero-card, .gabarito-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-card.hidden { display: block !important; }
+      .res-box { display: block !important; background: #f8fafc !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <a href="#topo" class="brand" aria-label="Educamob Mob.me">
+          <div class="brand-mark">M</div>
+          <div class="brand-text">
+            <span class="brand-name">educa<span>mob</span> · mob.me</span>
+            <span class="brand-sub">Química · Balanceamento de Equações Químicas</span>
+          </div>
+        </a>
+        <div class="topbar-actions">
+          <div class="stat-pill">Acertos: <strong id="stat-score">0/15</strong></div>
+          <a href="#gabarito" class="btn-ghost">📋 Gabarito</a>
+          <button type="button" class="btn-ghost" id="btn-print" title="Imprimir ou salvar em PDF">🖨️ PDF</button>
+          <button type="button" class="btn-ghost" id="btn-theme" title="Alternar modo claro/escuro">🌙 Escuro</button>
+        </div>
+      </div>
+    </div>
+    <div class="subbar">
+      <div class="container">
+        <nav class="q-nav" aria-label="Navegação rápida entre as 15 questões">
+          <span class="q-nav-label">Ir para:</span>
+          <a class="q-jump" href="#q1">Q1</a><a class="q-jump" href="#q2">Q2</a><a class="q-jump" href="#q3">Q3</a><a class="q-jump" href="#q4">Q4</a><a class="q-jump" href="#q5">Q5</a><a class="q-jump" href="#q6">Q6</a><a class="q-jump" href="#q7">Q7</a><a class="q-jump" href="#q8">Q8</a><a class="q-jump" href="#q9">Q9</a><a class="q-jump" href="#q10">Q10</a><a class="q-jump" href="#q11">Q11</a><a class="q-jump" href="#q12">Q12</a><a class="q-jump" href="#q13">Q13</a><a class="q-jump" href="#q14">Q14</a><a class="q-jump" href="#q15">Q15</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="topo">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-badges">
+          <span class="badge badge-primary">⚗️ Química · Acervo Oficial Mob.me</span>
+          <span class="badge badge-neutral">15 Equações para Balancear</span>
+          <span class="badge badge-neutral">5 Fáceis · 5 Médias · 5 Difíceis</span>
+        </div>
+        <h1>Balanceamento de Equações Químicas — Lista Resolvida</h1>
+        <p>
+          15 exercícios de balanceamento extraídos diretamente do acervo da <strong>Mob.me</strong> (5 de cada nível), todos com equações químicas reais para balancear, <strong>resolução passo a passo pelo método MACHO</strong> e tabela de conferência de átomos em cada questão.
+        </p>
+
+        <div class="macho-grid" aria-label="Ordem da Regra do MACHO">
+          <div class="macho-card">
+            <div class="macho-letter">M</div>
+            <div class="macho-name">Metais</div>
+            <div class="macho-ex">Na, K, Fe, Al, Ba</div>
+          </div>
+          <div class="macho-card">
+            <div class="macho-letter">A</div>
+            <div class="macho-name">Ametais</div>
+            <div class="macho-ex">S, N, P, Cl (exc. C, H, O)</div>
+          </div>
+          <div class="macho-card">
+            <div class="macho-letter">C</div>
+            <div class="macho-name">Carbono</div>
+            <div class="macho-ex">C (orgânicas e CO₂)</div>
+          </div>
+          <div class="macho-card">
+            <div class="macho-letter">H</div>
+            <div class="macho-name">Hidrogênio</div>
+            <div class="macho-ex">H (ácidos, bases, H₂O)</div>
+          </div>
+          <div class="macho-card">
+            <div class="macho-letter">O</div>
+            <div class="macho-name">Oxigênio</div>
+            <div class="macho-ex">O (sempre por último!)</div>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="segmented" role="tablist" aria-label="Modo de exibição das resoluções">
+            <button type="button" class="seg-btn active" id="mode-estudo" role="tab" aria-selected="true">📖 Ver resoluções</button>
+            <button type="button" class="seg-btn" id="mode-pratica" role="tab" aria-selected="false">🎯 Modo Prática</button>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Filtro por dificuldade">
+            <button type="button" class="seg-btn active" data-filter="todos">Todas (15)</button>
+            <button type="button" class="seg-btn" data-filter="facil">🟢 Fácil (5)</button>
+            <button type="button" class="seg-btn" data-filter="medio">🟡 Médio (5)</button>
+            <button type="button" class="seg-btn" data-filter="dificil">🔴 Difícil (5)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="questions-root">
+    <article class="q-card" id="q1" data-level="facil" data-answer="D">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 01</span>
+          <span class="q-tag lvl-facil">Fácil</span>
+          <span class="q-tag">Síntese do Vapor d'Água</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EF09CI01-q11</span>
+      </div>
+      <div class="q-stem"><p>No estudo da síntese gasosa, um estudante necessita expressar simbolicamente o rearranjo microscópico dos átomos na produção de vapor d'água a partir de hidrogênio e oxigênio moleculares. Para satisfazer a conservação dos átomos de cada elemento químico, qual equação estequiométrica com menores coeficientes inteiros deve ser empregada?</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{H}_2(g) + \text{O}_2(g) \longrightarrow \text{H}_2\text{O}(g)"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 1">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span><span data-tex="1\,\text{H}_2(g) + 1\,\text{O}_2(g) \longrightarrow 1\,\text{H}_2\text{O}_2(aq)"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span><span data-tex="1\,\text{H}_2(g) + 2\,\text{O}_2(g) \longrightarrow 1\,\text{H}_2\text{O}(g)"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span><span data-tex="4\,\text{H}_2(g) + 1\,\text{O}_2(g) \longrightarrow 2\,\text{H}_2\text{O}(g)"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span><span data-tex="2\,\text{H}_2(g) + 1\,\text{O}_2(g) \longrightarrow 2\,\text{H}_2\text{O}(g)"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span><span data-tex="1\,\text{H}(g) + 1\,\text{O}(g) \longrightarrow 1\,\text{HO}(g)"></span></span></button>
+      </div>
+      <div class="opt-feedback" id="fb-1"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-1">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-1">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Ajuste o Oxigênio (O) sem mudar as fórmulas:</strong><br>Nos reagentes temos 2 átomos de oxigênio (em O₂), mas na água (H₂O) há apenas 1. Colocamos coeficiente <strong>2</strong> na frente da água:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{H}_2 + 1\,\text{O}_2 \longrightarrow \mathbf{2}\,\text{H}_2\text{O}"></div><span class="eq-note">Agora temos 2 O de cada lado</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Ajuste o Hidrogênio (H) nos reagentes:</strong><br>Com 2 moléculas de água, ficamos com 2 × 2 = <strong>4 átomos de H</strong> nos produtos. Colocamos coeficiente <strong>2</strong> na frente do H₂:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{H}_2(g) + \mathbf{1}\,\text{O}_2(g) \longrightarrow \mathbf{2}\,\text{H}_2\text{O}(g)"></div><span class="eq-note">Equação balanceada!</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>H (Hidrogênio)</strong></td><td>2 × 2 = 4</td><td>2 × 2 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>1 × 2 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa d) <span data-tex="2\,\text{H}_2(g) + 1\,\text{O}_2(g) \longrightarrow 2\,\text{H}_2\text{O}(g)"></span></div>
+      </div>
+    </article>
+    <article class="q-card" id="q2" data-level="facil" data-answer="B">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 02</span>
+          <span class="q-tag lvl-facil">Fácil</span>
+          <span class="q-tag">Síntese da Amônia (Processo Haber-Bosch)</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q23</span>
+      </div>
+      <div class="q-stem"><p>Na síntese industrial da amônia desenvolvida por Haber e Bosch, <span data-tex="\text{N}_2(g) + \text{H}_2(g) \rightleftharpoons \text{NH}_3(g)"></span>, para cada mol de nitrogênio consumido, a quantidade em mols de hidrogênio necessária e de amônia produzida são, respectivamente:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{N}_2(g) + \text{H}_2(g) \rightleftharpoons \text{NH}_3(g)"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 2">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>1 mol de <span data-tex="\text{H}_2"></span> e 2 mols de <span data-tex="\text{NH}_3"></span>.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>3 mols de <span data-tex="\text{H}_2"></span> e 2 mols de <span data-tex="\text{NH}_3"></span>.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>2 mols de <span data-tex="\text{H}_2"></span> e 3 mols de <span data-tex="\text{NH}_3"></span>.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>3 mols de <span data-tex="\text{H}_2"></span> e 1 mol de <span data-tex="\text{NH}_3"></span>.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>6 mols de <span data-tex="\text{H}_2"></span> e 4 mols de <span data-tex="\text{NH}_3"></span>.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-2"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-2">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-2">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Comece pelo Ametal Nitrogênio (regra do MACHO):</strong><br>Fixando <strong>1</strong> para o N₂, temos 2 átomos de N na esquerda. Logo precisamos de coeficiente <strong>2</strong> no NH₃:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{N}_2 + \text{H}_2 \rightleftharpoons \mathbf{2}\,\text{NH}_3"></div><span class="eq-note">2 N nos dois lados</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Acerte o Hidrogênio (H):</strong><br>Em 2 NH₃ temos 2 × 3 = <strong>6 átomos de H</strong>. Como cada H₂ traz 2 átomos, dividimos 6 ÷ 2 = <strong>3</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{N}_2(g) + \mathbf{3}\,\text{H}_2(g) \rightleftharpoons \mathbf{2}\,\text{NH}_3(g)"></div><span class="eq-note">Proporção 1 : 3 : 2</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>N (Nitrogênio)</strong></td><td>1 × 2 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>3 × 2 = 6</td><td>2 × 3 = 6</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa b) 3 mols de <span data-tex="\text{H}_2"></span> e 2 mols de <span data-tex="\text{NH}_3"></span>.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q3" data-level="facil" data-answer="E">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 03</span>
+          <span class="q-tag lvl-facil">Fácil</span>
+          <span class="q-tag">Formação da Magnetita (Óxido de Ferro)</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EF09CI01-q29</span>
+      </div>
+      <div class="q-stem"><p>Ao balancear a equação química <span data-tex="\text{Fe} + \text{O}_2 \longrightarrow \text{Fe}_3\text{O}_4"></span>, quais coeficientes inteiros mínimos devem ser atribuídos aos reagentes e produtos?</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{Fe} + \text{O}_2 \longrightarrow \text{Fe}_3\text{O}_4"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 3">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span><span data-tex="1\,\text{Fe} + 2\,\text{O}_2 \longrightarrow 1\,\text{Fe}_3\text{O}_4"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span><span data-tex="3\,\text{Fe} + 4\,\text{O}_2 \longrightarrow 2\,\text{Fe}_3\text{O}_4"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span><span data-tex="6\,\text{Fe} + 2\,\text{O}_2 \longrightarrow 2\,\text{Fe}_3\text{O}_4"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span><span data-tex="2\,\text{Fe} + 3\,\text{O}_2 \longrightarrow 1\,\text{Fe}_3\text{O}_4"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span><span data-tex="3\,\text{Fe} + 2\,\text{O}_2 \longrightarrow 1\,\text{Fe}_3\text{O}_4"></span></span></button>
+      </div>
+      <div class="opt-feedback" id="fb-3"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-3">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-3">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Comece pelo Metal Ferro (regra do MACHO):</strong><br>Fixando <strong>1</strong> para a fórmula maior (Fe₃O₄), temos <strong>3 átomos de Fe</strong> nos produtos. Colocamos <strong>3</strong> na frente do Fe:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{3}\,\text{Fe} + \text{O}_2 \longrightarrow \mathbf{1}\,\text{Fe}_3\text{O}_4"></div><span class="eq-note">3 Fe nos dois lados</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Finalize com o Oxigênio (O):</strong><br>Em 1 Fe₃O₄ há <strong>4 átomos de O</strong>. Como o O₂ vem em pares, precisamos de 4 ÷ 2 = <strong>2</strong> moléculas de O₂:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{3}\,\text{Fe} + \mathbf{2}\,\text{O}_2 \longrightarrow \mathbf{1}\,\text{Fe}_3\text{O}_4"></div><span class="eq-note">Equação balanceada!</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Fe (Ferro)</strong></td><td>3 × 1 = 3</td><td>1 × 3 = 3</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>2 × 2 = 4</td><td>1 × 4 = 4</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa e) <span data-tex="3\,\text{Fe} + 2\,\text{O}_2 \longrightarrow 1\,\text{Fe}_3\text{O}_4"></span></div>
+      </div>
+    </article>
+    <article class="q-card" id="q4" data-level="facil" data-answer="B">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 04</span>
+          <span class="q-tag lvl-facil">Fácil</span>
+          <span class="q-tag">Neutralização de KOH com Ácido Sulfúrico</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI2-C03-q20</span>
+      </div>
+      <div class="q-stem"><p>Uma solução aquosa de hidróxido de potássio (<span data-tex="\text{KOH}"></span>) é neutralizada com ácido sulfúrico (<span data-tex="\text{H}_2\text{SO}_4"></span>). A equação química balanceada que representa essa transformação é:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{KOH} + \text{H}_2\text{SO}_4 \longrightarrow \text{K}_2\text{SO}_4 + \text{H}_2\text{O}"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 4">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span><span data-tex="\text{KOH} + \text{H}_2\text{SO}_4 \longrightarrow \text{KSO}_4 + \text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span><span data-tex="2\,\text{KOH} + \text{H}_2\text{SO}_4 \longrightarrow \text{K}_2\text{SO}_4 + 2\,\text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span><span data-tex="\text{KOH} + 2\,\text{H}_2\text{SO}_4 \longrightarrow \text{K(SO}_4)_2 + \text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span><span data-tex="3\,\text{KOH} + \text{H}_2\text{SO}_4 \longrightarrow \text{K}_3\text{SO}_4 + 3\,\text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span><span data-tex="2\,\text{KOH} + 2\,\text{H}_2\text{SO}_4 \longrightarrow 2\,\text{K}_2\text{SO}_4 + \text{H}_2\text{O}"></span></span></button>
+      </div>
+      <div class="opt-feedback" id="fb-4"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-4">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-4">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Ajuste o Metal (K) e o Ametal (S) pela ordem MACHO:</strong><br>O sal K₂SO₄ tem <strong>2 potássios (K)</strong> e <strong>1 enxofre (S)</strong>. Logo colocamos <strong>2</strong> em KOH e <strong>1</strong> em H₂SO₄:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{KOH} + \mathbf{1}\,\text{H}_2\text{SO}_4 \longrightarrow \mathbf{1}\,\text{K}_2\text{SO}_4 + \text{H}_2\text{O}"></div><span class="eq-note">2 K e 1 S balanceados</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Conte o Hidrogênio (H) e confira o Oxigênio (O):</strong><br>Nos reagentes há 2 H (de 2 KOH) + 2 H (de H₂SO₄) = <strong>4 átomos de H</strong>. Logo formamos <strong>2 H₂O</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{KOH} + \mathbf{1}\,\text{H}_2\text{SO}_4 \longrightarrow \mathbf{1}\,\text{K}_2\text{SO}_4 + \mathbf{2}\,\text{H}_2\text{O}"></div><span class="eq-note">Oxigênios fecham automaticamente (6 = 6)</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>K (Potássio)</strong></td><td>2 × 1 = 2</td><td>1 × 2 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>S (Enxofre)</strong></td><td>1 × 1 = 1</td><td>1 × 1 = 1</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>2 + 2 = 4</td><td>2 × 2 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>2 + 4 = 6</td><td>4 + 2 = 6</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa b) <span data-tex="2\,\text{KOH} + \text{H}_2\text{SO}_4 \longrightarrow \text{K}_2\text{SO}_4 + 2\,\text{H}_2\text{O}"></span></div>
+      </div>
+    </article>
+    <article class="q-card" id="q5" data-level="facil" data-answer="B">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 05</span>
+          <span class="q-tag lvl-facil">Fácil</span>
+          <span class="q-tag">Combustão Completa do Gás Propano</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EF09CI01-q18</span>
+      </div>
+      <div class="q-stem"><p>Qual equação representa corretamente a conservação de átomos para a combustão completa do gás propano (<span data-tex="\text{C}_3\text{H}_8"></span>) com oxigênio (<span data-tex="\text{O}_2"></span>)?</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{C}_3\text{H}_8 + \text{O}_2 \longrightarrow \text{CO}_2 + \text{H}_2\text{O}"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 5">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span><span data-tex="\text{C}_3\text{H}_8 + \text{O}_2 \longrightarrow \text{CO}_2 + \text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span><span data-tex="\text{C}_3\text{H}_8 + 5\,\text{O}_2 \longrightarrow 3\,\text{CO}_2 + 4\,\text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span><span data-tex="\text{C}_3\text{H}_8 + 3\,\text{O}_2 \longrightarrow 3\,\text{CO}_2 + 8\,\text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span><span data-tex="2\,\text{C}_3\text{H}_8 + 5\,\text{O}_2 \longrightarrow 6\,\text{CO}_2 + 4\,\text{H}_2\text{O}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span><span data-tex="\text{C}_3\text{H}_8 + 10\,\text{O}_2 \longrightarrow 3\,\text{CO}_2 + 4\,\text{H}_2\text{O}"></span></span></button>
+      </div>
+      <div class="opt-feedback" id="fb-5"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-5">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-5">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Aplique a ordem C → H → O (parte final do MACHO):</strong><br>Fixando <strong>1</strong> para o propano (C₃H₈), temos 3 carbonos e 8 hidrogênios:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{C}: \; 3 \text{ no } \text{C}_3\text{H}_8 \implies \mathbf{3}\,\text{CO}_2"></div><span class="eq-note">3 carbonos nos dois lados</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{H}: \; 8 \text{ no } \text{C}_3\text{H}_8 \implies \mathbf{4}\,\text{H}_2\text{O}"></div><span class="eq-note">4 × 2 = 8 hidrogênios</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Some os oxigênios nos produtos e ache o coeficiente de O₂:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{O nos produtos} = (3 \times 2) + (4 \times 1) = 6 + 4 = 10"></div><span class="eq-note">Total de átomos de O</span></div><div class="eq-row"><div class="eq-math" data-tex="10 \div 2 = \mathbf{5}\,\text{O}_2"></div><span class="eq-note">Cada O₂ fornece 2 átomos</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{C}_3\text{H}_8 + \mathbf{5}\,\text{O}_2 \longrightarrow \mathbf{3}\,\text{CO}_2 + \mathbf{4}\,\text{H}_2\text{O}"></div><span class="eq-note">Equação balanceada!</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>C (Carbono)</strong></td><td>1 × 3 = 3</td><td>3 × 1 = 3</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>1 × 8 = 8</td><td>4 × 2 = 8</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>5 × 2 = 10</td><td>6 + 4 = 10</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa b) <span data-tex="\text{C}_3\text{H}_8 + 5\,\text{O}_2 \longrightarrow 3\,\text{CO}_2 + 4\,\text{H}_2\text{O}"></span></div>
+      </div>
+    </article>
+    <article class="q-card" id="q6" data-level="medio" data-answer="D">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 06</span>
+          <span class="q-tag lvl-medio">Médio</span>
+          <span class="q-tag">Neutralização de Ácido Sulfúrico com Soda Cáustica</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EF09CI01-q24</span>
+      </div>
+      <div class="q-stem"><p>Considere a reação de neutralização total entre ácido sulfúrico e hidróxido de sódio: <span data-tex="a\,\text{H}_2\text{SO}_4 + b\,\text{NaOH} \longrightarrow c\,\text{Na}_2\text{SO}_4 + d\,\text{H}_2\text{O}"></span>. Quais coeficientes estequiométricos inteiros mínimos <strong>(a, b, c, d)</strong> tornam a equação balanceada?</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="a\,\text{H}_2\text{SO}_4 + b\,\text{NaOH} \longrightarrow c\,\text{Na}_2\text{SO}_4 + d\,\text{H}_2\text{O}"></div>
+      </div>
+      <div class="options-grid-5" role="radiogroup" aria-label="Alternativas da Questão 6">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>1, 1, 1, 1</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>2, 1, 2, 1</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>1, 2, 2, 1</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>1, 2, 1, 2</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>2, 2, 1, 2</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-6"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-6">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-6">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Siga o MACHO: primeiro o Metal (Na), depois o Ametal (S):</strong><br>Fixando <strong>c = 1</strong> em Na₂SO₄, temos 2 sódios e 1 enxofre:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{Na}: \; 2 \text{ em } \text{Na}_2\text{SO}_4 \implies b = \mathbf{2}\,\text{NaOH}"></div><span class="eq-note">Metal acertado</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{S}: \; 1 \text{ em } \text{Na}_2\text{SO}_4 \implies a = \mathbf{1}\,\text{H}_2\text{SO}_4"></div><span class="eq-note">Ametal acertado</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Acerte o Hidrogênio (H) e confira o Oxigênio (O):</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{H nos reagentes} = 2\text{ (do ácido)} + 2\text{ (de }2\,\text{NaOH)} = 4"></div><span class="eq-note">Total de H</span></div><div class="eq-row"><div class="eq-math" data-tex="4 \div 2 = d = \mathbf{2}\,\text{H}_2\text{O}"></div><span class="eq-note">2 águas formadas</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{H}_2\text{SO}_4 + \mathbf{2}\,\text{NaOH} \longrightarrow \mathbf{1}\,\text{Na}_2\text{SO}_4 + \mathbf{2}\,\text{H}_2\text{O}"></div><span class="eq-note">Coeficientes: 1, 2, 1, 2</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Na (Sódio)</strong></td><td>2 × 1 = 2</td><td>1 × 2 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>S (Enxofre)</strong></td><td>1 × 1 = 1</td><td>1 × 1 = 1</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>2 + 2 = 4</td><td>2 × 2 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>4 + 2 = 6</td><td>4 + 2 = 6</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa d) 1, 2, 1, 2</div>
+      </div>
+    </article>
+    <article class="q-card" id="q7" data-level="medio" data-answer="C">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 07</span>
+          <span class="q-tag lvl-medio">Médio</span>
+          <span class="q-tag">Combustão Completa do Etanol</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EF09CI01-q26</span>
+      </div>
+      <div class="q-stem"><p>Balanceie a equação química de combustão do etanol líquido (álcool comum): <span data-tex="\text{C}_2\text{H}_5\text{OH} + \text{O}_2 \longrightarrow \text{CO}_2 + \text{H}_2\text{O}"></span>. A soma de todos os coeficientes estequiométricos inteiros mínimos dessa reação é igual a:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{C}_2\text{H}_5\text{OH} + \text{O}_2 \longrightarrow \text{CO}_2 + \text{H}_2\text{O}"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 7">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>7 (sendo <span data-tex="1\,\text{C}_2\text{H}_5\text{OH} + 2\,\text{O}_2 \longrightarrow 2\,\text{CO}_2 + 2\,\text{H}_2\text{O}"></span>).</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>11 (sendo <span data-tex="2\,\text{C}_2\text{H}_5\text{OH} + 5\,\text{O}_2 \longrightarrow 2\,\text{CO}_2 + 2\,\text{H}_2\text{O}"></span>).</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>9 (sendo <span data-tex="1\,\text{C}_2\text{H}_5\text{OH} + 3\,\text{O}_2 \longrightarrow 2\,\text{CO}_2 + 3\,\text{H}_2\text{O}"></span>).</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>6 (sendo <span data-tex="1\,\text{C}_2\text{H}_5\text{OH} + 1\,\text{O}_2 \longrightarrow 2\,\text{CO}_2 + 2\,\text{H}_2\text{O}"></span>).</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>12 (sendo <span data-tex="2\,\text{C}_2\text{H}_5\text{OH} + 4\,\text{O}_2 \longrightarrow 4\,\text{CO}_2 + 2\,\text{H}_2\text{O}"></span>).</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-7"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-7">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-7">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Acerte Carbono (C) e Hidrogênio (H) primeiro:</strong><br>Atenção ao etanol C₂H₅OH: ele tem <strong>2 carbonos</strong> e <strong>5 + 1 = 6 hidrogênios</strong>!<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{C}: \; 2 \implies \mathbf{2}\,\text{CO}_2"></div><span class="eq-note">2 carbonos</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{H}: \; 5 + 1 = 6 \implies \mathbf{3}\,\text{H}_2\text{O}"></div><span class="eq-note">3 × 2 = 6 hidrogênios</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Desconte o oxigênio que já está no etanol!:</strong><br>Nos produtos há (2 × 2) + (3 × 1) = <strong>7 átomos de O</strong>. Como 1 átomo de O já existe dentro da molécula de C₂H₅OH, o gás O₂ só precisa fornecer os <strong>6 restantes</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{O faltantes} = 7 - 1 = 6 \implies 6 \div 2 = \mathbf{3}\,\text{O}_2"></div><span class="eq-note">Cuidado clássico com álcoois!</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{C}_2\text{H}_5\text{OH} + \mathbf{3}\,\text{O}_2 \longrightarrow \mathbf{2}\,\text{CO}_2 + \mathbf{3}\,\text{H}_2\text{O}"></div><span class="eq-note">Soma = 1 + 3 + 2 + 3 = 9</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>C (Carbono)</strong></td><td>1 × 2 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>1 × 6 = 6</td><td>3 × 2 = 6</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>1 + 6 = 7</td><td>4 + 3 = 7</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa c) 9 (1 + 3 + 2 + 3 = 9).</div>
+      </div>
+    </article>
+    <article class="q-card" id="q8" data-level="medio" data-answer="B">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 08</span>
+          <span class="q-tag lvl-medio">Médio</span>
+          <span class="q-tag">Equação Global da Fotossíntese</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EF09CI01-q31</span>
+      </div>
+      <div class="q-stem"><p>Analise a equação não balanceada da fotossíntese: <span data-tex="\text{CO}_2 + \text{H}_2\text{O} \longrightarrow \text{C}_6\text{H}_{12}\text{O}_6 + \text{O}_2"></span>. Quais são os coeficientes estequiométricos de <span data-tex="\text{CO}_2"></span>, <span data-tex="\text{H}_2\text{O}"></span> e <span data-tex="\text{O}_2"></span> que satisfazem a conservação de átomos quando o coeficiente da glicose (<span data-tex="\text{C}_6\text{H}_{12}\text{O}_6"></span>) for igual a 1?</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{CO}_2 + \text{H}_2\text{O} \longrightarrow \text{C}_6\text{H}_{12}\text{O}_6 + \text{O}_2"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 8">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>1, 6 e 6 (<span data-tex="1\,\text{CO}_2 + 6\,\text{H}_2\text{O} \longrightarrow 1\,\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2"></span>)</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>6, 6 e 6 (<span data-tex="6\,\text{CO}_2 + 6\,\text{H}_2\text{O} \longrightarrow 1\,\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2"></span>)</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>6, 12 e 6 (<span data-tex="6\,\text{CO}_2 + 12\,\text{H}_2\text{O} \longrightarrow 1\,\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2"></span>)</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>3, 3 e 3 (<span data-tex="3\,\text{CO}_2 + 3\,\text{H}_2\text{O} \longrightarrow 1\,\text{C}_6\text{H}_{12}\text{O}_6 + 3\,\text{O}_2"></span>)</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>12, 6 e 12 (<span data-tex="12\,\text{CO}_2 + 6\,\text{H}_2\text{O} \longrightarrow 1\,\text{C}_6\text{H}_{12}\text{O}_6 + 12\,\text{O}_2"></span>)</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-8"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-8">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-8">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Parta da glicose (coeficiente 1) para acertar C e H:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{C}: \; 6 \text{ na glicose} \implies \mathbf{6}\,\text{CO}_2"></div><span class="eq-note">6 carbonos</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{H}: \; 12 \text{ na glicose} \implies \mathbf{6}\,\text{H}_2\text{O}"></div><span class="eq-note">6 × 2 = 12 hidrogênios</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Conte os oxigênios da esquerda e desconte os 6 da glicose:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{O nos reagentes} = (6 \times 2) + (6 \times 1) = 12 + 6 = 18"></div><span class="eq-note">Total de O na esquerda</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{O para o gás } \text{O}_2 = 18 - 6 = 12 \implies 12 \div 2 = \mathbf{6}\,\text{O}_2"></div><span class="eq-note">Descontando os 6 O da glicose</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{6}\,\text{CO}_2 + \mathbf{6}\,\text{H}_2\text{O} \longrightarrow \mathbf{1}\,\text{C}_6\text{H}_{12}\text{O}_6 + \mathbf{6}\,\text{O}_2"></div><span class="eq-note">Coeficientes: 6, 6 e 6</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>C (Carbono)</strong></td><td>6 × 1 = 6</td><td>1 × 6 = 6</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>6 × 2 = 12</td><td>1 × 12 = 12</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>12 + 6 = 18</td><td>6 + 12 = 18</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa b) 6, 6 e 6.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q9" data-level="medio" data-answer="B">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 09</span>
+          <span class="q-tag lvl-medio">Médio</span>
+          <span class="q-tag">Redução da Hematita no Alto-Forno</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q31</span>
+      </div>
+      <div class="q-stem"><p>No alto-forno siderúrgico, o minério hematita reage com monóxido de carbono: <span data-tex="\text{Fe}_2\text{O}_3 + \text{CO} \longrightarrow \text{Fe} + \text{CO}_2"></span>. Os coeficientes estequiométricos inteiros que balanceiam essa equação na ordem dada são:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{Fe}_2\text{O}_3 + \text{CO} \longrightarrow \text{Fe} + \text{CO}_2"></div>
+      </div>
+      <div class="options-grid-5" role="radiogroup" aria-label="Alternativas da Questão 9">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>1, 2, 2, 2.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>1, 3, 2, 3.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>2, 3, 4, 3.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>1, 1, 2, 1.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>2, 6, 4, 6.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-9"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-9">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-9">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Comece pelo Metal Ferro (Fe):</strong><br>Fixando <strong>1</strong> em Fe₂O₃, temos 2 átomos de Fe, o que exige <strong>2 Fe</strong> nos produtos:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{Fe}_2\text{O}_3 + \text{CO} \longrightarrow \mathbf{2}\,\text{Fe} + \text{CO}_2"></div><span class="eq-note">2 ferros balanceados</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Observe o papel do CO capturando os oxigênios da hematita:</strong><br>Cada molécula de CO ganha 1 oxigênio para virar CO₂. Como a hematita (1 Fe₂O₃) libera <strong>3 oxigênios</strong>, precisamos exatamente de <strong>3 CO</strong>, formando <strong>3 CO₂</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{Fe}_2\text{O}_3 + \mathbf{3}\,\text{CO} \longrightarrow \mathbf{2}\,\text{Fe} + \mathbf{3}\,\text{CO}_2"></div><span class="eq-note">Menores inteiros: 1, 3, 2, 3</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Fe (Ferro)</strong></td><td>1 × 2 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>C (Carbono)</strong></td><td>3 × 1 = 3</td><td>3 × 1 = 3</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>3 + 3 = 6</td><td>3 × 2 = 6</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        <div class="tip-note"><strong>💡 Atenção à alternativa e):</strong> (2, 6, 4, 6) também conserva átomos, mas é o dobro de (1, 3, 2, 3) — no balanceamento padrão usamos sempre os <strong>menores coeficientes inteiros</strong>.</div>
+        <div class="final-ans">✅ Gabarito: Alternativa b) 1, 3, 2, 3.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q10" data-level="medio" data-answer="C">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 10</span>
+          <span class="q-tag lvl-medio">Médio</span>
+          <span class="q-tag">Neutralização de Hidróxido de Alumínio e Ácido Sulfúrico</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q33</span>
+      </div>
+      <div class="q-stem"><p>Na reação de neutralização entre o hidróxido de alumínio e o ácido sulfúrico, <span data-tex="\text{Al(OH)}_3 + \text{H}_2\text{SO}_4 \longrightarrow \text{Al}_2(\text{SO}_4)_3 + \text{H}_2\text{O}"></span>, a soma de todos os coeficientes estequiométricos inteiros é:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{Al(OH)}_3 + \text{H}_2\text{SO}_4 \longrightarrow \text{Al}_2(\text{SO}_4)_3 + \text{H}_2\text{O}"></div>
+      </div>
+      <div class="options-grid-5" role="radiogroup" aria-label="Alternativas da Questão 10">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>8.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>10.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>12.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>14.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>16.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-10"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-10">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-10">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Fixe 1 no sal Al₂(SO₄)₃ e aplique MACHO (Al → S):</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{Al}: \; 2 \text{ no sal} \implies \mathbf{2}\,\text{Al(OH)}_3"></div><span class="eq-note">Metal alumínio</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{S}: \; 3 \text{ no sal} \implies \mathbf{3}\,\text{H}_2\text{SO}_4"></div><span class="eq-note">Ametal enxofre (3 grupos SO₄)</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Conte os Hidrogênios para acertar a água e some os coeficientes:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{H nos reagentes} = (2 \times 3) + (3 \times 2) = 6 + 6 = 12"></div><span class="eq-note">Total de hidrogênios</span></div><div class="eq-row"><div class="eq-math" data-tex="12 \div 2 = \mathbf{6}\,\text{H}_2\text{O}"></div><span class="eq-note">6 moléculas de água</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{Al(OH)}_3 + \mathbf{3}\,\text{H}_2\text{SO}_4 \longrightarrow \mathbf{1}\,\text{Al}_2(\text{SO}_4)_3 + \mathbf{6}\,\text{H}_2\text{O}"></div><span class="eq-note">Equação completa</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Soma} = 2 + 3 + 1 + 6 = 12"></div><span class="eq-note">Soma dos coeficientes</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Al (Alumínio)</strong></td><td>2 × 1 = 2</td><td>1 × 2 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>S (Enxofre)</strong></td><td>3 × 1 = 3</td><td>1 × 3 = 3</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>6 + 6 = 12</td><td>6 × 2 = 12</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>6 + 12 = 18</td><td>12 + 6 = 18</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa c) 12.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q11" data-level="dificil" data-answer="A">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 11</span>
+          <span class="q-tag lvl-dificil">Difícil</span>
+          <span class="q-tag">Formação da Ferrugem Hidratada</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q25</span>
+      </div>
+      <div class="q-stem"><p>A formação da ferrugem hidratada em estruturas metálicas costeiras pode ser representada de forma simplificada pela equação não balanceada <span data-tex="\text{Fe}(s) + \text{O}_2(g) + \text{H}_2\text{O}(l) \longrightarrow \text{Fe(OH)}_3(s)"></span>. Os menores coeficientes estequiométricos inteiros que balanceiam essa equação são:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{Fe}(s) + \text{O}_2(g) + \text{H}_2\text{O}(l) \longrightarrow \text{Fe(OH)}_3(s)"></div>
+      </div>
+      <div class="options-grid-5" role="radiogroup" aria-label="Alternativas da Questão 11">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>4, 3, 6 e 4.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>2, 1, 2 e 2.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>1, 1, 1 e 1.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>4, 2, 3 e 4.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>2, 3, 4 e 2.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-11"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-11">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-11">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Comece fixando 1 em Fe(OH)₃ e aceite frações temporárias:</strong><br>Em 1 Fe(OH)₃ há 1 Fe, 3 H e 3 O. Acertando Fe e H primeiro:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{Fe}: \; 1 \implies \mathbf{1}\,\text{Fe}"></div><span class="eq-note">1 ferro</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{H}: \; 3 \implies \dfrac{3}{2}\,\text{H}_2\text{O}"></div><span class="eq-note">3/2 × 2 = 3 hidrogênios</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Ache a fração do O₂ descontando o O que já veio da água:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{O faltantes} = 3 - \dfrac{3}{2} = \dfrac{3}{2} \implies \dfrac{3}{2} \div 2 = \dfrac{3}{4}\,\text{O}_2"></div><span class="eq-note">Fração sobre 4</span></div><div class="eq-row"><div class="eq-math" data-tex="1\,\text{Fe} + \dfrac{3}{4}\,\text{O}_2 + \dfrac{3}{2}\,\text{H}_2\text{O} \longrightarrow 1\,\text{Fe(OH)}_3"></div><span class="eq-note">Equação fracionária</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Multiplique TODA a equação por 4 para eliminar os denominadores:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{4}\,\text{Fe}(s) + \mathbf{3}\,\text{O}_2(g) + \mathbf{6}\,\text{H}_2\text{O}(l) \longrightarrow \mathbf{4}\,\text{Fe(OH)}_3(s)"></div><span class="eq-note">Coeficientes: 4, 3, 6 e 4</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Fe (Ferro)</strong></td><td>4 × 1 = 4</td><td>4 × 1 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>6 × 2 = 12</td><td>4 × 3 = 12</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>6 + 6 = 12</td><td>4 × 3 = 12</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa a) 4, 3, 6 e 4.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q12" data-level="dificil" data-answer="C">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 12</span>
+          <span class="q-tag lvl-dificil">Difícil</span>
+          <span class="q-tag">Ustulação da Pirita (Produção de Ácido Sulfúrico)</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q43</span>
+      </div>
+      <div class="q-stem"><p>A ustulação da pirita (<span data-tex="\text{FeS}_2"></span>) é o primeiro passo para a fabricação de ácido sulfúrico: <span data-tex="a\,\text{FeS}_2(s) + b\,\text{O}_2(g) \longrightarrow c\,\text{Fe}_2\text{O}_3(s) + d\,\text{SO}_2(g)"></span>. Ao balancear essa equação com os menores coeficientes inteiros, a soma <span data-tex="(a + b + c + d)"></span> e o papel do <span data-tex="\text{SO}_2"></span> são:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="a\,\text{FeS}_2(s) + b\,\text{O}_2(g) \longrightarrow c\,\text{Fe}_2\text{O}_3(s) + d\,\text{SO}_2(g)"></div>
+      </div>
+      <div class="options-grid-1" role="radiogroup" aria-label="Alternativas da Questão 12">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>21; poluente que deve ser retido para conversão em trióxido de enxofre.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>25; gás inerte que é descartado diretamente pela chaminé fabril.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>25; insumo canalizado para os reatores de oxidação catalítica.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>29; subproduto sólido retido nos filtros de manga da caldeira.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>18; reagente redutor reciclado no aquecimento dos fornos.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-12"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-12">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-12">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Fixe 1 em Fe₂O₃ e ajuste Metal (Fe) e Ametal (S):</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{Fe}: \; 2 \text{ em } \text{Fe}_2\text{O}_3 \implies \mathbf{2}\,\text{FeS}_2"></div><span class="eq-note">2 ferros</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{S}: \; 2 \times 2 = 4 \text{ em } 2\,\text{FeS}_2 \implies \mathbf{4}\,\text{SO}_2"></div><span class="eq-note">4 enxofres</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Conte os oxigênios nos produtos e elimine a fração multiplicando por 2:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{O nos produtos} = (1 \times 3) + (4 \times 2) = 3 + 8 = 11"></div><span class="eq-note">Número ímpar → fração 11/2</span></div><div class="eq-row"><div class="eq-math" data-tex="2\,\text{FeS}_2 + \dfrac{11}{2}\,\text{O}_2 \longrightarrow 1\,\text{Fe}_2\text{O}_3 + 4\,\text{SO}_2"></div><span class="eq-note">Multiplicando tudo por 2:</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{4}\,\text{FeS}_2 + \mathbf{11}\,\text{O}_2 \longrightarrow \mathbf{2}\,\text{Fe}_2\text{O}_3 + \mathbf{8}\,\text{SO}_2"></div><span class="eq-note">Equação inteira mínima</span></div><div class="eq-row"><div class="eq-math" data-tex="a + b + c + d = 4 + 11 + 2 + 8 = 25"></div><span class="eq-note">Soma = 25; SO₂ segue para virar SO₃</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Fe (Ferro)</strong></td><td>4 × 1 = 4</td><td>2 × 2 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>S (Enxofre)</strong></td><td>4 × 2 = 8</td><td>8 × 1 = 8</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>11 × 2 = 22</td><td>6 + 16 = 22</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa c) 25; insumo canalizado para os reatores de oxidação catalítica.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q13" data-level="dificil" data-answer="C">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 13</span>
+          <span class="q-tag lvl-dificil">Difícil</span>
+          <span class="q-tag">Combustão Completa do Iso-Octano (Gasolina)</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q47</span>
+      </div>
+      <div class="q-stem"><p>O iso-octano (<span data-tex="\text{C}_8\text{H}_{18}"></span>) é o hidrocarboneto padrão de referência para avaliar a octanagem da gasolina. Ao efetuar o balanceamento de sua combustão completa com os menores coeficientes estequiométricos inteiros possíveis, a soma desses coeficientes atinge:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{C}_8\text{H}_{18} + \text{O}_2 \longrightarrow \text{CO}_2 + \text{H}_2\text{O}"></div>
+      </div>
+      <div class="options-grid-5" role="radiogroup" aria-label="Alternativas da Questão 13">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>45.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>53.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>61.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>69.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>72.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-13"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-13">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-13">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Ajuste C e H partindo de 1 mol de C₈H₁₈:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{C}: \; 8 \implies \mathbf{8}\,\text{CO}_2"></div><span class="eq-note">8 carbonos</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{H}: \; 18 \implies \mathbf{9}\,\text{H}_2\text{O}"></div><span class="eq-note">9 × 2 = 18 hidrogênios</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Some os oxigênios e multiplique tudo por 2 para tirar a fração:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{O nos produtos} = (8 \times 2) + (9 \times 1) = 16 + 9 = 25"></div><span class="eq-note">Ímpar → 25/2 O₂</span></div><div class="eq-row"><div class="eq-math" data-tex="1\,\text{C}_8\text{H}_{18} + \dfrac{25}{2}\,\text{O}_2 \longrightarrow 8\,\text{CO}_2 + 9\,\text{H}_2\text{O}"></div><span class="eq-note">Multiplicando tudo por 2:</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{C}_8\text{H}_{18} + \mathbf{25}\,\text{O}_2 \longrightarrow \mathbf{16}\,\text{CO}_2 + \mathbf{18}\,\text{H}_2\text{O}"></div><span class="eq-note">Menores inteiros</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Soma} = 2 + 25 + 16 + 18 = 61"></div><span class="eq-note">Soma total</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>C (Carbono)</strong></td><td>2 × 8 = 16</td><td>16 × 1 = 16</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>2 × 18 = 36</td><td>18 × 2 = 36</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>25 × 2 = 50</td><td>32 + 18 = 50</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa c) 61.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q14" data-level="dificil" data-answer="A">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 14</span>
+          <span class="q-tag lvl-dificil">Difícil</span>
+          <span class="q-tag">Neutralização de Ácido Fosfórico com Hidróxido de Bário</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q50</span>
+      </div>
+      <div class="q-stem"><p>A neutralização completa de uma solução de ácido fosfórico com hidróxido de bário forma água líquida e um precipitado de fosfato de bário. Ao escrever a equação com coeficientes mínimos inteiros, os coeficientes do ácido e do sal gerado são:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="\text{H}_3\text{PO}_4 + \text{Ba(OH)}_2 \longrightarrow \text{Ba}_3(\text{PO}_4)_2 + \text{H}_2\text{O}"></div>
+      </div>
+      <div class="options-grid-5" role="radiogroup" aria-label="Alternativas da Questão 14">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>2 e 1.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>3 e 2.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>1 e 3.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>2 e 3.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>1 e 1.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-14"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-14">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-14">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Monte a fórmula do sal (fosfato de bário) e aplique MACHO (Ba → P):</strong><br>Juntando <span data-tex="\text{Ba}^{2+}"></span> com <span data-tex="\text{PO}_4^{3-}"></span> (cruzando as cargas), formamos <span data-tex="\text{Ba}_3(\text{PO}_4)_2"></span>. Fixando <strong>1</strong> para o sal:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{Ba}: \; 3 \text{ no sal} \implies \mathbf{3}\,\text{Ba(OH)}_2"></div><span class="eq-note">Metal bário</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{P}: \; 2 \text{ no sal} \implies \mathbf{2}\,\text{H}_3\text{PO}_4"></div><span class="eq-note">Ametal fósforo</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Conte o Hidrogênio para encontrar o número de águas:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{H nos reagentes} = (2 \times 3) + (3 \times 2) = 6 + 6 = 12"></div><span class="eq-note">Total de H</span></div><div class="eq-row"><div class="eq-math" data-tex="12 \div 2 = \mathbf{6}\,\text{H}_2\text{O}"></div><span class="eq-note">6 águas</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{H}_3\text{PO}_4 + \mathbf{3}\,\text{Ba(OH)}_2 \longrightarrow \mathbf{1}\,\text{Ba}_3(\text{PO}_4)_2 + \mathbf{6}\,\text{H}_2\text{O}"></div><span class="eq-note">Ácido = 2; Sal = 1</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Ba (Bário)</strong></td><td>3 × 1 = 3</td><td>1 × 3 = 3</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>P (Fósforo)</strong></td><td>2 × 1 = 2</td><td>1 × 2 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>6 + 6 = 12</td><td>6 × 2 = 12</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>8 + 6 = 14</td><td>8 + 6 = 14</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa a) 2 e 1.</div>
+      </div>
+    </article>
+    <article class="q-card" id="q15" data-level="dificil" data-answer="B">
+      <div class="q-head">
+        <div class="q-head-left">
+          <span class="q-num">Questão 15</span>
+          <span class="q-tag lvl-dificil">Difícil</span>
+          <span class="q-tag">Processo Ostwald (Oxidação Catalítica da Amônia)</span>
+        </div>
+        <span class="q-source">Acervo Mob.me · EM-QUI-C14-q56</span>
+      </div>
+      <div class="q-stem"><p>Na fabricação industrial de ácido nítrico (Processo Ostwald), a amônia gasosa reage com oxigênio sobre telas incandescentes de platina catalítica: <span data-tex="w\,\text{NH}_3(g) + x\,\text{O}_2(g) \longrightarrow y\,\text{NO}(g) + z\,\text{H}_2\text{O}(g)"></span>. Os menores coeficientes estequiométricos inteiros <strong>(w, x, y, z)</strong> são:</p></div>
+      <div class="eq-banner">
+        <span class="eq-banner-lbl">Equação a balancear</span>
+        <div class="eq-banner-math" data-tex="w\,\text{NH}_3(g) + x\,\text{O}_2(g) \longrightarrow y\,\text{NO}(g) + z\,\text{H}_2\text{O}(g)"></div>
+      </div>
+      <div class="options-grid-5" role="radiogroup" aria-label="Alternativas da Questão 15">
+        <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span>2, 3, 2, 3.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span>4, 5, 4, 6.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span>4, 6, 4, 5.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span>1, 2, 1, 2.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span>5, 4, 5, 6.</span></button>
+      </div>
+      <div class="opt-feedback" id="fb-15"></div>
+      <div class="res-bar">
+        <button type="button" class="res-toggle" data-target="res-15">Ocultar resolução</button>
+      </div>
+      <div class="res-box open" id="res-15">
+        <div class="res-header">✨ Resolução Simples e Detalhada</div>
+        <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Use o MMC dos hidrogênios (3 em NH₃ e 2 em H₂O → MMC = 6):</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{H}: \; 2 \times 3 = 6 \text{ e } 3 \times 2 = 6 \implies \mathbf{2}\,\text{NH}_3 \text{ e } \mathbf{3}\,\text{H}_2\text{O}"></div><span class="eq-note">6 hidrogênios nos dois lados</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{N}: \; 2 \text{ em } 2\,\text{NH}_3 \implies \mathbf{2}\,\text{NO}"></div><span class="eq-note">2 nitrogênios</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Conte os oxigênios nos produtos e multiplique toda a equação por 2:</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{O nos produtos} = (2 \times 1) + (3 \times 1) = 5 \implies \dfrac{5}{2}\,\text{O}_2"></div><span class="eq-note">Número ímpar → fração 5/2</span></div><div class="eq-row"><div class="eq-math" data-tex="2\,\text{NH}_3 + \dfrac{5}{2}\,\text{O}_2 \longrightarrow 2\,\text{NO} + 3\,\text{H}_2\text{O}"></div><span class="eq-note">Multiplicando tudo por 2:</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{4}\,\text{NH}_3(g) + \mathbf{5}\,\text{O}_2(g) \longrightarrow \mathbf{4}\,\text{NO}(g) + \mathbf{6}\,\text{H}_2\text{O}(g)"></div><span class="eq-note">Coeficientes: 4, 5, 4, 6</span></div></div></div></li></ol>
+        <div class="atom-section-lbl">Conferência final dos átomos (Lei de Lavoisier)</div>
+        <table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>N (Nitrogênio)</strong></td><td>4 × 1 = 4</td><td>4 × 1 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>4 × 3 = 12</td><td>6 × 2 = 12</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>5 × 2 = 10</td><td>4 + 6 = 10</td><td class="chk-ok">✓ Igual</td></tr></tbody></table>
+        
+        <div class="final-ans">✅ Gabarito: Alternativa b) 4, 5, 4, 6.</div>
+      </div>
+    </article>
+    </div>
+
+    <section class="gabarito-card" id="gabarito">
+      <h2>📋 Gabarito Oficial Consolidado (15 Equações)</h2>
+      <div class="gabarito-grid"><div class="gab-item"><strong>Q01 (F)</strong><span>Letra d</span></div><div class="gab-item"><strong>Q02 (F)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q03 (F)</strong><span>Letra e</span></div><div class="gab-item"><strong>Q04 (F)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q05 (F)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q06 (M)</strong><span>Letra d</span></div><div class="gab-item"><strong>Q07 (M)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q08 (M)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q09 (M)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q10 (M)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q11 (D)</strong><span>Letra a</span></div><div class="gab-item"><strong>Q12 (D)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q13 (D)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q14 (D)</strong><span>Letra a</span></div><div class="gab-item"><strong>Q15 (D)</strong><span>Letra b</span></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Educamob Escola Digital · Mob.me</strong> — Balanceamento de Equações Químicas.<br>
+      15 questões selecionadas do acervo Mob.me (5 fáceis, 5 médias e 5 difíceis) com conferência atômica completa.
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const THEME_KEY = 'educamob_theme_v1';
+      const userAnswers = {};
+
+      function renderAllMath() {
+        if (!window.katex) return;
+        document.querySelectorAll('[data-tex]').forEach(el => {
+          const tex = el.getAttribute('data-tex');
+          if (!tex) return;
+          try {
+            window.katex.render(tex, el, { throwOnError: false, displayMode: false });
+          } catch (_) {
+            el.textContent = tex;
+          }
+        });
+      }
+      if (document.readyState === 'complete') renderAllMath();
+      else window.addEventListener('load', renderAllMath);
+
+      if (localStorage.getItem(THEME_KEY) === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+      function syncThemeBtn() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.getElementById('btn-theme').textContent = dark ? '☀️ Claro' : '🌙 Escuro';
+      }
+      document.getElementById('btn-theme').addEventListener('click', () => {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (dark) { document.documentElement.removeAttribute('data-theme'); localStorage.setItem(THEME_KEY, 'light'); }
+        else { document.documentElement.setAttribute('data-theme', 'dark'); localStorage.setItem(THEME_KEY, 'dark'); }
+        syncThemeBtn();
+      });
+      document.getElementById('btn-print').addEventListener('click', () => window.print());
+
+      function setAllResolutions(open) {
+        document.querySelectorAll('.res-box').forEach(b => b.classList.toggle('open', open));
+        document.querySelectorAll('.res-toggle').forEach(b => b.textContent = open ? 'Ocultar resolução' : 'Ver resolução passo a passo');
+        document.getElementById('mode-estudo').classList.toggle('active', open);
+        document.getElementById('mode-pratica').classList.toggle('active', !open);
+      }
+      document.getElementById('mode-estudo').addEventListener('click', () => setAllResolutions(true));
+      document.getElementById('mode-pratica').addEventListener('click', () => setAllResolutions(false));
+
+      document.querySelectorAll('.seg-btn[data-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const f = btn.dataset.filter;
+          document.querySelectorAll('.seg-btn[data-filter]').forEach(b => b.classList.toggle('active', b === btn));
+          document.querySelectorAll('.q-card').forEach(card => {
+            card.classList.toggle('hidden', f !== 'todos' && card.dataset.level !== f);
+          });
+        });
+      });
+
+      document.querySelectorAll('.res-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.target);
+          const isOpen = target.classList.toggle('open');
+          btn.textContent = isOpen ? 'Ocultar resolução' : 'Ver resolução passo a passo';
+        });
+      });
+
+      function updateScore() {
+        const ok = Object.values(userAnswers).filter(Boolean).length;
+        document.getElementById('stat-score').textContent = `${ok}/15`;
+      }
+
+      document.querySelectorAll('.q-card[data-answer]').forEach(card => {
+        const correct = card.dataset.answer;
+        const qId = card.id.replace('q', '');
+        const fb = document.getElementById('fb-' + qId);
+        const buttons = card.querySelectorAll('.opt-btn');
+
+        buttons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const chosen = btn.dataset.opt;
+            userAnswers[qId] = (chosen === correct);
+            updateScore();
+            buttons.forEach(b => {
+              b.classList.remove('is-correct', 'is-wrong');
+              if (b.dataset.opt === correct) b.classList.add('is-correct');
+              else if (b.dataset.opt === chosen && chosen !== correct) b.classList.add('is-wrong');
+            });
+            if (chosen === correct) {
+              fb.className = 'opt-feedback ok';
+              fb.textContent = '✓ Resposta correta! Gabarito: alternativa ' + correct.toLowerCase() + ').';
+            } else {
+              fb.className = 'opt-feedback err';
+              fb.textContent = '✕ Você marcou ' + chosen.toLowerCase() + '). A correta é a alternativa ' + correct.toLowerCase() + ') — confira a resolução abaixo!';
+            }
+            const resBox = document.getElementById('res-' + qId);
+            if (resBox && !resBox.classList.contains('open')) {
+              resBox.classList.add('open');
+              const tog = card.querySelector('.res-toggle');
+              if (tog) tog.textContent = 'Ocultar resolução';
+            }
+          });
+        });
+      });
+
+      syncThemeBtn();
+    })();
+  </script>
+</body>
+</html>

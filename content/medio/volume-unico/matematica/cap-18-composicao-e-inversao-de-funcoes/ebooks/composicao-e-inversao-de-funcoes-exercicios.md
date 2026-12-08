@@ -198,7 +198,7 @@ e) Constante de equação $y = 1$.
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:**
 Para obter o custo correspondente a $t = 2$ horas, aplica-se a definição de composição de funções $f(g(2))$.
 1. Calcula-se primeiramente a função interna para $t = 2$:
@@ -588,7 +588,7 @@ e) $[-4, 2) \cup (2, 14]$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** B
 **Resolução:**
 O domínio da função composta $(f \circ g)(x) = f(g(x))$ é dado pela condição $D(f \circ g) = \{x \in D(g) \mid g(x) \in D(f)\}$.
 1. Condição de existência de $g(x) = \frac{x + 1}{x - 3}$: o denominador não pode ser nulo, logo $x - 3 \neq 0 \implies x \neq 3$.
@@ -819,7 +819,7 @@ $$(f \circ f)(x) = f(f(x)) = \frac{\frac{x + 1}{x - 1} + 1}{\frac{x + 1}{x - 1} 
 $$f^{25}(3) = f(3) = \frac{3 + 1}{3 - 1} = \frac{4}{2} = 2$$
 
 **Questão 40**
-**Gabarito:** c
+**Gabarito:** B
 **Resolução:**
 A função composta é $K(x) = f(g(x)) = \sqrt{g(x) - 3}$, onde $g(x) = \frac{2x + 8}{x - 2}$.
 1. Condição de existência de $g(x)$: o denominador não pode se anular: $x - 2 \neq 0 \implies x \neq 2$.
@@ -1042,7 +1042,7 @@ e) $h(x) = \frac{\sqrt{1 - x^2}}{x}$ e $h\left(\frac{3}{5}\right) = \frac{4}{3}$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** B
 - **Etapa 1:** Identificação da relação funcional inversa. Sendo $f(g(x)) = y$, tem-se $g(x) = f^{-1}(y)$, onde $y = \frac{x - 3}{x + 2}$. Determina-se a inversa de $f(x) = \frac{2x + 1}{x - 1}$: fazendo $y = \frac{2x + 1}{x - 1} \iff y(x - 1) = 2x + 1 \iff yx - 2x = y + 1 \iff x(y - 2) = y + 1 \iff x = \frac{y + 1}{y - 2}$. Logo, $f^{-1}(y) = \frac{y + 1}{y - 2}$.
 - **Etapa 2:** Substituição de $y$ pela expressão racional dada para compor $g(x)$:
   $$g(x) = \frac{\frac{x - 3}{x + 2} + 1}{\frac{x - 3}{x + 2} - 2} = \frac{\frac{x - 3 + x + 2}{x + 2}}{\frac{x - 3 - 2(x + 2)}{x + 2}} = \frac{2x - 1}{x - 3 - 2x - 4} = \frac{2x - 1}{-x - 7} = \frac{1 - 2x}{x + 7}$$

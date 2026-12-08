@@ -12,6 +12,8 @@ palavras_chave: ["Função Exponencial", "Crescimento Exponencial", "Decaimento 
 fonte_bibliografica: "BNCC; DANTE; IEZZI; SMOLE; PAIVA"
 ---
 
+# Função Exponencial
+
 ## Conceitos
 
 A função exponencial representa uma das mais importantes classes de funções na Matemática, caracterizada fundamentalmente pela presença da variável independente (normalmente denotada por $x$) no expoente de uma base constante. Diferentemente das funções polinomiais, onde a base é variável e o expoente é fixo (como em $f(x) = x^2$), na função exponencial a taxa de variação cresce ou decresce proporcionalmente ao valor da própria função. Este comportamento confere às funções exponenciais a capacidade de modelar fenômenos de crescimento e decaimento acelerados encontrados em diversas áreas das ciências exatas, biológicas, econômicas e sociais.

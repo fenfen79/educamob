@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 13: Geomorfologia e a Classificação do Relevo Brasileiro (Ross, Ab'Sáber e Azevedo)
+# Geomorfologia e a Classificação do Relevo Brasileiro (Ross, Ab'Sáber e Azevedo)
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 24: Crise Hídrica Global e Gestão das Águas no Brasil
+# Crise Hídrica Global e Gestão das Águas no Brasil
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

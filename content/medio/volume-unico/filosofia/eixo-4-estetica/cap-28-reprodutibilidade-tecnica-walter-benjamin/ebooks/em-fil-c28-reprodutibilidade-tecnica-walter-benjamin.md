@@ -51,7 +51,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 28: A Reprodutibilidade Técnica em Walter Benjamin
+# A Reprodutibilidade Técnica em Walter Benjamin
 
 Ao longo de milênios, a obra de arte foi cercada por uma mística de raridade, singularidade e distanciamento sagrado. Para contemplar uma estátua divina ou um afresco renascentista, o ser humano era obrigado a se deslocar fisicamente até o interior sombrio de um templo religioso ou até as galerias privadas de palácios aristocráticos vedados ao povo comum. A obra original existia em um único ponto do espaço e do tempo: ela era autêntica, insubstituível e possuía uma presença física irrepetível.
 

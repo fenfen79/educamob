@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 22: O Desmatamento e as Queimadas nos Biomas Brasileiros
+# O Desmatamento e as Queimadas nos Biomas Brasileiros
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

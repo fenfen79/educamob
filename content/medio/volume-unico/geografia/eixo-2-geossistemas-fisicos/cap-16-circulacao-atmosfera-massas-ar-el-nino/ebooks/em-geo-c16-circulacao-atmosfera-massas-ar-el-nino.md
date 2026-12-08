@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 16: Circulação Geral da Atmosfera, Massas de Ar e Fenômenos Climáticos Globais
+# Circulação Geral da Atmosfera, Massas de Ar e Fenômenos Climáticos Globais
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 17: Os Climas do Brasil e do Mundo: Análise de Climatogramas
+# Os Climas do Brasil e do Mundo: Análise de Climatogramas
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

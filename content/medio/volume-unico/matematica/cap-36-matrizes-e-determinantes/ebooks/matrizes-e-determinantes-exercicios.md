@@ -224,7 +224,7 @@ e) $\begin{pmatrix} 11 & 5 \\ 8 & -4 \end{pmatrix} \begin{pmatrix} x \\ y \end{p
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** d
+**Gabarito:** D
 **Resolução:** A notação formal para a ordem de uma matriz é $m \times n$, onde $m$ representa o número de linhas horizontais e $n$ o número de colunas verticais. Como a matriz possui $4$ linhas e $5$ colunas, sua ordem é $4 \times 5$. A quantidade total de elementos é obtida pelo produto das dimensões: $4 \times 5 = 20$ elementos.
 
 **Questão 2**
@@ -326,7 +326,7 @@ $(0 \cdot 3 \cdot 2) + (1 \cdot 1 \cdot 0) + (2 \cdot 0 \cdot 4) = 0 + 0 + 0 = 0
 Determinante: $16 - 0 = 16$.
 
 **Questão 20**
-**Gabarito:** b
+**Gabarito:** B
 **Resolução:** Na forma matricial $A \cdot X = B$:
 - $A$ é formada pelos coeficientes das incógnitas organizados em linhas: linha 1 contém $(3, 5)$ e linha 2 contém $(2, -4)$.
 - $X$ é a matriz coluna contendo as incógnitas na mesma ordem: $\begin{pmatrix} x \\ y \end{pmatrix}$.
@@ -591,7 +591,7 @@ e) $\det(I_2 - A) = 0,56$; $x_1 = 100\text{ milhões de reais}$ e $x_2 = 90\text
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** 
 1. Condição de existência da multiplicação de matrizes: O produto $C = A \cdot B$ é possível porque o número de colunas de $A$ ($4$) coincide exatamente com o número de linhas de $B$ ($4$). Como $A$ possui dimensão $3 \times 4$ e $B$ possui dimensão $4 \times 2$, a matriz produto $C$ possui dimensão $3 \times 2$.
 2. Cálculo do elemento $c_{12}$ de $C$: Multiplica-se a primeira linha de $A$ pela segunda coluna de $B$:
@@ -837,7 +837,7 @@ $$(0, \; 0, \; k - 3 \;|\; p + 2)$$
 - Se $k \neq 3$, $\text{car}(A) = \text{car}(M_c) = 3 = n$, tornando o sistema SPD.
 
 **Questão 40**
-**Gabarito:** d
+**Gabarito:** C
 **Resolução:** 
 1. Cálculo da matriz de Leontief $M = I_2 - A$:
 $$M = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix} - \begin{pmatrix} 0,2 & 0,4 \\ 0,1 & 0,3 \end{pmatrix} = \begin{pmatrix} 0,8 & -0,4 \\ -0,1 & 0,7 \end{pmatrix}$$
@@ -1091,7 +1091,7 @@ e) $60$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** b
+**Gabarito:** B
 - **Etapa 1:** Pela teoria das matrizes inversas, o elemento da linha 3 e coluna 2 de $M^{-1}$ corresponde a $(M^{-1})_{32} = \frac{1}{\det(M)} \cdot (\text{adj}(M))_{32}$. Como a matriz adjunta é a transposta da matriz dos cofatores, temos $(\text{adj}(M))_{32} = C_{23}$, onde $C_{23} = (-1)^{2+3} \cdot D_{23} = -D_{23}$.
 - **Etapa 2:** Calculamos o determinante de $M$ por Sarrus: $\det(M) = (1\cdot 1\cdot 1 + 2\cdot 1\cdot 2 + 0) - (0 + 0 + 0) = 1 + 4 = 5$. O menor complementar $D_{23}$ é o determinante da submatriz obtida removendo a linha 2 e a coluna 3 de $M$: $D_{23} = \det\begin{pmatrix} 1 & 2 \\ 2 & 0 \end{pmatrix} = 1\cdot 0 - 2\cdot 2 = -4$. Logo, o cofator é $C_{23} = -(-4) = 4$. Conclui-se que $(M^{-1})_{32} = \frac{4}{5}$.
 
@@ -1186,7 +1186,7 @@ e) $60$
 - **Etapa 2:** O traço é a soma dos elementos da diagonal principal: $\text{tr}(P) = \frac{1}{2} + \frac{1}{2} = 1$. O determinante é calculado por $\det(P) = \left(\frac{1}{2}\right)\left(\frac{1}{2}\right) - \left(\frac{1}{2}\right)\left(\frac{1}{2}\right) = \frac{1}{4} - \frac{1}{4} = 0$. Esse resultado reflete geometricamente que a projeção preserva apenas a dimensão da reta (posto 1, traço 1) e colapsa a dimensão ortogonal (determinante nulo).
 
 **Questão 60**
-**Gabarito:** c
+**Gabarito:** C
 - **Etapa 1:** Analisando as equações do sistema por substituição retroativa: da terceira equação, expressamos $x_3$ em função de $x_4$: $x_3 = x_4 + 15$. Da segunda equação, $x_2 = x_3 - 10 = (x_4 + 15) - 10 = x_4 + 5$. Da primeira equação, $x_1 = x_2 + 20 = (x_4 + 5) + 20 = x_4 + 25$.
 - **Etapa 2:** Verificamos a quarta equação: $x_1 - x_4 = (x_4 + 25) - x_4 = 25$, que é uma identidade idêntica a $25 = 25$, confirmando que a quarta equação é redundante e o sistema possui 1 grau de liberdade parametrizado por $x_4$. Com $x_4 = 30$ veículos por minuto, obtemos diretamente $x_1 = 30 + 25 = 55$ veículos por minuto.
 

@@ -12,6 +12,8 @@ palavras_chave: ["Grafos", "Vértices", "Arestas", "Euler", "Hamilton", "Caixeir
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Diestel, R. Graph Theory."
 ---
 
+# Teoria dos Grafos: Estruturas, Circuitos e Otimização
+
 ## Conceitos
 
 A Teoria dos Grafos é um ramo fascinante da matemática estrutural e da ciência da computação que estuda as relações entre objetos de um determinado conjunto. De maneira rigorosa, um grafo $G$ é definido como um par ordenado $G = (V, E)$, onde $V$ representa um conjunto não vazio de vértices (ou nós) e $E$ é um conjunto de arestas (ou linhas), em que cada aresta associa-se a um par de vértices de $V$. A natureza dos grafos permite modelar desde interações em redes sociais e malhas rodoviárias até ligações químicas e circuitos lógicos, sendo a abstração fundamental para problemas de otimização topológica.

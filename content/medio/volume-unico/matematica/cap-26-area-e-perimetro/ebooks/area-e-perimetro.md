@@ -12,6 +12,8 @@ palavras_chave: ["Área", "Perímetro", "Polígonos", "Circunferência", "Tessel
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC)"
 ---
 
+# Área e Perímetro, Polígonos, Circunferência e Tesselações
+
 ## Conceitos
 
 O estudo da geometria plana, particularmente focado no dimensionamento bidimensional, como a área e o perímetro de polígonos regulares, polígonos irregulares e da circunferência, compõe um dos pilares mais monumentais e antigos da matemática, com origens que remontam aos postulados propostos por Euclides de Alexandria em sua obra atemporal "Os Elementos". Nesta seção de aprofundamento, vamos dissecando, com extremo rigor teórico, os conceitos inerentes a essas medidas, explorando não apenas as equações finais consagradas, mas, primordialmente, as deduções lógicas, as demonstrações e os teoremas que fundamentam a arquitetura espacial.

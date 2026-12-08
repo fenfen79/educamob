@@ -50,7 +50,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 29: Indústria Cultural: Adorno e Horkheimer
+# Indústria Cultural: Adorno e Horkheimer
 
 O Iluminismo europeu do século XVIII prometeu emancipar a humanidade dos grilhões da ignorância mística, do fanatismo religioso e do terror tirânico através do triunfo soberano da Razão e da ciência experimental. Acreditava-se piamente que o progresso técnico e o avanço educacional conduziriam inevitavelmente à paz perpétua, à fraternidade e ao florescimento espiritual dos povos.
 

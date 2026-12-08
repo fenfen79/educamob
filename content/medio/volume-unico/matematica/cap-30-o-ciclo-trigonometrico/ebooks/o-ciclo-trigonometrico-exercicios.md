@@ -218,7 +218,7 @@ e) $0$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** A circunferência trigonométrica (ou ciclo trigonométrico) é padronizada como uma circunferência de raio unitário ($r = 1$) centrada na origem do plano cartesiano ($O(0,0)$). A origem de contagem dos arcos é fixada no ponto $A(1,0)$, situado sobre o semi-eixo positivo das abscissas. A partir desse ponto, convenciona-se que o sentido anti-horário corresponde aos arcos positivos, enquanto o sentido horário corresponde aos arcos negativos. Portanto, a alternativa correta é a letra A.
 
 **Questão 2**
@@ -578,7 +578,7 @@ e) $\theta = \frac{\pi}{2} + k\pi$, com $k \in \mathbb{Z}$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:** 
 Para encontrar a determinação principal de um arco dado em radianos que excede uma volta completa ($2\pi$), divide-se o valor pelo comprimento de uma volta:
 $\frac{31\pi}{4} = \frac{24\pi + 7\pi}{4} = 6\pi + \frac{7\pi}{4} = 3 \cdot (2\pi) + \frac{7\pi}{4}$.
@@ -816,7 +816,7 @@ Somando as três parcelas:
 $Y = \frac{\sqrt{3}}{2} - \frac{1}{2} - 1 = \frac{\sqrt{3} - 1 - 2}{2} = \frac{\sqrt{3} - 3}{2}$.
 
 **Questão 40**
-**Gabarito:** e
+**Gabarito:** E
 **Resolução:** 
 Na circunferência trigonométrica, os polos vertical superior e vertical inferior têm coordenadas:
 - $(0, 1)$ correspondente a $\frac{\pi}{2}\text{ rad}$ ($90^\circ$);
@@ -1012,7 +1012,7 @@ e) $\frac{\pi}{2}$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** C
 - **Etapa 1:** Determinação analítica dos pontos de interseção nos eixos coordenados. A equação da reta tangente à circunferência $x^2 + y^2 = 1$ no ponto $P(\cos\theta, \operatorname{sen}\theta)$ é dada por $x \cos\theta + y \operatorname{sen}\theta = 1$. Fazendo $y = 0$, obtém-se $x_S = \frac{1}{\cos\theta} = \sec\theta$, logo $S(\sec\theta, 0)$. Fazendo $x = 0$, obtém-se $y_T = \frac{1}{\operatorname{sen}\theta} = \csc\theta$, logo $T(0, \csc\theta)$. A área do triângulo retângulo $OST$ é:
 $$\text{Área}(OST) = \frac{1}{2} \cdot OS \cdot OT = \frac{1}{2} \cdot \sec\theta \cdot \csc\theta = \frac{1}{2\operatorname{sen}\theta\cos\theta} = \frac{1}{\operatorname{sen}(2\theta)}$$
 - **Etapa 2:** Resolução do valor angular e dedução métrica do perímetro. Igualando a área ao valor fornecido:
@@ -1218,7 +1218,7 @@ Igualando a 9: $\operatorname{tg}^4\theta = 9 \implies \operatorname{tg}^2\theta
 $$\cos(2\theta) = \cos\left(\frac{2\pi}{3}\right) = -\frac{1}{2}$$
 
 **Questão 60**
-**Gabarito:** A
+**Gabarito:** C
 - **Etapa 1:** Dedução analítica da razão entre as áreas dos triângulos $APT$ e $OAP$.
   - Triângulo $OAP$: base $OA = 1$, altura associada à ordenada de $P$ é $\operatorname{sen} x$. Logo, $\text{Área}(\triangle OAP) = \frac{1 \cdot \operatorname{sen} x}{2} = \frac{\operatorname{sen} x}{2}$.
   - Triângulo $APT$: o lado $AT$ sobre a reta tangente vertical $x = 1$ possui comprimento $AT = \operatorname{tg} x$. A distância horizontal do ponto $P(\cos x, \operatorname{sen} x)$ à reta $x = 1$ mede $1 - \cos x$. Logo, $\text{Área}(\triangle APT) = \frac{\operatorname{tg} x \cdot (1 - \cos x)}{2}$.

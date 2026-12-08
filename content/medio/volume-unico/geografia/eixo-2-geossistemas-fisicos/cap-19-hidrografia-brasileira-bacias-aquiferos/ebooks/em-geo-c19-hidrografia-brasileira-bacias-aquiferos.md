@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 19: Hidrografia Brasileira e Gestão das Águas Continentais
+# Hidrografia Brasileira e Gestão das Águas Continentais
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

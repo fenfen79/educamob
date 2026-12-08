@@ -225,7 +225,7 @@ e) 5
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** A restrição $a \neq 1$ na base do logaritmo é mandatória porque a equação exponencial correspondente seria $1^c = b$. Para qualquer número real $c$, temos $1^c = 1$. Se $b \neq 1$, a equação $1^c = b$ não possui solução real (por exemplo, não existe expoente real $c$ tal que $1^c = 5$). Por outro lado, se $b = 1$, qualquer número real seria solução, quebrando a unicidade e a biunívoca da operação. Portanto, para preservar a existência e unicidade da função, impõe-se $a \neq 1$.
 
 **Questão 2**
@@ -603,7 +603,7 @@ e) 18 anos
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:** 
 Para calcular $\log(0,6)$, reescreve-se o número decimal $0,6$ na forma de fração irredutível ou como fração decimal:
 $0,6 = \frac{6}{10} = \frac{2 \cdot 3}{10}$
@@ -934,7 +934,7 @@ $\frac{1}{2} < x \le 3$, isto é, $]1/2, 3]$.
 Portanto, o conjunto de valores admissíveis é $]1/2, 3]$.
 
 **Questão 40**
-**Gabarito:** d
+**Gabarito:** D
 **Resolução:** 
 Passo 1: Montagem da equação para a duplicação populacional:
 $P_0 \cdot (1,08)^t = 2P_0 \implies (1,08)^t = 2$
@@ -1171,7 +1171,7 @@ e) $\sqrt{2}$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** C
 - **Etapa 1:** Determinação rigorosa das condições de existência da equação logarítmica. A base deve ser estritamente positiva e diferente de um: $x - 1 > 0 \implies x > 1$ e $x - 1 \neq 1 \implies x \neq 2$. O logaritmando deve ser estritamente positivo: $2x^2 - 7x + 7 > 0$. Analisando o discriminante do trinômio quadrático, temos $\Delta = (-7)^2 - 4(2)(7) = 49 - 56 = -7 < 0$; como o coeficiente líder é positivo ($a = 2 > 0$), a expressão $2x^2 - 7x + 7$ é positiva para todo $x \in \mathbb{R}$. Portanto, o domínio de validade é $x \in ]1, 2[ \cup ]2, +\infty[$.
 - **Etapa 2:** Aplicação da definição de logaritmo e resolução algébrica. Temos:
 $$(x - 1)^2 = 2x^2 - 7x + 7 \implies x^2 - 2x + 1 = 2x^2 - 7x + 7 \implies x^2 - 5x + 6 = 0$$
@@ -1405,7 +1405,7 @@ Substituindo $R = 8,31\text{ J/(mol}\cdot\text{K)}$ e $\ln(2) \approx 0,693$:
 $$E_a = 9300 \cdot 8,31 \cdot 0,693 = 77.283 \cdot 0,693 = 53.557,119\text{ J/mol} \approx 53,6\text{ kJ/mol}$$
 
 **Questão 60**
-**Gabarito:** A
+**Gabarito:** C
 - **Etapa 1:** Condições de existência e uniformização de todas as bases para a base 2 por reciprocidade.
   - Bases e logaritmandos: $x > 0$, $x \neq 1$, $2x \neq 1 \implies x \neq \frac{1}{2}$ e $4x \neq 1 \implies x \neq \frac{1}{4}$.
 Aplicando a propriedade de reciprocidade $\log_b(a) = \frac{1}{\log_a(b)}$ em todos os fatores:

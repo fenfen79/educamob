@@ -235,7 +235,7 @@ e) $x < 10 \text{ ou } x > 30$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** A função dada é $f(x) = 2x - 8$. Encontrando sua raiz: $2x - 8 = 0 \implies 2x = 8 \implies x = 4$. O coeficiente angular é $a = 2 > 0$, o que caracteriza uma função estritamente crescente. Pelo estudo de sinais da função afim (regra CA/MA), à esquerda da raiz temos sinal contrário a $a$ (negativo) e à direita temos o mesmo sinal de $a$ (positivo). Logo, $f(x) > 0$ para todo $x > 4$.
 
 **Questão 2**
@@ -607,7 +607,7 @@ e) Infinitos números inteiros positivos
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** C
 **Resolução:** 
 Determinam-se as raízes de cada um dos fatores lineares de $P(x) = (x + 2)(3 - x)(x - 5)$:
 - $x + 2 = 0 \implies x = -2$ (função crescente: negativa para $x < -2$ e positiva para $x > -2$).
@@ -937,7 +937,7 @@ A inequação demanda valores maiores ou iguais a zero ($\ge 0$):
 $S = ]-\infty, -4] \cup ]1, +\infty[$.
 
 **Questão 40**
-**Gabarito:** b
+**Gabarito:** B
 **Resolução:** 
 Para que a função real $f(x) = \sqrt{\frac{(x + 2)(x - 5)}{3 - x}}$ esteja definida em $\mathbb{R}$, deve-se satisfazer:
 $\frac{(x + 2)(x - 5)}{3 - x} \ge 0 \quad \text{com} \quad 3 - x \neq 0 \implies x \neq 3$
@@ -1170,7 +1170,7 @@ e) $(3, +\infty)$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** B
 - **Etapa 1:** Transposição de todos os termos para o primeiro membro e determinação das restrições de existência. Analisando o denominador $x^2 + x + 1$, seu discriminante é $\Delta = 1^2 - 4(1)(1) = -3 < 0$. Como o coeficiente líder é $1 > 0$, temos $x^2 + x + 1 > 0$ para todo $x \in \mathbb{R}$, inexistindo restrições de divisão por zero. Efetuando a transposição e reduzindo ao mesmo denominador:
 $$\frac{x^2 - mx + 1}{x^2 + x + 1} - 2 < 0 \iff \frac{x^2 - mx + 1 - 2(x^2 + x + 1)}{x^2 + x + 1} < 0 \iff \frac{-x^2 - (m + 2)x - 1}{x^2 + x + 1} < 0$$
 Multiplicando o numerador por $-1$ e invertendo o sentido da desigualdade:

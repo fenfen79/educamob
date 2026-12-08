@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 38: Byung-Chul Han e a Crítica à Sociedade do Cansaço
+# Byung-Chul Han e a Crítica à Sociedade do Cansaço
 
 No início do século XXI, o desenvolvimento acelerado das tecnologias de informação, a onipresença dos dispositivos móveis e a consolidação do capitalismo de plataforma geraram profundas transformações no modo de vida, na psicologia e nas relações sociais humanas. Enquanto as profecias distópicas do século XX — como a vigilância autoritária do Grande Irmão em *1984*, de George Orwell, ou o confinamento disciplinar dos corpos teorizado por Michel Foucault — antecipavam um poder opressor externo, coercitivo e violento, a contemporaneidade engendrou um modelo de dominação muito mais sutil, sedutor e destrutivo: a dominação operada a partir de dentro do próprio indivíduo.
 

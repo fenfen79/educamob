@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 11: Estrutura Geológica, Recursos Minerais e a Geopolítica das Terras Raras
+# Estrutura Geológica, Recursos Minerais e a Geopolítica das Terras Raras
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

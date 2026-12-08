@@ -48,7 +48,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 25: Mímesis e Catarse: A Filosofia da Arte na Grécia Antiga
+# Mímesis e Catarse: A Filosofia da Arte na Grécia Antiga
 
 Por que nos emocionamos e choramos diante de personagens fictícios em uma tela de cinema ou no palco de um teatro, mesmo sabendo perfeitamente que aquelas dores não são reais? Qual é a função social, educativa e psicológica da criação artística? Deveria a arte ser livre e desimpedida para expressar qualquer paixão, ou deve o Estado fiscalizar suas narrativas para proteger a moralidade da juventude?
 

@@ -17,9 +17,26 @@ from openai import AsyncOpenAI
 from supabase.client import AsyncClient, create_async_client
 from langchain_openai import OpenAIEmbeddings
 from langchain_community.vectorstores.supabase import SupabaseVectorStore
-from memory import get_or_create_user, get_or_create_session, save_message, get_session_history, get_user_sessions, update_session_title, add_to_transient_cache
+from collections import OrderedDict
+from memory import (
+    get_or_create_user,
+    get_or_create_session,
+    get_or_create_session_with_state,
+    save_session_state_db,
+    save_message,
+    get_session_history,
+    get_user_sessions,
+    update_session_title,
+    add_to_transient_cache,
+)
 from whatsapp import process_whatsapp_message
-from curriculum_matcher import curriculum_matcher
+from curriculum_matcher import (
+    curriculum_matcher,
+    extract_discipline_and_clean_query,
+    normalize_discipline_name,
+    is_meta_query,
+)
+from content_repo import content_repo, extract_round_items, extract_gabarito_letter
 
 import os
 from dotenv import load_dotenv
@@ -151,8 +168,13 @@ async def lifespan(app: FastAPI):
         query_name="match_documents"
     )
     
-    # Carrega as disciplinas disponíveis do Supabase na memória
+    # Carrega as disciplinas disponíveis e o catálogo Cloud-Native do Supabase na memória (stateless boot)
     await load_available_subjects()
+    try:
+        cat_info = await reload_catalog_endpoint()
+        print(f"Catálogo curricular carregado no boot: {cat_info}")
+    except Exception as e_cat:
+        print(f"Aviso ao carregar catálogo no boot (usando fallback local): {e_cat}")
     
     yield
 
@@ -209,26 +231,70 @@ SESSION_STATES_FILE = "services/mobme-api/session_states.json"
 if not os.path.exists("services/mobme-api"):
     SESSION_STATES_FILE = "session_states.json"
 
-SESSION_STATES: dict[str, dict] = {}
+MAX_RAM_SESSIONS = 2000
+SESSION_STATES: "OrderedDict[str, dict]" = OrderedDict()
+
+def _put_session_cache(session_id: str, state: dict):
+    SESSION_STATES[session_id] = state
+    SESSION_STATES.move_to_end(session_id)
+    while len(SESSION_STATES) > MAX_RAM_SESSIONS:
+        SESSION_STATES.popitem(last=False)
 
 def load_session_states():
+    """Carrega cache legado opcional apenas na inicialização (read-only bootstrap)."""
     global SESSION_STATES
     if os.path.exists(SESSION_STATES_FILE):
         try:
             with open(SESSION_STATES_FILE, "r", encoding="utf-8") as f:
-                SESSION_STATES = json.load(f)
+                raw = json.load(f)
+            if isinstance(raw, dict):
+                # Mantém no máximo as últimas MAX_RAM_SESSIONS entradas em RAM
+                items = list(raw.items())[-MAX_RAM_SESSIONS:]
+                SESSION_STATES = OrderedDict(items)
         except Exception as e:
             print(f"Erro ao carregar session_states: {e}")
-            SESSION_STATES = {}
+            SESSION_STATES = OrderedDict()
 
-def save_session_states():
-    try:
-        with open(SESSION_STATES_FILE, "w", encoding="utf-8") as f:
-            json.dump(SESSION_STATES, f, ensure_ascii=False, indent=2)
-    except Exception as e:
-        print(f"Erro ao salvar session_states: {e}")
+def save_session_states(session_id: str | None = None):
+    """
+    Pilar 4 (Escala Stateless): Elimina a reescrita síncrona do arquivo monolítico de 2MB em disco.
+    Persiste de forma assíncrona apenas o estado da sessão atual em `chat_sessions.state` (JSONB no Supabase).
+    """
+    if session_id and session_id in SESSION_STATES:
+        SESSION_STATES.move_to_end(session_id)
+        if supabase_client is not None:
+            try:
+                loop = asyncio.get_running_loop()
+                loop.create_task(save_session_state_db(supabase_client, session_id, dict(SESSION_STATES[session_id])))
+            except RuntimeError:
+                pass
 
 load_session_states()
+
+
+def sanitize_katex_text(text: str) -> str:
+    """
+    Pilar 6: Sanitização determinística de saída matemática/KaTeX (fora de blocos de código):
+      1) Converte 'R$ 500,00' -> '500,00 reais' (evita quebra de delimitadores '$' no KaTeX)
+      2) Converte '\\(...\\)' -> '$...$' e '\\[...\\]' -> '$$...$$' (padrão suportado pelo frontend)
+    """
+    if not text:
+        return text
+    # Protege blocos de código fenced ```...```
+    parts = re.split(r"(```[\s\S]*?```)", text)
+    for i in range(0, len(parts), 2):
+        seg = parts[i]
+        if not seg:
+            continue
+        # 1. R$ X -> X reais (evitando engolir ponto final de frase e evitando duplicar 'reais')
+        seg = re.sub(r"R\$\s*(\d+(?:[\.\,]\d+)*)(?!\s*reais\b)", r"\1 reais", seg)
+        seg = re.sub(r"R\$\s*(\d+(?:[\.\,]\d+)*)\s*reais\b", r"\1 reais", seg)
+        # 2. \[ ... \] -> $$ ... $$
+        seg = re.sub(r"\\\[([\s\S]*?)\\\]", lambda m: f"$${m.group(1)}$$", seg)
+        # 3. \( ... \) -> $ ... $
+        seg = re.sub(r"\\\(([\s\S]*?)\\\)", lambda m: f"${m.group(1).strip()}$", seg)
+        parts[i] = seg
+    return "".join(parts)
 
 GREETINGS = {"oi", "ola", "olá", "bom dia", "boa tarde", "boa noite", "tudo bem", "tudo bem?", "ei", "hey", "opa", "fala", "e ai", "e aí"}
 
@@ -818,50 +884,74 @@ def normalize_mode_alias(mode: str | None) -> str | None:
         return mode
     return LEGACY_MODE_ALIASES.get(mode, mode)
 
-def get_or_init_session_state(session_id: str, db_history: list) -> dict:
+def get_or_init_session_state(session_id: str, db_history: list, persisted_state: dict | None = None) -> dict:
     if session_id in SESSION_STATES:
         st = SESSION_STATES[session_id]
+        SESSION_STATES.move_to_end(session_id)
+        st.setdefault("chapter_id", None)
+        st.setdefault("ebook_path", None)
+        st.setdefault("exercise_path", None)
         st.setdefault("pending_disambiguation", None)
         st.setdefault("disambiguation_options", None)
         st.setdefault("clean_names", None)
+        st.setdefault("disambiguation_entries", None)
         st.setdefault("disambiguation_depth", 0)
         if st.get("current_mode"):
             st["current_mode"] = normalize_mode_alias(st["current_mode"])
         if st.get("pending_track"):
             st["pending_track"] = normalize_mode_alias(st["pending_track"])
         return st
-        
+
     state = {
         "topic": None,
         "discipline": None,
+        "chapter_id": None,
+        "ebook_path": None,
+        "exercise_path": None,
         "current_mode": None,
         "pending_track": None,
         "pending_disambiguation": None,
         "disambiguation_options": None,
         "clean_names": None,
-        "disambiguation_depth": 0
+        "disambiguation_entries": None,
+        "disambiguation_depth": 0,
     }
-    
-    # Tenta reconstruir caso o servidor tenha reiniciado
+
+    # 1. Hidratação primária determinística via `chat_sessions.state` (Supabase JSONB - Pilar 4)
+    if isinstance(persisted_state, dict) and persisted_state:
+        state.update(persisted_state)
+        if state.get("current_mode"):
+            state["current_mode"] = normalize_mode_alias(state["current_mode"])
+        if state.get("pending_track"):
+            state["pending_track"] = normalize_mode_alias(state["pending_track"])
+        _put_session_cache(session_id, state)
+        return state
+
+    # 2. Fallback legado (somente para sessões antigas pré-migração sem coluna state populada)
     for msg in db_history:
-        content = msg.get("content", "").strip()
-        cl = content.lower()
-        if msg.get("role") == "user":
-            if cl in GREETINGS:
-                continue
+        role = msg.get("role")
+        content = (msg.get("content") or "").strip()
+        if role == "ai":
+            m_tema = re.search(r"Tema definido:\s*\*\*([^\*]+)\*\*", content)
+            if m_tema:
+                recovered_topic = m_tema.group(1).strip()
+                state["topic"] = recovered_topic
+                c_rec = curriculum_matcher.match(recovered_topic)
+                if c_rec.is_match and not c_rec.is_broad:
+                    state["chapter_id"] = c_rec.chapter_id
+                    state["ebook_path"] = c_rec.ebook_path
+                    state["exercise_path"] = c_rec.exercise_path
+                    if c_rec.discipline and not state.get("discipline"):
+                        state["discipline"] = c_rec.discipline
+            m_disc = re.search(r"vamos focar em \*\*([^\*]+)\*\*", content, re.IGNORECASE)
+            if m_disc and not state.get("discipline"):
+                state["discipline"] = normalize_discipline_name(m_disc.group(1))
+        elif role == "user" and not state.get("discipline"):
+            cl = content.lower()
             if cl in SUPPORTED_DISCIPLINES:
-                if not state["topic"]:
-                    state["discipline"] = cl.capitalize()
-                continue
-            if cl in ALL_DISCIPLINES:
-                continue
-            if cl in {"1", "2", "3", "4", "5", "6", "7", "8"} or any(w in cl for w in ["bora ler", "aprender", "leia e aprenda", "leia aprenda", "estudo dirigido", "tira duvidas", "tira dúvidas"]):
-                continue
-            if len(content) < 40 and cl not in ALL_DISCIPLINES and cl not in INVALID_TOPIC_WORDS and not state["topic"]:
-                # Não atribui tema cegamente se não for validado
-                pass
-                
-    SESSION_STATES[session_id] = state
+                state["discipline"] = normalize_discipline_name(cl)
+
+    _put_session_cache(session_id, state)
     return state
 
 
@@ -1100,7 +1190,7 @@ SEMANTIC_TOPIC_CACHE["sistema reprodutor e fecundacao"] = {"desambiguar": False,
 SEMANTIC_TOPIC_CACHE["metodos contraceptivos e ists"] = {"desambiguar": False, "fora_do_escopo": False, "motivo": "ESPECIFICO", "disciplina_identificada": "Ciências", "tema_formatado": "Métodos Contraceptivos e ISTs"}
 SEMANTIC_TOPIC_CACHE["puberdade e hormonios"] = {"desambiguar": False, "fora_do_escopo": False, "motivo": "ESPECIFICO", "disciplina_identificada": "Ciências", "tema_formatado": "Puberdade e Hormônios"}
 
-async def analyze_topic_curricular_rules(term: str, current_discipline: str = None) -> dict:
+async def analyze_topic_curricular_rules(term: str, current_discipline: str = None, user_grade: str = None) -> dict:
     """
     ÁRBITRO CURRICULAR SEMÂNTICO (Solução 1 - LLM-First):
     Analisa o termo solicitado pelo estudante sob as 2 REGRAS INDEPENDENTES de desambiguação via DeepSeek:
@@ -1131,29 +1221,41 @@ async def analyze_topic_curricular_rules(term: str, current_discipline: str = No
         active_subjects_str = ", ".join(AVAILABLE_SUBJECTS_LIST)
         active_subjects_union = " | ".join(f'"{s}"' for s in AVAILABLE_SUBJECTS_LIST)
         context_discipline = f"\nContexto informado pelo estudante: A disciplina de estudo é {current_discipline} (Regra 1 interdisciplinar já delimitada nesta matéria)." if current_discipline else ""
-        prompt = f"""Você é o Analista Curricular Sênior da Educamob. No momento, o acervo ativo da Educamob no banco de dados atende ESTRITAMENTE estas disciplinas: {active_subjects_str}.{context_discipline}
+        context_grade = f"\nSérie/ano escolar do estudante: {user_grade}. Respeite rigorosamente a série informada pelo estudante ou em seu perfil ao formatar o tema (nunca troque 8º ano por 9º ano ou Ensino Médio por Fundamental)." if user_grade else ""
+        prompt = f"""Você é o Analista Curricular Sênior da Educamob. No momento, o acervo ativo da Educamob no banco de dados atende ESTRITAMENTE estas disciplinas: {active_subjects_str}.{context_discipline}{context_grade}
 
-Sua missão é inspecionar o assunto de estudo solicitado pelo estudante e verificar o enquadramento curricular:
+Sua missão é inspecionar a entrada do estudante, CORRIGIR eventuais erros de digitação de termos escolares (ex: "antropodes" -> "Artrópodes", "nomelatura" -> "Nomenclatura", "quaratica" -> "Quadrática", "cinetifica" -> "Científica") ANTES de classificar, e verificar o enquadramento curricular:
+
+0. CLASSIFICAÇÃO DO TIPO DE ENTRADA (`tipo_entrada`):
+- "META_PERGUNTA": O estudante pergunta sobre o acervo ou funcionamento da plataforma (ex: "quais assuntos de mat estão disponíveis?", "quais matérias vocês ensinam?"). Retorne `"desambiguar": false, "fora_do_escopo": false, "tipo_entrada": "META_PERGUNTA"`.
+- "QUESTAO_PARA_RESOLVER": O estudante enviou um enunciado completo de problema/exercício ou expressão matemática para resolver (ex: "dada a PG 1,3,9...", "uma pessoa observa uma torre sob ângulo de 30 graus...", "(2x+3) elevado a 2"). Retorne `"desambiguar": false, "fora_do_escopo": false, "tipo_entrada": "QUESTAO_PARA_RESOLVER"` com a `disciplina_identificada` e o `tema_formatado` real do conteúdo da questão!
+- "TEMA": O estudante pediu um assunto/capítulo para estudar (caso padrão).
+
+REGRA TAXONÔMICA BNCC (OBRIGATÓRIA):
+Qualquer subárea, eixo temático ou ramo curricular pertence à sua disciplina-mãe em [{active_subjects_str}] e está DENTRO DO ESCOPO!
+Exemplos: Educação Financeira / Matemática Financeira / Geometria / Álgebra / Trigonometria / Estatística / Combinatória -> "Matemática"; Termologia / Óptica / Mecânica / Eletricidade / Hidrostática -> "Física"; Química Orgânica / Inorgânica / Físico-Química / Estequiometria -> "Química"; Botânica / Zoologia / Citologia / Genética / Ecologia -> "Biologia" (ou "Ciências" se Fundamental); Gramática / Redação / Literatura / Sintaxe / Coesão -> "Língua Portuguesa"; Cartografia / Geopolítica / Urbanização -> "Geografia". NUNCA classifique uma subárea escolar como fora do escopo se sua disciplina-mãe estiver em [{active_subjects_str}]!
 
 1. FORA DO ESCOPO:
 A) TEMAS NÃO ESCOLARES / ENTRETENIMENTO (Futebol, Campeonatos, Esportes profissionais, Celebridades, Games, Política partidária atual, amenidades, conversas cotidianas):
 Se o estudante solicitar amenidades, resultados ou notícias de esportes (ex: "campeonato brasileiro", "qual a classificação atual", "escalação do time", "quem ganhou o jogo", "BBB", "games", "fofoca"):
 Retorne ESTRITAMENTE em formato JSON:
 {{
+  "tipo_entrada": "TEMA",
   "desambiguar": false,
   "fora_do_escopo": true,
   "disciplina_identificada": "Não Escolar",
   "tema_formatado": "Tema solicitado"
 }}
 
-B) DISCIPLINAS ESCOLARES NÃO HOMOLOGADAS (ex: Filosofia, Sociologia, Inglês, Espanhol, Artes, ou temas exclusivos de Biologia do Ensino Médio):
-Se pedir uma matéria da grade escolar que não pertença a [{active_subjects_str}], retorne o nome real dessa matéria (ex: "Filosofia", "Sociologia", "Inglês", "Espanhol", "Artes").
+B) DISCIPLINAS ESCOLARES NÃO HOMOLOGADAS:
+Se pedir uma matéria da grade escolar que NÃO pertença a [{active_subjects_str}] (ex: Inglês, Espanhol, Artes — ou qualquer outra ausente dessa lista), retorne o nome real dessa matéria.
 ATENÇÃO CRÍTICA: NUNCA atribua "Biologia" nem qualquer disciplina científica a perguntas de esportes, tabelas de campeonato ou conversas informais!
 - Nota de Ciências: Tópicos de Ciências do Ensino Fundamental (anatomia humana, reprodução e sexualidade humana, puberdade, métodos contraceptivos, células, seres vivos, ecologia, astronomia, matéria e energia do 5º ao 9º ano) pertencem à disciplina "Ciências" (DENTRO DO ESCOPO)!
 - Nota de História e Geografia: "História" e "Geografia" FAZEM PARTE do acervo ativo da Educamob (DENTRO DO ESCOPO)!
 - Nota de Língua Portuguesa: "Língua Portuguesa" FAZ PARTE do acervo ativo da Educamob (DENTRO DO ESCOPO)! Todo tema de Língua Portuguesa, Gramática, Morfossintaxe, Concordância, Regência, Pontuação, Produção Textual, Redação ENEM, Gêneros Textuais, Figuras de Linguagem e Literatura pertence a "Língua Portuguesa".
 Retorne ESTRITAMENTE em formato JSON:
 {{
+  "tipo_entrada": "TEMA",
   "desambiguar": false,
   "fora_do_escopo": true,
   "disciplina_identificada": "Nome real da disciplina não homologada",
@@ -1161,7 +1263,7 @@ Retorne ESTRITAMENTE em formato JSON:
 }}
 
 2. DENTRO DO ESCOPO ({active_subjects_str}):
-Verifique se ativa o PROTOCOLO DE DESAMBIGUAÇÃO antes de apresentar o Menu de Trilhas de 7 opções:
+Verifique se ativa o PROTOCOLO DE DESAMBIGUAÇÃO antes de apresentar o Menu de Trilhas de 6 opções:
 - REGRA 1 (Interdisciplinar): O termo abrange disciplinas escolares diferentes da Educação Básica (ex: 'Bernoulli' envolve Física e Matemática; 'Newton' isolado envolve Física e Matemática; 'Funções' envolve Matemática e Química; 'Ondas' envolve Física e Ciências).
   * REGRA DE OURO SOBRE CÁLCULO 1: 'Cálculo 1' só deve ser considerado na REGRA 1 se o estudante usar termos exclusivos do ensino superior (ex: Limites, Derivadas, Integrais, Teorema Fundamental do Cálculo). Tópicos clássicos de Física, Química ou Matemática da Educação Básica (como Leis de Newton, Segunda Lei de Newton, Cinemática, Termodinâmica, Óptica) NUNCA colidem com Cálculo 1 na REGRA 1 e pertencem estritamente à sua disciplina escolar (ex: Física).
 - REGRA 2 (Densidade Curricular): O tema abrange 3 OU MAIS capítulos diferentes de livro didático da BNCC, ainda que sejam da MESMA matéria (ex: 'Funções Químicas' ou 'Funções Inorgânicas' abrange Ácidos/Bases, Sais e Óxidos na Química; 'Cinemática' abrange MU, MUV, Queda Livre e Lançamentos na Física; 'Eletromagnetismo' abrange Campo, Força Magnética e Indução; 'Reações Orgânicas' abrange Substituição, Adição e Eliminação).
@@ -1170,6 +1272,7 @@ Verifique se ativa o PROTOCOLO DE DESAMBIGUAÇÃO antes de apresentar o Menu de 
 SE ATIVAR A REGRA 1 OU REGRA 2:
 Retorne ESTRITAMENTE em formato JSON:
 {{
+  "tipo_entrada": "TEMA",
   "desambiguar": true,
   "fora_do_escopo": false,
   "motivo": "REGRA_1" | "REGRA_2" | "AMBAS",
@@ -1187,8 +1290,9 @@ Retorne ESTRITAMENTE em formato JSON:
   ]
 }}
 
-SE FOR TÓPICO ATÔMICO E ESPECÍFICO DE 1 ÚNICO CAPÍTULO:
+SE FOR TÓPICO ATÔMICO E ESPECÍFICO DE 1 ÚNICO CAPÍTULO (ou QUESTAO_PARA_RESOLVER / META_PERGUNTA):
 {{
+  "tipo_entrada": "TEMA" | "QUESTAO_PARA_RESOLVER" | "META_PERGUNTA",
   "desambiguar": false,
   "fora_do_escopo": false,
   "motivo": "ESPECIFICO",
@@ -1213,40 +1317,78 @@ SE FOR TÓPICO ATÔMICO E ESPECÍFICO DE 1 ÚNICO CAPÍTULO:
         return {"desambiguar": False, "motivo": "FALLBACK", "tema_formatado": term.capitalize()}
 
 def is_holistic_selection(text: str) -> bool:
-    """Detecta se o aluno respondeu querendo ver 'todos', 'tudo', 'ambos' ou pedindo para comecar do inicio na desambiguacao."""
+    """
+    Detecta se o aluno respondeu querendo estudar todas as opções da desambiguação
+    (ex: 'todos', 'tudo', '1, 2 e 3', 'as 3 leis', 'primeira, segunda e terceira').
+    """
     t = text.strip().lower()
-    t_clean = re.sub(r'[^\w\s]', '', t)
+    t_no_acc = strip_accents(t)
+    t_clean = re.sub(r"[^\w\s]", " ", t_no_acc)
+    t_clean = re.sub(r"\s+", " ", t_clean).strip()
     holistic_patterns = [
-        r'^\s*(?:todos?|todas?|tudo|ambos|ambas|qualquer|completo|geral)\s*$',
-        r'\b(?:quero|gostaria\s+de|prefiro|vamos|ver|estudar|focar|aprofundar|aprender|saber|passar\s+por)\s+(?:em\s+|de\s+)?(?:todos?|todas?|tudo|ambos|cada\s+um)\b',
-        r'\b(?:todos\s+os\s+temas|todos\s+os\s+focos|todas\s+as\s+opcoes|todas\s+as\s+opções|tudo\s+junto|todos\s+eles)\b',
-        r'\b(?:tanto\s+faz|voce\s+decide|qual\s+voce\s+recomenda|pode\s+ser\s+qualquer|o\s+que\s+achar\s+melhor)\b'
+        r"^\s*(?:todos?|todas?|tudo|ambos|ambas|qualquer|completo|geral)\s*$",
+        r"\b(?:quero|gostaria\s+de|prefiro|vamos|ver|estudar|focar|aprofundar|aprender|saber|passar\s+por)\s+(?:em\s+|de\s+)?(?:todos?|todas?|tudo|ambos|cada\s+um)\b",
+        r"\b(?:todos\s+os\s+temas|todos\s+os\s+focos|todas\s+as\s+opcoes|tudo\s+junto|todos\s+eles)\b",
+        r"\b(?:tanto\s+faz|voce\s+decide|qual\s+voce\s+recomenda|pode\s+ser\s+qualquer|o\s+que\s+achar\s+melhor)\b",
+        # Listas explícitas de múltiplas opções: "1, 2 e 3", "1 2 e 3", "1 e 2", "1,2,3"
+        r"^\s*1\s*(?:e|,|\s)\s*2(?:\s*(?:e|,|\s)\s*3)?(?:\s*(?:e|,|\s)\s*4)?\s*$",
+        # "as 3 leis", "os 3", "todas as 3", "as tres", "as duas", "os dois"
+        r"\b(?:as|os|todas\s+as|todos\s+os)\s+(?:2|3|4|dois|duas|tres|quatro)\b",
+        # "primeira, segunda e terceira" / "1a, 2a e 3a"
+        r"\bprimeir[ao]\b.*\bsegund[ao]\b",
     ]
     return any(re.search(p, t_clean) for p in holistic_patterns)
 
+
 def is_question_submission(text: str) -> bool:
-    """Detecta se o aluno enviou uma questao completa (com alternativas ou dados de exercicio) para ser resolvida."""
+    """
+    Pilar 5 (Camada 1 Estrutural - 0ms): Detecta se o estudante enviou uma questão completa
+    (com ou sem alternativas) ou expressão algébrica para ser resolvida diretamente.
+    """
     t = text.strip()
-    has_alternatives = bool(re.search(r'[a-eA-E][\)\.][\s\S]+?[b-eB-E][\)\.]', t))
+    tl = strip_accents(t.lower())
+
+    # 1. Múltipla escolha explícita a)..e)
+    if re.search(r"[a-eA-E][\)\.][\s\S]+?[b-eB-E][\)\.]", t):
+        return True
+
+    # 2. Expressão algébrica / equação explícita (ex: "(2x + 3) elevado a 2", "y = ax + b", "f(x) = ...")
+    has_algebra_expr = bool(
+        re.search(r"(?:\b[a-z]\s*\(\s*[a-z]\s*\)\s*=|\by\s*=\s*[\-\+]?\s*\w|\d+\s*[a-z]\s*[\+\-\*\/]\s*\d+|\([^)]*\d+[a-z][^)]*\)\s*(?:elevado|\^|\*\*))", tl)
+        or re.search(r"\b\d+[a-z]\s*[\+\-]\s*\d+\b.*(?:elevado|quadrado|cubo|\^|=)", tl)
+        or re.search(r"y\s+igual\s+a?\s*x", tl)
+    )
+    if has_algebra_expr:
+        return True
+
+    # 3. Enunciado aberto escolar (>= 2 dados numéricos/ângulos/pontos + comando ou interrogativa)
     has_question_cues = bool(re.search(
-        r'\b(enem|fuvest|unicamp|vunesp|fgv|ita|ime|uerj|puc|ufmg|ufrj|mackenzie|cefet|ifsp|ifba|unb)\b|'
-        r'\b(calcule|determine|assinale|encontre|resolva|obtenha|julgue|qual\s+e\s+o\s+valor|qual\s+a\s+velocidade|qual\s+a\s+fração)\b',
-        t, re.IGNORECASE
+        r"\b(enem|fuvest|unicamp|vunesp|fgv|ita|ime|uerj|puc|ufmg|ufrj|mackenzie|cefet|ifsp|ifba|unb)\b|"
+        r"\b(calcule|determine|assinale|encontre|resolva|obtenha|julgue|qual\s+(?:e\s+)?o\s+valor|qual\s+a\s+velocidade|qual\s+a\s+altura|qual\s+a\s+fracao|quantos\s+termos|nessas\s+condicoes|e\s+igual\s+a|ajude[\s\-]?me\s+nessa\s+questao|me\s+ajuda\s+nessa\s+questao)\b|"
+        r"^\s*(?:dada\s+a|dado\s+o|dados\s+os|sabe[\s\-]?se\s+que|uma\s+pessoa|um\s+corpo|um\s+automovel|um\s+bloco|considere\s+a|considere\s+o|o\s+grafico\s+da)\b",
+        tl,
     ))
-    if has_alternatives:
+    num_tokens = re.findall(r"\d+(?:[\.,]\d+)?", t)
+    has_units = bool(re.search(r"\d+\s*(?:m|cm|mm|km|kg|g|s|h|m/s|km/h|n|j|w|cal|pa|v|a|\$|%|°c|graus|metros|mol)\b", tl))
+    if has_question_cues and (has_units or len(num_tokens) >= 2 or len(t.split()) >= 10):
         return True
-    if has_question_cues and re.search(r'\d+\s*(?:m|cm|mm|kg|g|s|h|m/s|km/h|N|J|W|cal|Pa|V|A|\$|%|°C|mol)', t):
-        return True
+
     return False
+
 
 async def resolve_active_mode_and_topic(
     session_id: str, 
     db_history: list, 
     current_message: str,
     has_image: bool = False,
-    extracted_text: str = ""
+    extracted_text: str = "",
+    persisted_state: dict | None = None,
+    user_grade: str | None = None,
 ):
-    state = get_or_init_session_state(session_id, db_history)
+    state = get_or_init_session_state(session_id, db_history, persisted_state=persisted_state)
+    # Hidrata a série do aluno ANTES de qualquer busca no catálogo (garante alinhamento já no Turno 1!)
+    if user_grade and not state.get("grade_level"):
+        state["grade_level"] = user_grade
     # 0. Sanitização Universal de Emojis e Símbolos Decorativos no Input
     # Transforma "2. Praticar📝" em "2. praticar", "3. Flashcards 🃏" em "3. flashcards"
     msg_raw = current_message.strip().lower()
@@ -1383,34 +1525,76 @@ async def resolve_active_mode_and_topic(
         save_session_states()
         return "modo_conclusao", state["topic"], state
 
-    # 1.5 Tratamento PRIORITÁRIO de Desambiguação de Tema Pendente (Com Desambiguação em Cascata):
+    # 1.5 Tratamento PRIORITÁRIO de Desambiguação de Tema Pendente (Com Autoridade Determinística do Catálogo):
     if state.get("pending_disambiguation"):
         clean_names = state.get("clean_names") or []
+        disambig_entries = state.get("disambiguation_entries") or []
         selected_topic = None
-        
+        selected_entry = None
+        from_offered_option = False
+
         # 1.5.0 Desistência ou Troca de Matéria durante a desambiguação
         if any(trigger in msg_clean for trigger in CHANGE_TOPIC_TRIGGERS) or any(w in msg_clean for w in ["mudar a materia", "trocar de assunto", "outro assunto", "outra materia", "mudar de materia", "mudar materia", "mudar assunto"]):
             state["pending_disambiguation"] = None
             state["disambiguation_options"] = None
             state["clean_names"] = None
+            state["disambiguation_entries"] = None
             state["topic"] = None
             state["current_mode"] = "modo_acolhida"
-            save_session_states()
+            save_session_states(session_id)
             return "modo_acolhida", None, state
-            
-        # 1.5.0b Resposta Holística / Cobrir todos os temas (ex: "todos", "todas", "tudo", "gostaria de me aprofundar em todos", "tanto faz")
-        if is_holistic_selection(msg_clean):
-            # O aluno deseja estudar o tema como um todo. Seleciona a opção 1 (a fundação/base do assunto) ou o tema principal
-            selected_topic = clean_names[0] if clean_names else state.get("pending_disambiguation")
 
-        # 1.5.1 Escolha numérica direta (1 a 5) com blindagem contra colisão de trilhas
-        for idx in range(min(5, len(clean_names))):
-            num_str = str(idx + 1)
-            emoji_str = f"{idx + 1}\ufe0f\u20e3"
-            if msg_clean in {num_str, emoji_str} or msg_clean == f"{num_str}." or (msg_clean.startswith(f"{num_str}.") and not any(w in msg_clean for w in ["leia e aprenda", "leia aprenda", "estudo dirigido", "aprender", "praticar", "flashcards", "resumo", "enviar questao", "tira duvidas", "tira dúvidas", "finalizar"])):
-                selected_topic = clean_names[idx]
-                break
-        
+        # 1.5.0a PRIORIDADE ABSOLUTA DE COMANDO DE TRILHA (Impede colisão de "1. Tirar Dúvidas" com a Opção 1 da desambiguação!)
+        pre_track_explicit = None
+        if any(w in msg_clean for w in ["tirar duvidas", "tirar dúvidas", "tirar duvida", "tirar dúvida", "tira duvidas", "tira dúvidas", "enviar questao", "enviar questão", "resolve questao", "resolve questão", "resolver questao", "resolver questão"]):
+            pre_track_explicit = "modo_tira_duvidas"
+        elif any(w in msg_clean for w in ["leia e aprenda", "leia aprenda", "estudo dirigido", "microciclos", "bora ler"]):
+            pre_track_explicit = "modo_aprender"
+        elif any(w in msg_clean for w in ["resumir", "memorex", "resumo"]):
+            pre_track_explicit = "modo_resumir"
+        elif any(w in msg_clean for w in ["flashcards", "flashcard"]):
+            pre_track_explicit = "modo_revisar"
+        elif any(w in msg_clean for w in ["lista de exercicios", "lista de exercícios", "praticar", "exercicios", "exercícios"]):
+            pre_track_explicit = "modo_praticar"
+        elif any(w in msg_clean for w in ["finalizar", "encerrar", "sair", "tchau"]):
+            pre_track_explicit = "modo_conclusao"
+
+        if pre_track_explicit:
+            if pre_track_explicit == "modo_conclusao":
+                state["pending_disambiguation"] = None
+                state["disambiguation_options"] = None
+                state["clean_names"] = None
+                state["disambiguation_entries"] = None
+                state["current_mode"] = "modo_conclusao"
+                state["just_selected_track"] = True
+                save_session_states(session_id)
+                return "modo_conclusao", state.get("topic"), state
+            # Registra a trilha desejada e mantém a desambiguação ativa para o aluno escolher o subtema
+            state["pending_track"] = pre_track_explicit
+            state["current_mode"] = "modo_acolhida"
+            save_session_states(session_id)
+            return "modo_acolhida", None, state
+
+        # 1.5.0b Resposta Holística / Cobrir todos os temas (ex: "todos", "tudo", "1, 2 e 3", "as 3 leis", "primeira, segunda e terceira")
+        if is_holistic_selection(msg_clean):
+            selected_topic = clean_names[0] if clean_names else state.get("pending_disambiguation")
+            if disambig_entries:
+                selected_entry = disambig_entries[0]
+            from_offered_option = True
+            state["holistic_chosen_notice"] = True
+
+        # 1.5.1 Escolha numérica direta (1 a 5) — já blindada porque trilhas foram capturadas em 1.5.0a
+        if not selected_topic:
+            for idx in range(min(5, len(clean_names))):
+                num_str = str(idx + 1)
+                emoji_str = f"{idx + 1}\ufe0f\u20e3"
+                if msg_clean in {num_str, emoji_str, f"{num_str}.", f"opcao {num_str}", f"opção {num_str}"}:
+                    selected_topic = clean_names[idx]
+                    if idx < len(disambig_entries):
+                        selected_entry = disambig_entries[idx]
+                    from_offered_option = True
+                    break
+
         # 1.5.2 Casamento por texto e tolerância a erros de digitação (ex: "matemaica" -> "Funções Matemáticas")
         if not selected_topic:
             norm_msg_input = strip_accents(msg_clean).strip()
@@ -1421,28 +1605,36 @@ async def resolve_active_mode_and_topic(
             user_distinct_words = [w for w in re.findall(r"[a-z0-9]+", norm_msg_input) if len(w) > 2 and not is_parent_word(w) and w not in stopwords]
 
             # A) Casamento exato ou fuzzy da frase inteira contra clean_names
-            for name in clean_names:
+            for idx_n, name in enumerate(clean_names):
                 norm_name = strip_accents(name)
                 if norm_name == norm_msg_input or norm_name in norm_msg_input:
                     selected_topic = name
+                    if idx_n < len(disambig_entries):
+                        selected_entry = disambig_entries[idx_n]
+                    from_offered_option = True
                     break
                 if len(norm_msg_input) >= 5 and SequenceMatcher(None, norm_msg_input, norm_name).ratio() >= 0.82:
                     selected_topic = name
+                    if idx_n < len(disambig_entries):
+                        selected_entry = disambig_entries[idx_n]
+                    from_offered_option = True
                     break
 
-            # B) Casamento por palavras distintivas (com tolerância a typos como "matemaica" -> "matematicas") contra clean_names
+            # B) Casamento por palavras distintivas contra clean_names
             if not selected_topic and user_distinct_words:
                 matched_clean = []
                 for idx_c, name in enumerate(clean_names):
                     norm_name = strip_accents(name)
                     name_words = [w for w in re.findall(r"[a-z0-9]+", norm_name) if len(w) > 2 and not is_parent_word(w)]
-                    # Todos os termos distintivos digitados pelo usuário devem bater com a opção (evita que "funções da linguagem" case com algo)
                     if name_words and all(any(is_fuzzy_word_match(uw, nw, 0.78) for nw in name_words) for uw in user_distinct_words):
-                        matched_clean.append(name)
+                        matched_clean.append((idx_c, name))
                 if len(matched_clean) == 1:
-                    selected_topic = matched_clean[0]
+                    idx_c, selected_topic = matched_clean[0]
+                    if idx_c < len(disambig_entries):
+                        selected_entry = disambig_entries[idx_c]
+                    from_offered_option = True
 
-            # C) Se não casou em clean_names, verifica nas descrições completas (disambiguation_options, ex: "física", "química", "1 grau", "bhaskara")
+            # C) Casamento nas descrições completas (disambiguation_options)
             if not selected_topic and user_distinct_words:
                 raw_opts = state.get("disambiguation_options") or []
                 matched_by_opt = []
@@ -1451,41 +1643,77 @@ async def resolve_active_mode_and_topic(
                         break
                     opt_words = [w for w in re.findall(r"[a-z0-9]+", strip_accents(opt_text)) if len(w) > 2 and not is_parent_word(w)]
                     if opt_words and all(any(is_fuzzy_word_match(uw, ow, 0.80) for ow in opt_words) for uw in user_distinct_words):
-                        matched_by_opt.append(clean_names[idx_o])
+                        matched_by_opt.append((idx_o, clean_names[idx_o]))
                 if len(matched_by_opt) == 1:
-                    selected_topic = matched_by_opt[0]
+                    idx_o, selected_topic = matched_by_opt[0]
+                    if idx_o < len(disambig_entries):
+                        selected_entry = disambig_entries[idx_o]
+                    from_offered_option = True
                 elif len(matched_by_opt) > 1:
-                    # Ex: o usuário digitou "química" em "Funções" (que aparece em Inorgânicas e Orgânicas) -> combina o tema-pai + qualificador
-                    selected_topic = f"{state.get('pending_disambiguation')} {msg_clean}"
+                    # Evita concatenar duplicado (ex: "Gases quimica: gases"); extrai apenas o qualificador limpo
+                    ext_d, ext_q = extract_discipline_and_clean_query(msg_clean)
+                    if ext_d and not state.get("discipline"):
+                        state["discipline"] = ext_d
+                    qual = ext_q or ext_d or msg_clean
+                    parent_p = state.get("pending_disambiguation") or ""
+                    selected_topic = parent_p if strip_accents(qual.lower()) in strip_accents(parent_p.lower()) else f"{parent_p} {qual}".strip()
 
-
-        # 1.5.3 Processamento do tema selecionado com DESAMBIGUAÇÃO EM CASCATA (Teto Máximo = 2 níveis)
+        # 1.5.3 Processamento do tema selecionado (Pilar 2: Autoridade Determinística do Catálogo!)
         if selected_topic:
-            # Blindagem de Acolhida: bloqueia na largada tópicos de disciplinas não suportadas mesmo sem citar o nome da matéria
-            _topic_lower = strip_accents(selected_topic.lower())
-            _non_supported_cues = {
-                "biologia": ["citologia", "genetica", "fotossintese", "mitose", "meiose", "angiospermas", "pteridofitas", "briofitas", "gimnospermas", "dna", "rna", "cladograma"],
-                "filosofia": ["empirismo", "racionalismo", "imperativo categorico", "sartre", "nietzsche", "maieutica", "alegoria da caverna"],
-                "sociologia": ["durkheim", "weber", "karl marx", "estratificacao social", "fato social"]
-            }
-            for disc_key, cues in _non_supported_cues.items():
-                if any(c in _topic_lower for c in cues) or any(c in msg_clean for c in cues):
-                    state["topic"] = None
-                    state["pending_disambiguation"] = None
-                    state["disambiguation_options"] = None
-                    state["clean_names"] = None
-                    state["disambiguation_depth"] = 0
-                    state["disambiguation_reason"] = None
-                    state["discipline"] = None
-                    state["out_of_scope_discipline"] = SUBJECT_DISPLAY_MAP.get(disc_key, disc_key.title())
-                    state["current_mode"] = "modo_acolhida"
-                    save_session_states()
-                    return "modo_acolhida", None, state
+            # CAMINHO A: Opção veio diretamente do Catálogo Curricular Oficial (0ms, ZERO chamada DeepSeek, 0% falsa recusa!)
+            if selected_entry and selected_entry.get("canonical_topic"):
+                state["topic"] = selected_entry["canonical_topic"]
+                if selected_entry.get("discipline"):
+                    state["discipline"] = selected_entry["discipline"]
+                state["chapter_id"] = selected_entry.get("chapter_id")
+                state["ebook_path"] = selected_entry.get("ebook_path")
+                state["exercise_path"] = selected_entry.get("exercise_path")
+                state["pending_disambiguation"] = None
+                state["disambiguation_options"] = None
+                state["clean_names"] = None
+                state["disambiguation_entries"] = None
+                state["disambiguation_depth"] = 0
+                state["disambiguation_reason"] = None
+                if state.get("pending_track"):
+                    chosen = state.pop("pending_track")
+                    state["current_mode"] = chosen
+                    state["just_selected_track"] = True
+                    save_session_states(session_id)
+                    return chosen, state["topic"], state
+                state["current_mode"] = "modo_menu"
+                save_session_states(session_id)
+                return "modo_menu", state["topic"], state
+
+            # CAMINHO B: Opção veio de desambiguação gerada pelo LLM — tenta resolver no catálogo primeiro!
+            c_sub = curriculum_matcher.match(selected_topic, user_grade=state.get("grade_level"), session_discipline=state.get("discipline"))
+            if c_sub.is_match and not c_sub.is_broad:
+                state["topic"] = c_sub.canonical_topic
+                if c_sub.discipline and not state.get("discipline"):
+                    state["discipline"] = c_sub.discipline
+                state["chapter_id"] = c_sub.chapter_id
+                state["ebook_path"] = c_sub.ebook_path
+                state["exercise_path"] = c_sub.exercise_path
+                state["pending_disambiguation"] = None
+                state["disambiguation_options"] = None
+                state["clean_names"] = None
+                state["disambiguation_entries"] = None
+                state["disambiguation_depth"] = 0
+                state["disambiguation_reason"] = None
+                if state.get("pending_track"):
+                    chosen = state.pop("pending_track")
+                    state["current_mode"] = chosen
+                    state["just_selected_track"] = True
+                    save_session_states(session_id)
+                    return chosen, state["topic"], state
+                state["current_mode"] = "modo_menu"
+                save_session_states(session_id)
+                return "modo_menu", state["topic"], state
+
             current_depth = state.get("disambiguation_depth", 1)
             prev_reason = state.get("disambiguation_reason", "REGRA_1")
             had_discipline_in_level1 = bool(state.get("discipline"))
             analysis = await analyze_topic_curricular_rules(selected_topic, current_discipline=state.get("discipline"))
-            
+
             disc_id = analysis.get("disciplina_identificada")
             norm_disc = strip_accents(disc_id) if disc_id else None
             norm_supported = {strip_accents(d) for d in SUPPORTED_DISCIPLINES}
@@ -1493,101 +1721,77 @@ async def resolve_active_mode_and_topic(
             if norm_disc and norm_disc in norm_supported and not state.get("discipline"):
                 state["discipline"] = disc_id
 
-            # Guardrail contra temas fora do escopo selecionados
+            # INVARIANTE DE COERÊNCIA (Pilar 2): Se a opção foi oferecida pela própria Mob.me, NUNCA recusa como fora_do_escopo!
             norm_non_supported = {strip_accents(d) for d in NON_SUPPORTED_DISCIPLINES}
-            if norm_disc and (norm_disc in norm_non_supported or norm_disc in {"nao escolar", "entretenimento", "geral"}):
-                state["topic"] = None
-                state["pending_disambiguation"] = None
-                state["disambiguation_options"] = None
-                state["clean_names"] = None
-                state["disambiguation_depth"] = 0
-                state["disambiguation_reason"] = None
-                state["discipline"] = None
-                state["out_of_scope_discipline"] = "Não Escolar" if norm_disc in {"nao escolar", "entretenimento", "geral"} else SUBJECT_DISPLAY_MAP.get(norm_disc, disc_id)
-                state["current_mode"] = "modo_acolhida"
-                save_session_states()
-                return "modo_acolhida", None, state
-            elif analysis.get("fora_do_escopo"):
-                state["topic"] = None
-                state["pending_disambiguation"] = None
-                state["disambiguation_options"] = None
-                state["clean_names"] = None
-                state["disambiguation_depth"] = 0
-                state["disambiguation_reason"] = None
-                state["discipline"] = None
-                state["out_of_scope_discipline"] = "Não Escolar"
-                state["current_mode"] = "modo_acolhida"
-                save_session_states()
-                return "modo_acolhida", None, state
+            if not from_offered_option:
+                if norm_disc and (norm_disc in norm_non_supported or norm_disc in {"nao escolar", "entretenimento", "geral"}):
+                    state["topic"] = None
+                    state["pending_disambiguation"] = None
+                    state["disambiguation_options"] = None
+                    state["clean_names"] = None
+                    state["disambiguation_entries"] = None
+                    state["disambiguation_depth"] = 0
+                    state["disambiguation_reason"] = None
+                    state["discipline"] = None
+                    state["out_of_scope_discipline"] = "Não Escolar" if norm_disc in {"nao escolar", "entretenimento", "geral"} else SUBJECT_DISPLAY_MAP.get(norm_disc, disc_id)
+                    state["current_mode"] = "modo_acolhida"
+                    save_session_states(session_id)
+                    return "modo_acolhida", None, state
+                elif analysis.get("fora_do_escopo"):
+                    state["topic"] = None
+                    state["pending_disambiguation"] = None
+                    state["disambiguation_options"] = None
+                    state["clean_names"] = None
+                    state["disambiguation_entries"] = None
+                    state["disambiguation_depth"] = 0
+                    state["disambiguation_reason"] = None
+                    state["discipline"] = None
+                    state["out_of_scope_discipline"] = "Não Escolar"
+                    state["current_mode"] = "modo_acolhida"
+                    save_session_states(session_id)
+                    return "modo_acolhida", None, state
 
-            # Só permite desambiguação de Nível 2 se current_depth < 2 E se o Nível 1 foi estritamente interdisciplinar (sem disciplina definida no Nível 1)
+            # Só permite desambiguação de Nível 2 se current_depth < 2 E se o Nível 1 foi estritamente interdisciplinar
             if analysis.get("desambiguar") and current_depth < 2 and prev_reason in {"REGRA_1", "AMBAS"} and not had_discipline_in_level1:
                 state["pending_disambiguation"] = analysis.get("tema_raiz") or selected_topic.capitalize()
                 state["disambiguation_options"] = analysis.get("opcoes")
                 state["clean_names"] = analysis.get("clean_names")
+                state["disambiguation_entries"] = None
                 state["disambiguation_depth"] = current_depth + 1
                 state["disambiguation_reason"] = analysis.get("motivo") or "REGRA_2"
                 state["current_mode"] = "modo_acolhida"
-                save_session_states()
+                save_session_states(session_id)
                 return "modo_acolhida", None, state
-            
-            # Se a opção escolhida for ATÔMICA ou atingiu o Nível 2 máximo: destrava o Super Menu!
+
             _raw_cname = (analysis.get("tema_formatado") or selected_topic).strip()
             canonical_name = (_raw_cname[0].upper() + _raw_cname[1:]) if _raw_cname else selected_topic
             state["topic"] = canonical_name
             state["pending_disambiguation"] = None
             state["disambiguation_options"] = None
             state["clean_names"] = None
+            state["disambiguation_entries"] = None
             state["disambiguation_depth"] = 0
             state["disambiguation_reason"] = None
-            
+
             if state.get("pending_track"):
                 chosen = state["pending_track"]
                 state["current_mode"] = chosen
                 state["pending_track"] = None
                 state["just_selected_track"] = True
-                save_session_states()
+                save_session_states(session_id)
                 return chosen, state["topic"], state
             else:
                 state["current_mode"] = "modo_menu"
-                save_session_states()
+                save_session_states(session_id)
                 return "modo_menu", state["topic"], state
         else:
-            # Verifica se o estudante clicou em uma trilha do menu (ex: "3. Resumo", "lista de exercicios") durante a desambiguação
-            pre_track = None
-            if msg_clean.startswith("1️⃣") or msg_clean.startswith("1.") or any(w in msg_clean for w in ["tirar duvidas", "tirar dúvidas", "tira duvidas", "tira dúvidas", "enviar questao", "enviar questão", "resolve questao", "resolve questão", "resolver questao", "resolver questão"]):
-                pre_track = "modo_tira_duvidas"
-            elif msg_clean.startswith("2️⃣") or msg_clean.startswith("2.") or any(w in msg_clean for w in ["leia e aprenda", "leia aprenda", "estudo dirigido", "aprender", "microciclos", "bora ler", "teoria"]):
-                pre_track = "modo_aprender"
-            elif msg_clean.startswith("3️⃣") or msg_clean.startswith("3.") or any(w in msg_clean for w in ["resumir", "memorex", "resumo"]):
-                pre_track = "modo_resumir"
-            elif msg_clean.startswith("4️⃣") or msg_clean.startswith("4.") or any(w in msg_clean for w in ["revisar", "flashcards", "flashcard"]):
-                pre_track = "modo_revisar"
-            elif msg_clean.startswith("5️⃣") or msg_clean.startswith("5.") or any(w in msg_clean for w in ["lista de exercicios", "lista de exercícios", "praticar", "exercicios", "exercícios", "treino", "desafio"]):
-                pre_track = "modo_praticar"
-            elif msg_clean.startswith("6️⃣") or msg_clean.startswith("6.") or msg_clean.startswith("7️⃣") or msg_clean.startswith("7.") or any(w in msg_clean for w in ["finalizar", "encerrar", "sair", "tchau"]):
-                pre_track = "modo_conclusao"
-
-            if pre_track:
-                if pre_track == "modo_conclusao":
-                    state["pending_disambiguation"] = None
-                    state["current_mode"] = "modo_conclusao"
-                    state["just_selected_track"] = True
-                    save_session_states()
-                    return "modo_conclusao", state.get("topic"), state
-                # Registra a trilha desejada e mantém a desambiguação ativa para o aluno escolher o subtema
-                state["pending_track"] = pre_track
-                state["current_mode"] = "modo_acolhida"
-                save_session_states()
-                return "modo_acolhida", None, state
-
-            # O texto digitado NÃO casou com as opções da desambiguação anterior (ex: o aluno digitou um novo termo como "funções da linguagem" ou "funções quimica").
-            # Limpa a desambiguação pendente e faz FALLTHROUGH para o Step 5 (Árbitro Curricular Semântico) avaliar a nova mensagem sem loop!
+            # O texto digitado NÃO casou com as opções nem com uma trilha -> limpa e faz FALLTHROUGH para Step 5 sem loop!
             state["pending_disambiguation"] = None
             state["disambiguation_options"] = None
             state["clean_names"] = None
+            state["disambiguation_entries"] = None
             state["disambiguation_depth"] = 0
-            save_session_states()
+            save_session_states(session_id)
 
     # 2. SESSÃO ESTRITAMENTE MONOTEMÁTICA (Se o tema já está definido, NUNCA ceder à troca de assunto):
     if state.get("topic"):
@@ -1785,10 +1989,32 @@ async def resolve_active_mode_and_topic(
             save_session_states()
             return "modo_acolhida", None, state
 
-        # 5.0 MATCHING NO CATÁLOGO CURRICULAR REAL (Ground Truth Educamob - Resolução Determinística em <15ms)
+        # 5.0 EXTRAÇÃO UNIVERSAL DE DISCIPLINA + META-PERGUNTA + MATCHING NO CATÁLOGO CURRICULAR
+        if is_meta_query(raw_topic):
+            state["meta_question_pending"] = True
+            state["current_mode"] = "modo_acolhida"
+            save_session_states(session_id)
+            return "modo_acolhida", None, state
+
+        ext_disc, ext_clean = extract_discipline_and_clean_query(raw_topic)
+        if ext_disc and not state.get("discipline"):
+            norm_ext = strip_accents(ext_disc.lower())
+            norm_supp = {strip_accents(d.lower()) for d in SUPPORTED_DISCIPLINES}
+            if norm_ext in norm_supp:
+                state["discipline"] = ext_disc
+            elif norm_ext in {strip_accents(d.lower()) for d in NON_SUPPORTED_DISCIPLINES}:
+                state["out_of_scope_discipline"] = ext_disc
+                state["current_mode"] = "modo_acolhida"
+                save_session_states(session_id)
+                return "modo_acolhida", None, state
+        if ext_disc and not ext_clean:
+            state["current_mode"] = "modo_acolhida"
+            save_session_states(session_id)
+            return "modo_acolhida", None, state
+
         c_match = curriculum_matcher.match(
-            raw_topic, 
-            user_grade=state.get("grade_level"), 
+            raw_topic,
+            user_grade=state.get("grade_level"),
             session_discipline=state.get("discipline")
         )
         if c_match.is_match:
@@ -1796,63 +2022,93 @@ async def resolve_active_mode_and_topic(
                 state["pending_disambiguation"] = c_match.canonical_topic
                 state["disambiguation_options"] = c_match.options
                 state["clean_names"] = c_match.clean_names
+                state["disambiguation_entries"] = c_match.entries
                 state["disambiguation_depth"] = 1
                 state["disambiguation_reason"] = "CATALOGO_AMPLO"
                 state["current_mode"] = "modo_acolhida"
-                save_session_states()
+                save_session_states(session_id)
                 return "modo_acolhida", None, state
             else:
                 state["topic"] = c_match.canonical_topic
                 if c_match.discipline and not state.get("discipline"):
                     state["discipline"] = c_match.discipline
+                state["chapter_id"] = c_match.chapter_id
+                state["ebook_path"] = c_match.ebook_path
+                state["exercise_path"] = c_match.exercise_path
                 if state.get("pending_track"):
                     chosen = state.pop("pending_track")
                     state["current_mode"] = chosen
                     state["just_selected_track"] = True
-                    save_session_states()
+                    save_session_states(session_id)
                     return chosen, state["topic"], state
                 else:
                     state["current_mode"] = "modo_menu"
-                    save_session_states()
+                    save_session_states(session_id)
                     return "modo_menu", state["topic"], state
 
-        # 5.1 FALLBACK: ÁRBITRO CURRICULAR SEMÂNTICO (LLM-First para dúvidas conceituais abertas)
-        analysis = await analyze_topic_curricular_rules(raw_topic, current_discipline=state.get("discipline"))
-        
+        # 5.1 FALLBACK: ÁRBITRO CURRICULAR SEMÂNTICO (LLM-First para dúvidas conceituais abertas, typos e questões abertas)
+        analysis = await analyze_topic_curricular_rules(
+            raw_topic,
+            current_discipline=state.get("discipline"),
+            user_grade=state.get("grade_level"),
+        )
+
+        # Pilar 5 (Camada 2 Semântica): Meta-pergunta sobre o acervo nunca trava em capítulo falso
+        if analysis.get("tipo_entrada") == "META_PERGUNTA":
+            state["meta_question_pending"] = True
+            state["current_mode"] = "modo_acolhida"
+            save_session_states(session_id)
+            return "modo_acolhida", None, state
+
         # Se a LLM identificou a disciplina com clareza e o estado da sessão ainda não tem, atualiza automaticamente
         disc_id = analysis.get("disciplina_identificada")
         norm_disc = strip_accents(disc_id) if disc_id else None
         norm_supported = {strip_accents(d) for d in SUPPORTED_DISCIPLINES}
 
-        # GUARDRAIL SISTÊMICO: Disciplina fora do acervo oficial (ex: Filosofia, Sociologia) ou Tema Não Escolar
+        # GUARDRAIL SISTÊMICO: Disciplina fora do acervo oficial ou Tema Não Escolar
         norm_non_supported = {strip_accents(d) for d in NON_SUPPORTED_DISCIPLINES}
         if norm_disc and (norm_disc in norm_non_supported or norm_disc in {"nao escolar", "entretenimento", "geral"}):
             state["topic"] = None
             state["pending_disambiguation"] = None
             state["disambiguation_options"] = None
             state["clean_names"] = None
+            state["disambiguation_entries"] = None
             state["discipline"] = None
             state["out_of_scope_discipline"] = "Não Escolar" if norm_disc in {"nao escolar", "entretenimento", "geral"} else SUBJECT_DISPLAY_MAP.get(norm_disc, disc_id)
             state["current_mode"] = "modo_acolhida"
-            save_session_states()
+            save_session_states(session_id)
             return "modo_acolhida", None, state
         elif analysis.get("fora_do_escopo"):
-            # Conversa informal, amenidades ou tema não curricular
             state["topic"] = None
             state["pending_disambiguation"] = None
             state["disambiguation_options"] = None
             state["clean_names"] = None
+            state["disambiguation_entries"] = None
             state["discipline"] = None
             state["out_of_scope_discipline"] = "Não Escolar"
             state["current_mode"] = "modo_acolhida"
-            save_session_states()
+            save_session_states(session_id)
             return "modo_acolhida", None, state
 
         # Se a disciplina identificada for suportada:
         if disc_id and norm_disc in norm_supported and not state.get("discipline"):
             state["discipline"] = disc_id
 
-        # Se o LLM corrigiu um typo para um tema amplo presente no cache (ex: "funcoes matemaica" -> "Funções Matemáticas"), força a desambiguação!
+        # Pilar 5 (Camada 2 Semântica): Questão aberta sem alternativas -> roteia direto para Trilha 1 (Tirar Dúvidas)!
+        if analysis.get("tipo_entrada") == "QUESTAO_PARA_RESOLVER":
+            _q_topic = (analysis.get("tema_formatado") or raw_topic[:50]).strip()
+            state["topic"] = (_q_topic[0].upper() + _q_topic[1:]) if _q_topic else "Questão Enviada"
+            c_q = curriculum_matcher.match(state["topic"], user_grade=state.get("grade_level"), session_discipline=state.get("discipline"))
+            if c_q.is_match and not c_q.is_broad:
+                state["chapter_id"] = c_q.chapter_id
+                state["ebook_path"] = c_q.ebook_path
+                state["exercise_path"] = c_q.exercise_path
+            state["current_mode"] = "modo_tira_duvidas"
+            state["pending_track"] = None
+            save_session_states(session_id)
+            return "modo_tira_duvidas", state["topic"], state
+
+        # Se o LLM corrigiu um typo para um tema amplo presente no cache, força a desambiguação!
         norm_formatted = strip_accents(analysis.get("tema_formatado") or "").strip()
         if not analysis.get("desambiguar") and norm_formatted in SEMANTIC_TOPIC_CACHE and SEMANTIC_TOPIC_CACHE[norm_formatted].get("desambiguar"):
             analysis = SEMANTIC_TOPIC_CACHE[norm_formatted]
@@ -1861,13 +2117,14 @@ async def resolve_active_mode_and_topic(
             state["pending_disambiguation"] = analysis.get("tema_raiz") or raw_topic.capitalize()
             state["disambiguation_options"] = analysis.get("opcoes")
             state["clean_names"] = analysis.get("clean_names")
+            state["disambiguation_entries"] = None
             state["disambiguation_depth"] = 1
             state["disambiguation_reason"] = analysis.get("motivo") or "REGRA_2"
             state["current_mode"] = "modo_acolhida"
-            save_session_states()
+            save_session_states(session_id)
             return "modo_acolhida", None, state
 
-        # GUARDRAIL INVIOLÁVEL: Nome de disciplina isolada (ex: "Matemática", "Física", "Química") NUNCA pode virar state["topic"]!
+        # GUARDRAIL INVIOLÁVEL: Nome de disciplina isolada NUNCA pode virar state["topic"]!
         if norm_formatted and match_discipline_fuzzy(norm_formatted):
             matched_d = match_discipline_fuzzy(norm_formatted)
             norm_supported_d = {strip_accents(d) for d in SUPPORTED_DISCIPLINES}
@@ -1878,11 +2135,19 @@ async def resolve_active_mode_and_topic(
             else:
                 state["discipline"] = SUBJECT_DISPLAY_MAP.get(matched_d, matched_d.capitalize())
             state["current_mode"] = "modo_acolhida"
-            save_session_states()
+            save_session_states(session_id)
             return "modo_acolhida", None, state
 
         _raw_tname = (analysis.get("tema_formatado") or raw_topic[:40]).strip()
         state["topic"] = (_raw_tname[0].upper() + _raw_tname[1:]) if _raw_tname else raw_topic[:40]
+        # Tenta vincular o tema corrigido pelo LLM (ex: typo "antropodes" -> "Artrópodes") ao catálogo oficial!
+        c_llm_link = curriculum_matcher.match(state["topic"], user_grade=state.get("grade_level"), session_discipline=state.get("discipline"))
+        if c_llm_link.is_match and not c_llm_link.is_broad:
+            state["chapter_id"] = c_llm_link.chapter_id
+            state["ebook_path"] = c_llm_link.ebook_path
+            state["exercise_path"] = c_llm_link.exercise_path
+            if c_llm_link.discipline and not state.get("discipline"):
+                state["discipline"] = c_llm_link.discipline
         
         # Se ele já tinha pré-selecionado uma trilha (ex: apertou 1 antes de dizer o tema)
         if state["pending_track"]:
@@ -1900,6 +2165,22 @@ async def resolve_active_mode_and_topic(
     # 6. Se o tema já está definido e a mensagem é texto livre (conversa dentro da trilha)
     if state["current_mode"] in {"modo_aprender", "modo_praticar", "modo_revisar", "modo_resumir", "modo_resolve_questao", "modo_tira_duvidas"}:
         return state["current_mode"], state["topic"], state
+
+    # 6.1 Em modo_menu, se o aluno pedir refinamento de subfoco dentro do capítulo atual
+    # (ex: "quero apenas fuso horário", "só sobre projeções", "foco em escalas"), registra sub_focus e acusa recebimento (zero DUP_AI!)
+    if state["current_mode"] == "modo_menu" and state.get("topic") and current_message.strip():
+        m_sub = re.match(
+            r"^(?:eu\s+)?(?:quero|prefiro|preciso|vamos|gostaria(?:\s+de)?|pode\s+ser)\s+(?:ver\s+|estudar\s+|focar\s+em\s+)?(?:apenas|so|só|somente|so\s+sobre|só\s+sobre)\s+(.+)$|"
+            r"^(?:apenas|so|só|somente|foco\s+em|focar\s+em)\s+(.+)$",
+            msg_clean,
+            flags=re.IGNORECASE,
+        )
+        if m_sub:
+            raw_focus = (m_sub.group(1) or m_sub.group(2) or "").strip(" .,;!?")
+            if raw_focus and len(raw_focus) >= 3:
+                state["sub_focus"] = raw_focus
+                state["sub_focus_just_set"] = True
+                save_session_states(session_id)
 
     # Caso padrão
     return "modo_menu", state["topic"], state
@@ -2090,6 +2371,44 @@ async def reload_subjects_endpoint():
     await load_available_subjects()
     return {"status": "success", "message": "Matérias recarregadas na memória da API."}
 
+
+@app.post("/api/admin/reload-catalog")
+async def reload_catalog_endpoint():
+    """
+    Pilar 3 (Atualização em 1s sem rebuild Docker):
+    Limpa o cache LRU de conteúdos e recarrega o catálogo curricular (Supabase ou disco local).
+    """
+    content_repo.clear_cache()
+    RAG_CACHE.clear()
+    reloaded_from = "local_json"
+    if supabase_client is not None:
+        try:
+            resp = await supabase_client.table("curriculum_chapters").select(
+                "chapter_id, discipline, grade, canonical_topic, h1_title, keywords, tokens, ebook_path, exercise_path"
+            ).execute()
+            if resp.data:
+                entries = [
+                    {
+                        "id": r["chapter_id"],
+                        "discipline": r.get("discipline", ""),
+                        "grade": r.get("grade"),
+                        "canonical_topic": r.get("canonical_topic", ""),
+                        "h1_title": r.get("h1_title") or r.get("canonical_topic", ""),
+                        "keywords": r.get("keywords") or [],
+                        "tokens": r.get("tokens") or [],
+                        "ebook_path": r.get("ebook_path"),
+                        "exercise_path": r.get("exercise_path"),
+                    }
+                    for r in resp.data
+                ]
+                curriculum_matcher.load_catalog(entries)
+                reloaded_from = f"supabase ({len(entries)} capítulos)"
+        except Exception as e:
+            print(f"Aviso reload-catalog via Supabase (usando fallback local): {e}")
+    if reloaded_from == "local_json":
+        curriculum_matcher.load_catalog()
+    return {"status": "success", "source": reloaded_from, "total_chapters": len(curriculum_matcher.catalog)}
+
 @app.post("/api/feedback")
 async def receive_feedback(report: FeedbackReport):
     """
@@ -2166,127 +2485,47 @@ async def receive_feedback(report: FeedbackReport):
 def parse_student_answer(msg: str) -> str:
     """
     Extrai deterministicamente a letra escolhida pelo estudante (A, B, C, D, E)
-    ou converte opções numéricas (1=A .. 5=E). Retorna string vazia se ambíguo.
+    ou converte opções numéricas (1=A .. 5=E). Retorna string vazia se for dúvida/frase livre.
     """
     if not msg:
         return ""
-    clean = msg.strip().lower()
-    
-    # 1. Letra isolada
-    if clean in {"a", "b", "c", "d", "e"}:
-        return clean.upper()
-        
-    # 2. Posição numérica 1 a 5
+    clean = strip_accents(msg.strip().lower())
+
+    # 1. Letra isolada (ex: "a", "b)", "(c)", "d.")
+    m_iso = re.fullmatch(r"[\(\[]?([a-e])[\)\]\.]?", clean)
+    if m_iso:
+        return m_iso.group(1).upper()
+
+    # 2. Posição numérica 1 a 5 isolada
     num_map = {"1": "A", "2": "B", "3": "C", "4": "D", "5": "E"}
     if clean in num_map:
         return num_map[clean]
-        
-    # 3. Padrões textuais: "letra a", "a)", "(a)", "opção a", "alternativa b"
-    m = re.search(r"(?:letra|opcao|opção|alternativa)?\s*[\(\[]?([a-e])[\)\]]?(?:\s|$)", clean)
-    if m:
-        return m.group(1).upper()
-        
+
+    # 3. Padrões explícitos de resposta (jamais captura 'a' ou 'e' no meio de frases como 'nao entendi a questao')
+    m_expl = re.search(
+        r"^(?:acho\s+que\s+(?:e\s+)?|e\s+a\s+|resposta\s*[:=]?\s*)?(?:letra|opcao|alternativa)\s*[\(\[]?([a-e])[\)\]\.]?(?:\s|$)",
+        clean,
+    )
+    if m_expl:
+        return m_expl.group(1).upper()
+
     return ""
 
 
-def extract_round_items(full_ex_text: str) -> list[dict]:
-    """
-    Fatia deterministicamente uma lista oficial -exercicios.md da Educamob em exatamente 15 itens:
-    5 Fáceis (de basico), 5 Médios (de intermediario), 5 Difíceis (de dificil).
-    Suporta tanto gabarito inline (**Gabarito:** X) quanto seções separadas (## Gabaritos e Resoluções).
-    """
-    gabaritos_map = {}
-    gab_matches = re.finditer(
-        r"(?:###\s*Quest[aã]o\s*(\d+)|\*\*Quest[aã]o\s*(\d+)\*\*)[\r\n]+(?:\*\*Gabarito:\*\*\s*([A-Ea-e]))?[\r\n]*(.*?)(?=(?:###\s*Quest[aã]o|\*\*Quest[aã]o|\n##|\Z))",
-        full_ex_text,
-        re.DOTALL | re.IGNORECASE
-    )
-    for gm in gab_matches:
-        q_idx = int(gm.group(1) or gm.group(2))
-        gab_letter = gm.group(3).upper() if gm.group(3) else ""
-        raw_res = gm.group(4).strip() if gm.group(4) else ""
-        res_clean = re.sub(r"^\*\*Resolu[cç][aã]o(?:\s+Detalhada)?:\*\*\s*", "", raw_res, flags=re.IGNORECASE).strip()
-        gabaritos_map[q_idx] = {"gabarito": gab_letter, "resolucao": res_clean}
-
-    q_pattern = re.compile(
-        r"<!--\s*id:\s*(q\d+)\s*\|\s*tipo:\s*([^\|]+)\s*\|\s*habilidade:\s*([^\|]+)\s*\|\s*dificuldade:\s*([^\|]+)\s*\|\s*objeto:\s*([^>]+)-->\s*(.*?)(?=(?:<!--\s*id:\s*q|\n##|\Z))",
-        re.DOTALL
-    )
-    
-    by_diff = {"basico": [], "intermediario": [], "dificil": []}
-    
-    for match in q_pattern.finditer(full_ex_text):
-        qid = match.group(1).strip()
-        qtipo = match.group(2).strip()
-        qhab = match.group(3).strip()
-        qdiff = match.group(4).strip().lower()
-        qobj = match.group(5).strip()
-        raw_body = match.group(6).strip()
-        
-        q_num_match = re.search(r"\d+", qid)
-        q_num = int(q_num_match.group(0)) if q_num_match else 0
-        
-        inline_gab_match = re.search(r"\*\*Gabarito:\*\*\s*([A-Ea-e])", raw_body)
-        inline_res_match = re.search(r"\*\*Resolu[cç][aã]o(?:\s+Detalhada)?:\*\*\s*(.*?)(?=\n\n|\Z)", raw_body, re.DOTALL)
-        
-        gabarito = ""
-        resolucao = ""
-        if inline_gab_match:
-            gabarito = inline_gab_match.group(1).upper()
-            if inline_res_match:
-                resolucao = inline_res_match.group(1).strip()
-            body_question = raw_body[:inline_gab_match.start()].strip()
-        elif q_num in gabaritos_map:
-            gabarito = gabaritos_map[q_num]["gabarito"]
-            resolucao = gabaritos_map[q_num]["resolucao"]
-            body_question = raw_body.strip()
-        else:
-            body_question = raw_body.strip()
-            
-        body_question = re.sub(r"^(?:###\s*Quest[aã]o\s*\d+|\*\*Quest[aã]o\s*\d+\*\*)\s*", "", body_question, flags=re.IGNORECASE).strip()
-        
-        # Garante que cada alternativa fique em linha própria isolada por quebra dupla
-        body_formatted = re.sub(r"(?:\r?\n)*([a-eA-E]\))", r"\n\n\1", body_question)
-        body_formatted = re.sub(r"^\n\n", "", body_formatted).strip()
-        
-        item_data = {
-            "id": qid,
-            "q_num": q_num,
-            "habilidade": qhab,
-            "dificuldade": qdiff,
-            "objeto": qobj,
-            "gabarito": gabarito,
-            "resolucao": resolucao,
-            "body": body_formatted
-        }
-        
-        if qdiff in by_diff:
-            by_diff[qdiff].append(item_data)
-            
-    round_items = []
-    
-    # 5 Fácil (Básico)
-    for i, item in enumerate(by_diff["basico"][:5]):
-        it = dict(item)
-        it["round_q"] = i + 1
-        it["level_label"] = "Fácil"
-        round_items.append(it)
-        
-    # 5 Médio (Intermediário)
-    for i, item in enumerate(by_diff["intermediario"][:5]):
-        it = dict(item)
-        it["round_q"] = i + 6
-        it["level_label"] = "Médio"
-        round_items.append(it)
-        
-    # 5 Difícil (Difícil)
-    for i, item in enumerate(by_diff["dificil"][:5]):
-        it = dict(item)
-        it["round_q"] = i + 11
-        it["level_label"] = "Difícil"
-        round_items.append(it)
-        
-    return round_items
+def extract_doc_discipline(path_str: str) -> str | None:
+    """Extrai a disciplina canônica a partir do caminho do arquivo (cobre todas as disciplinas oficiais)."""
+    if not path_str:
+        return None
+    p = strip_accents(path_str.lower())
+    for d in [
+        "fisica", "quimica", "matematica", "ciencias", "historia", "geografia",
+        "calculo", "biologia", "filosofia", "sociologia",
+    ]:
+        if f"/{d}/" in p or f"\\{d}\\" in p or f"-{d}-" in p or p.startswith(f"{d}/") or f"_{d}_" in p:
+            return d
+    if "/lingua-portuguesa/" in p or "\\lingua-portuguesa\\" in p or "-lingua-portuguesa-" in p or "portugues" in p:
+        return "lingua portuguesa"
+    return None
 
 
 async def resolve_exercise_file_for_topic(topic: str, user_grade: str | None = None, session_discipline: str | None = None) -> tuple[str | None, str | None]:
@@ -2455,18 +2694,11 @@ async def resolve_exercise_file_for_topic(topic: str, user_grade: str | None = N
     elif os.path.isdir("/content"):
         project_root = "/"
 
-    def extract_doc_discipline(path_str: str) -> str | None:
-        p = strip_accents(path_str.lower())
-        for d in ["fisica", "quimica", "matematica", "ciencias", "historia", "geografia", "calculo"]:
-            if f"/{d}/" in p or f"\\{d}\\" in p or f"-{d}-" in p or p.startswith(f"{d}/") or f"_{d}_" in p:
-                return d
-        if "/lingua-portuguesa/" in p or "\\lingua-portuguesa\\" in p or "-lingua-portuguesa-" in p or "portugues" in p:
-            return "lingua portuguesa"
-        return None
-
     norm_target_disc = strip_accents(session_discipline.lower()) if session_discipline else None
     if norm_target_disc in ["lingua-portuguesa", "portugues", "portuguesa"]:
         norm_target_disc = "lingua portuguesa" 
+    elif norm_target_disc in ["calculo 1", "calculo-1", "calculo i"]:
+        norm_target_disc = "calculo"
 
     for d in docs_data:
         src = d.get("metadata", {}).get("source", "")
@@ -2522,14 +2754,14 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
         is_new_session = not bool(request.session_id)
         
         async def fetch_session_and_history():
-            sess_id = await get_or_create_session(supabase_client, request.user_id, request.session_id)
+            sess_id, persisted_st = await get_or_create_session_with_state(supabase_client, request.user_id, request.session_id)
             history = await get_session_history(supabase_client, sess_id)
-            return sess_id, history
+            return sess_id, history, persisted_st
             
         user_task = asyncio.create_task(get_or_create_user(supabase_client, request.user_id))
         session_history_task = asyncio.create_task(fetch_session_and_history())
         
-        user, (current_session_id, db_history) = await asyncio.gather(user_task, session_history_task)
+        user, (current_session_id, db_history, persisted_state) = await asyncio.gather(user_task, session_history_task)
         
         print(f"[{time.time()-t_supa_start:.2f}s] Supabase User/Session/History Paralelo")
 
@@ -2573,14 +2805,36 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
         background_tasks.add_task(save_message, supabase_client, current_session_id, "user", base_user_message, None, opt_msg_user)
 
         # 3. Detectar o Modo de Operação Ativo, Atualizar Máquina de Estados e Carregar o Prompt Especialista
+        user_grade_profile = user.get("grade_level") if isinstance(user, dict) else None
         active_mode, current_topic, session_state = await resolve_active_mode_and_topic(
-            current_session_id, 
-            db_history, 
+            current_session_id,
+            db_history,
             request.message,
             has_image=has_image,
-            extracted_text=extracted_text
+            extracted_text=extracted_text,
+            persisted_state=persisted_state,
+            user_grade=user_grade_profile,
         )
-        print(f"[{current_session_id[:8]}] Modo Ativo: [{active_mode}] | Tema: [{current_topic}] | Trilha Pendente: [{session_state.get('pending_track')}]")
+        if user_grade_profile and not session_state.get("grade_level"):
+            session_state["grade_level"] = user_grade_profile
+        print(f"[{current_session_id[:8]}] Modo Ativo: [{active_mode}] | Tema: [{current_topic}] | ChapterID: [{session_state.get('chapter_id')}] | Trilha Pendente: [{session_state.get('pending_track')}]")
+
+        # RESPOSTA INSTANTÂNEA PARA META-PERGUNTAS SOBRE O ACERVO (Pilar 5: nunca trava em capítulo falso!)
+        if active_mode == "modo_acolhida" and session_state.pop("meta_question_pending", False):
+            save_session_states(current_session_id)
+            active_list_str = ", ".join(AVAILABLE_SUBJECTS_LIST)
+            meta_msg = (
+                f"No momento, posso te ajudar com conteúdos, explicações e listas de exercícios das seguintes matérias:\n\n"
+                f"**{active_list_str}**\n\n"
+                f"Qual matéria ou assunto específico você quer estudar agora?"
+            )
+            async def direct_meta_stream():
+                yield f"data: {json.dumps({'session_id': current_session_id})}\n\n"
+                yield f"data: {json.dumps({'chunk': meta_msg})}\n\n"
+                opt_ai = add_to_transient_cache(current_session_id, "ai", meta_msg, None)
+                background_tasks.add_task(save_message, supabase_client, current_session_id, "ai", meta_msg, None, opt_ai)
+                yield "data: [DONE]\n\n"
+            return StreamingResponse(direct_meta_stream(), media_type="text/event-stream", headers={"Cache-Control": "no-cache, no-transform", "Connection": "keep-alive", "X-Accel-Buffering": "no"})
         
         # RESPOSTA INSTANTÂNEA PARA TEMAS FORA DO ESCOPO DA EDUCAMOB (Zero alucinação, sincronizada com available_subjects)
         if active_mode == "modo_acolhida" and session_state.get("out_of_scope_discipline"):
@@ -2623,6 +2877,7 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 yield f"data: {json.dumps({'chunk': out_of_scope_msg})}\n\n"
                 opt_ai = add_to_transient_cache(current_session_id, "ai", out_of_scope_msg, None)
                 background_tasks.add_task(save_message, supabase_client, current_session_id, "ai", out_of_scope_msg, None, opt_ai)
+                background_tasks.add_task(save_session_state_db, supabase_client, current_session_id, dict(session_state))
                 yield "data: [DONE]\n\n"
             return StreamingResponse(direct_out_of_scope_stream(), media_type="text/event-stream", headers={"Cache-Control": "no-cache, no-transform", "Connection": "keep-alive", "X-Accel-Buffering": "no"})
 
@@ -2635,6 +2890,7 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 yield f"data: {json.dumps({'chunk': disc_msg})}\n\n"
                 opt_ai = add_to_transient_cache(current_session_id, "ai", disc_msg, None)
                 background_tasks.add_task(save_message, supabase_client, current_session_id, "ai", disc_msg, None, opt_ai)
+                background_tasks.add_task(save_session_state_db, supabase_client, current_session_id, dict(session_state))
                 yield "data: [DONE]\n\n"
             return StreamingResponse(direct_disc_acolhida_stream(), media_type="text/event-stream", headers={"Cache-Control": "no-cache, no-transform", "Connection": "keep-alive", "X-Accel-Buffering": "no"})
 
@@ -2653,7 +2909,24 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 formatted_opts.append(f"{num_badge} {clean_opt}")
             opts_str = "\n\n".join(formatted_opts)
 
+            pending_track_notice = ""
+            pending_track_code = session_state.get("pending_track")
+            if pending_track_code:
+                _track_names = {
+                    "modo_tira_duvidas": "Tirar Dúvidas",
+                    "modo_aprender": "Leia e Aprenda",
+                    "modo_resumir": "Resumo",
+                    "modo_revisar": "Flashcards",
+                    "modo_praticar": "Lista de Exercícios",
+                }
+                _t_label = _track_names.get(pending_track_code, "a trilha escolhida")
+                pending_track_notice = (
+                    f"Anotado! Assim que você escolher o foco abaixo (digitando ou clicando no número **1**, **2**, etc.), "
+                    f"já abrimos direto em **{_t_label}**.\n\n"
+                )
+
             disambig_msg = (
+                f"{pending_track_notice}"
                 f"No nosso acervo, **{key_title}** é um tema amplo e com ramificações importantes.\n"
                 f"Para garantir que você não perca tempo, em qual foco você quer se aprofundar hoje?\n\n"
                 f"{opts_str}\n\n"
@@ -2665,13 +2938,29 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 yield f"data: {json.dumps({'chunk': disambig_msg})}\n\n"
                 opt_ai = add_to_transient_cache(current_session_id, "ai", disambig_msg, None)
                 background_tasks.add_task(save_message, supabase_client, current_session_id, "ai", disambig_msg, None, opt_ai)
+                background_tasks.add_task(save_session_state_db, supabase_client, current_session_id, dict(session_state))
                 yield "data: [DONE]\n\n"
                 
             return StreamingResponse(direct_disambig_stream(), media_type="text/event-stream", headers={"Cache-Control": "no-cache, no-transform", "Connection": "keep-alive", "X-Accel-Buffering": "no"})
 
         # RESPOSTA INSTANTÂNEA DO MENU CANÔNICO DE 6 TRILHAS (Latência 0ms, 100% de fidelidade às 6 opções e imune a re-desambiguação)
         if active_mode == "modo_menu" and current_topic and not has_image:
+            holistic_prefix = ""
+            if session_state.pop("holistic_chosen_notice", False):
+                save_session_states(current_session_id)
+                holistic_prefix = (
+                    f"Perfeito! Para manter o estudo bem organizado (um assunto por conversa), vamos começar pela base: **{current_topic}**. "
+                    f"Quando terminarmos esta etapa, basta abrir uma **+ Nova Conversa** no menu lateral para avançar para os próximos tópicos!\n\n"
+                )
+            sub_focus_prefix = ""
+            if session_state.pop("sub_focus_just_set", False) and session_state.get("sub_focus"):
+                save_session_states(current_session_id)
+                sub_focus_prefix = (
+                    f"Combinado! Vamos focar especificamente em **{session_state['sub_focus']}** dentro deste conteúdo.\n\n"
+                )
             super_menu_msg = (
+                f"{holistic_prefix}"
+                f"{sub_focus_prefix}"
                 f"Tema definido: **{current_topic}**. Como você prefere começar?\n\n"
                 f"1. Tirar Dúvidas (texto/imagem) 💬\n\n"
                 f"2. Leia e Aprenda 📚\n\n"
@@ -2686,12 +2975,15 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 yield f"data: {json.dumps({'chunk': super_menu_msg})}\n\n"
                 opt_ai = add_to_transient_cache(current_session_id, "ai", super_menu_msg, None)
                 background_tasks.add_task(save_message, supabase_client, current_session_id, "ai", super_menu_msg, None, opt_ai)
+                background_tasks.add_task(save_session_state_db, supabase_client, current_session_id, dict(session_state))
                 yield "data: [DONE]\n\n"
             return StreamingResponse(direct_super_menu_stream(), media_type="text/event-stream", headers={"Cache-Control": "no-cache, no-transform", "Connection": "keep-alive", "X-Accel-Buffering": "no"})
         
         system_prompt_base = get_system_prompt_for_mode(active_mode)
         chosen_track_label = session_state.get("pending_track") or active_mode
         state_context = f"\n\n--- ESTADO DA SESSÃO ATUAL ---\nTema atual: {current_topic or 'NENHUM (Ainda não foi informado pelo aluno)'}\nDisciplina informada: {session_state.get('discipline') or 'Geral'}\nTrilha escolhida pelo estudante: {chosen_track_label}"
+        if session_state.get("sub_focus"):
+            state_context += f"\nSubfoco específico pedido pelo estudante dentro deste capítulo: {session_state['sub_focus']} (priorize este recorte!)"
         if active_mode in {"modo_tira_duvidas", "modo_resolve_questao"} and extracted_text:
             state_context += f"\nTranscrição/descrição da imagem enviada pelo estudante:\n{extracted_text}"
 
@@ -2711,25 +3003,42 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
         is_resuming = session_state.pop("resuming_track", False)
         is_track_switch = session_state.pop("just_selected_track", False)
 
-        # Preparação do Orquestrador Determinístico para a Trilha Praticar
+        # Preparação do Orquestrador Determinístico para a Trilha Praticar (Pilar 3 + Pilar 4 + Pilar 8)
         praticar_items = []
         if active_mode == "modo_praticar":
             round_data = session_state.get("praticar_round")
-            if is_track_switch or not round_data or round_data.get("topic") != current_topic or not round_data.get("items"):
-                ex_path, ex_rel = await resolve_exercise_file_for_topic(current_topic, user.get('grade_level'), session_state.get('discipline'))
-                if ex_path and os.path.exists(ex_path):
-                    try:
-                        with open(ex_path, "r", encoding="utf-8") as ef:
-                            praticar_items = extract_round_items(ef.read())
-                        session_state["praticar_round"] = {
-                            "topic": current_topic,
-                            "items": praticar_items,
-                            "source": ex_rel,
-                            "file_path": ex_path
-                        }
-                        save_session_states()
-                    except Exception as e_parse:
-                        print(f"Erro ao extrair itens da rodada: {e_parse}")
+            round_meta = session_state.get("praticar_round_meta")
+            need_reload_items = (
+                is_track_switch
+                or not round_data
+                or round_data.get("topic") != current_topic
+                or not round_data.get("items")
+            )
+            if need_reload_items:
+                # 1. Caminho Primário Cloud-Native / Determinístico pelo chapter_id (< 1ms, zero vetor!)
+                ch_id = session_state.get("chapter_id") or (round_meta.get("chapter_id") if isinstance(round_meta, dict) else None)
+                ex_p = session_state.get("exercise_path") or (round_meta.get("file_path") if isinstance(round_meta, dict) else None)
+                loaded_items, loaded_src = await content_repo.get_exercises(ch_id, ex_p, supabase_client)
+                if not loaded_items:
+                    ex_path, ex_rel = await resolve_exercise_file_for_topic(current_topic, user.get('grade_level'), session_state.get('discipline'))
+                    if ex_path:
+                        loaded_items, loaded_src = await content_repo.get_exercises(None, ex_path, supabase_client)
+                        loaded_src = loaded_src or ex_rel
+                        ex_p = ex_path
+                if loaded_items:
+                    praticar_items = loaded_items
+                    prev_idx = 0
+                    if not is_track_switch and isinstance(round_meta, dict) and round_meta.get("topic") == current_topic:
+                        prev_idx = int(round_meta.get("current_index", 0))
+                    session_state["praticar_round"] = {
+                        "topic": current_topic,
+                        "chapter_id": ch_id,
+                        "items": praticar_items,
+                        "source": loaded_src or "",
+                        "file_path": ex_p or "",
+                        "current_index": prev_idx,
+                    }
+                    save_session_states(current_session_id)
             else:
                 praticar_items = round_data.get("items", [])
 
@@ -2811,68 +3120,93 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
         else:
             # Durante a progressão pedagógica contínua (estudo ativo turn-by-turn):
             if active_mode == "modo_praticar":
+                round_data = session_state.get("praticar_round") if isinstance(session_state.get("praticar_round"), dict) else None
                 last_ai_msg = ""
                 for msg in reversed(db_history):
                     if msg.get("role") == "ai":
                         last_ai_msg = msg.get("content", "")
                         break
-                match_q = re.search(r"Quest[aã]o\s+(\d+)/15", last_ai_msg, re.IGNORECASE)
-                if match_q:
-                    curr_q = int(match_q.group(1))
-                    next_q = curr_q + 1
-                    
-                    eval_prompt = ""
-                    if praticar_items and 1 <= curr_q <= len(praticar_items):
+
+                # Ponteiro exato `current_index` (Pilar 4/8) com fallback seguro para a ÚLTIMA ocorrência de 'Questão N/15'
+                curr_q = None
+                if round_data and round_data.get("current_index") is not None and praticar_items:
+                    idx_ptr = int(round_data.get("current_index", 0))
+                    if 0 <= idx_ptr < len(praticar_items):
+                        curr_q = idx_ptr + 1
+                if curr_q is None:
+                    all_q_matches = re.findall(r"Quest[aã]o\s+(\d+)/15", last_ai_msg, re.IGNORECASE)
+                    if all_q_matches:
+                        curr_q = int(all_q_matches[-1])
+
+                if curr_q is not None:
+                    student_letter = parse_student_answer(request.message)
+                    # Se o estudante enviou uma DÚVIDA em vez de alternativa (ex: "não entendi"), explica SEM pular a questão!
+                    if not student_letter and praticar_items and 1 <= curr_q <= len(praticar_items):
                         curr_item = praticar_items[curr_q - 1]
-                        expected_gab = (curr_item.get("gabarito") or "").strip().upper()
-                        student_letter = parse_student_answer(request.message)
-                        
-                        if expected_gab and student_letter:
-                            if student_letter == expected_gab:
+                        state_context += (
+                            f"\nInstrução de Dúvida na Questão {curr_q}/15:\n"
+                            f"O estudante enviou uma dúvida/comentário sobre a Questão {curr_q}/15 em vez de marcar uma alternativa.\n"
+                            f"Explique o raciocínio ou esclareça a dúvida com calma e clareza (sem revelar o gabarito se ele ainda estiver tentando resolver, "
+                            f"ou explicando a resolução caso seja sobre a questão anterior). NÃO pule para a Questão {curr_q + 1}/15 ainda e NÃO exiba o Menu de Trilhas."
+                        )
+                    else:
+                        next_q = curr_q + 1
+                        eval_prompt = ""
+                        if praticar_items and 1 <= curr_q <= len(praticar_items):
+                            curr_item = praticar_items[curr_q - 1]
+                            expected_gab = (curr_item.get("gabarito") or "").strip().upper()
+
+                            if expected_gab and student_letter:
+                                if student_letter == expected_gab:
+                                    eval_prompt = (
+                                        f"AVALIAÇÃO DETERMINÍSTICA DO BACKEND: O estudante ACERTOU a Questão {curr_q} "
+                                        f"(marcou a alternativa correta '{expected_gab}'). Valide com sobriedade afirmativa direta e objetiva "
+                                        f"(ex: 'Exato, você acertou!', 'Boa, resposta correta.'). "
+                                        f"É TERMINANTEMENTE PROIBIDO usar expressões de erro, dúvida ou hesitação como 'Quase lá'."
+                                    )
+                                else:
+                                    res_hint = f" Use a resolução oficial do RAG: {curr_item['resolucao']}." if curr_item.get('resolucao') else ""
+                                    eval_prompt = (
+                                        f"AVALIAÇÃO DETERMINÍSTICA DO BACKEND: O estudante ERROU a Questão {curr_q} "
+                                        f"(marcou '{student_letter}', mas o gabarito oficial é '{expected_gab}'). "
+                                        f"Informe o erro com sobriedade acolhedora e apresente a resolução comentada.{res_hint}"
+                                    )
+                            else:
+                                res_hint = f" Resolução oficial do RAG: {curr_item['resolucao']}." if curr_item.get('resolucao') else ""
                                 eval_prompt = (
-                                    f"AVALIAÇÃO DETERMINÍSTICA DO BACKEND: O estudante ACERTOU a Questão {curr_q} "
-                                    f"(marcou a alternativa correta '{expected_gab}'). Valide com sobriedade afirmativa direta e objetiva "
-                                    f"(ex: 'Exato, você acertou!', 'Boa, resposta correta.'). "
-                                    f"É TERMINANTEMENTE PROIBIDO usar expressões de erro, dúvida ou hesitação como 'Quase lá'."
+                                    f"AVALIAÇÃO DA QUESTÃO: O gabarito oficial da Questão {curr_q} é '{expected_gab}'.{res_hint} "
+                                    f"Avalie a resposta do estudante ('{request.message}') com sobriedade factual."
+                                )
+
+                        # Avança ponteiro determinístico no estado da sessão
+                        if round_data is not None:
+                            round_data["current_index"] = next_q - 1
+                            save_session_states(current_session_id)
+
+                        if next_q <= 15:
+                            if praticar_items and next_q <= len(praticar_items):
+                                next_item = praticar_items[next_q - 1]
+                                state_context += (
+                                    f"\nInstrução de Progresso da Rodada:\n{eval_prompt}\n\n"
+                                    f"Em seguida, apresente IMEDIATAMENTE a próxima questão oficial homologada:\n"
+                                    f"📝 Questão {next_q}/15 — {next_item['level_label']}\n\n"
+                                    f"{next_item['body']}\n\n"
+                                    f"(AVISO DE INTEGRIDADE: É TERMINANTEMENTE PROIBIDO criar, inventar, adaptar ou alterar dados de questões. "
+                                    f"Transcreva EXATAMENTE o item oficial acima com cada alternativa isolada em linha própria com quebra dupla '\\n\\n'. "
+                                    f"NUNCA repita a Questão {curr_q}, não revele o gabarito da Questão {next_q} e não exiba o Menu de Trilhas)."
                                 )
                             else:
-                                res_hint = f" Use a resolução oficial do RAG: {curr_item['resolucao']}." if curr_item.get('resolucao') else ""
-                                eval_prompt = (
-                                    f"AVALIAÇÃO DETERMINÍSTICA DO BACKEND: O estudante ERROU a Questão {curr_q} "
-                                    f"(marcou '{student_letter}', mas o gabarito oficial é '{expected_gab}'). "
-                                    f"Informe o erro com sobriedade acolhedora e apresente a resolução comentada.{res_hint}"
+                                diff_label = "Fácil" if next_q <= 5 else ("Médio" if next_q <= 10 else "Difícil")
+                                state_context += (
+                                    f"\nInstrução de Progresso da Rodada:\n{eval_prompt}\n\n"
+                                    f"Apresente IMEDIATAMENTE a '📝 Questão {next_q}/15 — {diff_label}' selecionada da lista oficial do RAG com alternativas uma por linha (\\n\\n). NUNCA repita a Questão {curr_q} e não exiba o Menu de Trilhas."
                                 )
                         else:
-                            res_hint = f" Resolução oficial do RAG: {curr_item['resolucao']}." if curr_item.get('resolucao') else ""
-                            eval_prompt = (
-                                f"AVALIAÇÃO DA QUESTÃO: O gabarito oficial da Questão {curr_q} é '{expected_gab}'.{res_hint} "
-                                f"Avalie a resposta do estudante ('{request.message}') com sobriedade factual."
-                            )
-
-                    if next_q <= 15:
-                        if praticar_items and next_q <= len(praticar_items):
-                            next_item = praticar_items[next_q - 1]
                             state_context += (
                                 f"\nInstrução de Progresso da Rodada:\n{eval_prompt}\n\n"
-                                f"Em seguida, apresente IMEDIATAMENTE a próxima questão oficial homologada:\n"
-                                f"📝 Questão {next_q}/15 — {next_item['level_label']}\n\n"
-                                f"{next_item['body']}\n\n"
-                                f"(AVISO DE INTEGRIDADE: É TERMINANTEMENTE PROIBIDO criar, inventar, adaptar ou alterar dados de questões. "
-                                f"Transcreva EXATAMENTE o item oficial acima com cada alternativa isolada em linha própria com quebra dupla '\\n\\n'. "
-                                f"NUNCA repita a Questão {curr_q}, não revele o gabarito da Questão {next_q} e não exiba o Menu de Trilhas)."
+                                f"Esta foi a última questão (15/15) da rodada. Valide a resposta com sobriedade empática natural e NUNCA use frases empolgadas ou bajuladoras ('Parabéns!', 'Ótimo trabalho', 'Excelente entendimento'). "
+                                f"Conclua imediatamente a rodada exibindo '### Seu aproveitamento: X/15 (Z%)', análise concisa e factual de pontos fortes e pontos a melhorar, e o Menu Canônico de 6 Trilhas."
                             )
-                        else:
-                            diff_label = "Fácil" if next_q <= 5 else ("Médio" if next_q <= 10 else "Difícil")
-                            state_context += (
-                                f"\nInstrução de Progresso da Rodada:\n{eval_prompt}\n\n"
-                                f"Apresente IMEDIATAMENTE a '📝 Questão {next_q}/15 — {diff_label}' selecionada da lista oficial do RAG com alternativas uma por linha (\\n\\n). NUNCA repita a Questão {curr_q} e não exiba o Menu de Trilhas."
-                            )
-                    else:
-                        state_context += (
-                            f"\nInstrução de Progresso da Rodada:\n{eval_prompt}\n\n"
-                            f"Esta foi a última questão (15/15) da rodada. Valide a resposta com sobriedade empática natural e NUNCA use frases empolgadas ou bajuladoras ('Parabéns!', 'Ótimo trabalho', 'Excelente entendimento'). "
-                            f"Conclua imediatamente a rodada exibindo '### Seu aproveitamento: X/15 (Z%)', análise concisa e factual de pontos fortes e pontos a melhorar, e o Menu Canônico de 6 Trilhas."
-                        )
             elif active_mode == "modo_revisar":
                 last_ai_msg = ""
                 for msg in reversed(db_history):
@@ -2937,7 +3271,8 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 "content": msg["content"],
             })
 
-        # Retrieve Context from Vector Store with Request Coalescing
+        # Retrieve Context: Pilar 3 (Caminho Primário Cloud-Native/Determinístico <1ms + Fallback Vetorial Fail-Closed)
+        context_str = ""
         try:
             # Se for acolhida, menu inicial, recusa de assunto, encerramento ou sem tema definido, pula a busca no RAG para resposta em tempo real (< 1s)
             if (active_mode in {"modo_acolhida", "modo_menu", "modo_conclusao", "modo_novo_assunto"} or not current_topic) and not request.image_base64:
@@ -2945,195 +3280,147 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 context_str = ""
             else:
                 t_rag_start = time.time()
-                target_subject = current_topic if current_topic else request.message
-                
-                # Calibrar a query e o volume de chunks conforme o modo (chaves fixas por tema para 0ms de cache nos turnos seguintes!)
-                if active_mode in {"modo_aprender", "modo_resumir", "modo_revisar"}:
-                    search_query = f"E-book Teoria: {target_subject}"
-                    match_count = 12
-                elif active_mode in {"modo_tira_duvidas", "modo_resolve_questao"}:
-                    q_text = (extracted_text or request.message or "").strip()
-                    if any(p in q_text.lower() for p in ["escolho a opção 1", "escolho a opcao 1", "1. tirar", "1️⃣ tirar", "tirar dúvidas", "tirar duvidas", "tira dúvidas", "tira duvidas"]) and len(q_text) < 80 or not q_text:
-                        search_query = f"E-book Teoria: {target_subject}"
-                    else:
-                        search_query = f"E-book Teoria: {target_subject} - {q_text[:200]}"
-                    match_count = 12
-                elif active_mode == "modo_praticar":
-                    search_query = f"E-book Teoria: {target_subject}"
-                    match_count = 24
-                elif active_mode == "modo_resolve_questao":
-                    q_snippet = (extracted_text or request.message)[:200]
-                    search_query = f"E-book Teoria: {target_subject} - {q_snippet}"
-                    match_count = 8
-                else:
-                    search_query = f"{target_subject} - {request.message}"
-                    match_count = 6
+                resolved_deterministically = False
 
-                cache_key = f"{active_mode}__{search_query.strip().lower()}__mc{match_count}"
-                
-                if cache_key in RAG_CACHE:
-                    print("Cache hit (ou aguardando co-requisição) para RAG...")
-                    future_or_str = RAG_CACHE[cache_key]
-                    if isinstance(future_or_str, asyncio.Future):
-                        context_str = await future_or_str
+                # CAMINHO PRIMÁRIO A: Trilha Praticar já carregada deterministicamente em `praticar_items` (ZERO chamada vetorial!)
+                if active_mode == "modo_praticar" and praticar_items:
+                    rd_src = (session_state.get("praticar_round") or {}).get("source", "Lista Oficial")
+                    context_items = [
+                        f"<!-- id: {it['id']} | dificuldade: {it['dificuldade']} -->\n### Questão {it['round_q']}/15 ({it['level_label']})\n{it['body']}\n**Gabarito:** {it['gabarito']}\n**Resolução:** {it['resolucao']}"
+                        for it in praticar_items
+                    ]
+                    context_str = f"--- Contexto Recuperado ({rd_src}) ---\n" + "\n\n".join(context_items)
+                    resolved_deterministically = True
+                    print(f"[{time.time()-t_rag_start:.3f}s] ContentRepository Determinístico (Praticar: {rd_src})")
+
+                # CAMINHO PRIMÁRIO B: E-book teórico resolvido pelo chapter_id / ebook_path do catálogo (<1ms via RAM LRU / Supabase / disco!)
+                if not resolved_deterministically and active_mode in {"modo_aprender", "modo_resumir", "modo_revisar", "modo_tira_duvidas", "modo_resolve_questao"}:
+                    ch_id = session_state.get("chapter_id")
+                    eb_p = session_state.get("ebook_path")
+                    if not ch_id and not eb_p and current_topic:
+                        c_lookup = curriculum_matcher.match(current_topic, user_grade=user.get("grade_level"), session_discipline=session_state.get("discipline"))
+                        if c_lookup.is_match and not c_lookup.is_broad:
+                            ch_id = c_lookup.chapter_id
+                            eb_p = c_lookup.ebook_path
+                            session_state["chapter_id"] = ch_id
+                            session_state["ebook_path"] = eb_p
+                            session_state["exercise_path"] = c_lookup.exercise_path
+                    if ch_id or eb_p:
+                        eb_md, eb_src = await content_repo.get_ebook(ch_id, eb_p, supabase_client)
+                        if eb_md:
+                            context_str = f"--- Contexto Recuperado ({eb_src}) ---\n{eb_md}"
+                            resolved_deterministically = True
+                            print(f"[{time.time()-t_rag_start:.3f}s] ContentRepository Determinístico (Teoria: {eb_src})")
+
+                # CAMINHO SECUNDÁRIO (Fallback Vetorial Estritamente FAIL-CLOSED apenas para tópicos abertos fora do catálogo)
+                if not resolved_deterministically:
+                    target_subject = current_topic if current_topic else request.message
+                    sess_disc_norm = strip_accents((session_state.get("discipline") or "").lower())
+                    if sess_disc_norm in {"lingua-portuguesa", "portugues", "portuguesa", "gramatica", "literatura", "redacao"}:
+                        sess_disc_norm = "lingua portuguesa"
+                    elif sess_disc_norm in {"calculo 1", "calculo-1", "calculo i"}:
+                        sess_disc_norm = "calculo"
+                    user_grade_key = strip_accents((user.get("grade_level") or "").lower()) if isinstance(user, dict) else ""
+
+                    if active_mode in {"modo_aprender", "modo_resumir", "modo_revisar"}:
+                        search_query = f"E-book Teoria ({session_state.get('discipline') or 'Geral'}): {target_subject}"
+                        match_count = 12
+                    elif active_mode in {"modo_tira_duvidas", "modo_resolve_questao"}:
+                        q_text = (extracted_text or request.message or "").strip()
+                        if any(p in q_text.lower() for p in ["escolho a opção 1", "escolho a opcao 1", "1. tirar", "1️⃣ tirar", "tirar dúvidas", "tirar duvidas", "tira dúvidas", "tira duvidas"]) and len(q_text) < 80 or not q_text:
+                            search_query = f"E-book Teoria ({session_state.get('discipline') or 'Geral'}): {target_subject}"
+                        else:
+                            search_query = f"E-book Teoria ({session_state.get('discipline') or 'Geral'}): {target_subject} - {q_text[:200]}"
+                        match_count = 12
+                    elif active_mode == "modo_praticar":
+                        search_query = f"E-book Teoria ({session_state.get('discipline') or 'Geral'}): {target_subject}"
+                        match_count = 24
                     else:
-                        context_str = future_or_str
-                    print(f"[{time.time()-t_rag_start:.2f}s] Recuperado do Cache Semântico")
-                else:
-                    # Inicia a busca original e salva um Future para as requisições concorrentes
-                    future = asyncio.Future()
-                    RAG_CACHE[cache_key] = future
-                    
-                    try:
-                        # PURE ASYNC RAG: Bypass Langchain's blocking ThreadPool
-                        embed_response = await asyncio.wait_for(
-                            deepinfra_client.embeddings.create(
-                                input=search_query,
-                                model="BAAI/bge-m3"
-                            ),
-                            timeout=5.0
-                        )
-                        query_embedding = embed_response.data[0].embedding
-                        
-                        response = await asyncio.wait_for(
-                            supabase_client.rpc(
-                                "match_documents",
-                                {"query_embedding": query_embedding, "match_count": match_count}
-                            ).execute(),
-                            timeout=5.0
-                        )
-                        
-                        print(f"[{time.time()-t_rag_start:.2f}s] Supabase Vector Search ({match_count} chunks)")
-                        
-                        docs_data = response.data or []
-                        
-                        # Filtro Determinístico contra Contaminação de Capítulos Conflitantes (ex: Função Afim vs Função Quadrática)
-                        if current_topic:
-                            c_top_clean = strip_accents(current_topic.lower())
-                            if any(term in c_top_clean for term in ["segundo grau", "2 grau", "2º grau", "2o grau", "quadratica", "quadrática", "parabola"]):
-                                docs_data = [d for d in docs_data if not any(term in d.get("metadata", {}).get("source", "").lower() for term in ["funcao-afim", "cap-12-funcao-afim"])]
-                            elif any(term in c_top_clean for term in ["primeiro grau", "1 grau", "1º grau", "1o grau", "afim", "linear"]):
-                                docs_data = [d for d in docs_data if not any(term in d.get("metadata", {}).get("source", "").lower() for term in ["funcao-quadratica", "cap-13-funcao-quadratica"])]
-                        if active_mode == "modo_praticar":
-                            # Prioriza os 15 itens oficiais da rodada estruturada determinística
-                            round_data = session_state.get("praticar_round")
-                            loaded_ex_from_disk = False
-                            if round_data and round_data.get("items"):
-                                clean_rel = round_data.get("source", "")
-                                context_items = [
-                                    f"<!-- id: {it['id']} | dificuldade: {it['dificuldade']} -->\n### Questão {it['round_q']}/15 ({it['level_label']})\n{it['body']}\n**Gabarito:** {it['gabarito']}\n**Resolução:** {it['resolucao']}"
-                                    for it in round_data["items"]
-                                ]
-                                docs_data = [{"metadata": {"source": clean_rel}, "content": "\n\n".join(context_items)}]
-                                loaded_ex_from_disk = True
-                            else:
-                                top_src = docs_data[0].get("metadata", {}).get("source", "") if docs_data else ""
-                                if top_src:
-                                    ex_src = top_src if top_src.endswith("-exercicios.md") else (top_src[:-3] + "-exercicios.md" if top_src.endswith(".md") else "")
-                                    clean_rel = ex_src.replace("../../", "")
-                                    project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-                                    candidate_paths = [os.path.join(project_root, clean_rel), ex_src, clean_rel, os.path.join("..", "..", clean_rel)]
-                                    # Fallback: para capítulos do EM onde a lista de exercícios no mesmo diretório 'ebooks/' tem o slug do capítulo
-                                    top_dir_rel = os.path.dirname(top_src.replace("../../", ""))
-                                    abs_top_dir = os.path.join(project_root, top_dir_rel)
-                                    if os.path.isdir(abs_top_dir):
-                                        for fname in os.listdir(abs_top_dir):
-                                            if fname.endswith("-exercicios.md"):
-                                                candidate_paths.append(os.path.join(abs_top_dir, fname))
-                                    for candidate in candidate_paths:
-                                        if candidate and os.path.exists(candidate):
-                                            try:
-                                                with open(candidate, "r", encoding="utf-8") as ef:
-                                                    full_ex_text = ef.read()
-                                                # Extrai até 10 itens de cada nível (Básico=Fácil, Intermediário=Médio, Difícil=Difícil) para cobrir os 15 exercícios (5+5+5) com folga
-                                                parts_ex = []
-                                                for sec_header, sec_label in [
-                                                    ("## Nível Básico", "## Nível Básico (Fácil — dificuldade: basico)"),
-                                                    ("## Nível Intermediário", "## Nível Intermediário (Médio — dificuldade: intermediario)"),
-                                                    ("## Nível Difícil", "## Nível Difícil (Difícil — dificuldade: dificil)")
-                                                ]:
-                                                    if sec_header in full_ex_text:
-                                                        after_sec = full_ex_text.split(sec_header, 1)[1]
-                                                        for next_h in ["## Nível Intermediário", "## Nível Difícil"]:
-                                                            if next_h != sec_header and next_h in after_sec:
-                                                                after_sec = after_sec.split(next_h, 1)[0]
-                                                        q_blocks = after_sec.split("<!-- id: q")
-                                                        selected_q = q_blocks[0] + "".join("<!-- id: q" + qb for qb in q_blocks[1:11])
-                                                        parts_ex.append(f"{sec_label}\n{selected_q.strip()}")
-                                                if parts_ex:
-                                                    docs_data = [{"metadata": {"source": clean_rel}, "content": "\n\n".join(parts_ex)}]
-                                                    loaded_ex_from_disk = True
-                                                break
-                                            except Exception:
-                                                pass
-                            if not loaded_ex_from_disk:
-                                ex_docs = [
+                        search_query = f"{target_subject} - {request.message}"
+                        match_count = 6
+
+                    # Chave de cache isolada por disciplina e série (impede contaminação cruzada entre sessões!)
+                    cache_key = f"{active_mode}__{sess_disc_norm}__{user_grade_key}__{search_query.strip().lower()}__mc{match_count}"
+
+                    if cache_key in RAG_CACHE:
+                        future_or_str = RAG_CACHE[cache_key]
+                        context_str = await future_or_str if isinstance(future_or_str, asyncio.Future) else future_or_str
+                        print(f"[{time.time()-t_rag_start:.2f}s] Recuperado do Cache Semântico Isolado")
+                    else:
+                        future = asyncio.Future()
+                        RAG_CACHE[cache_key] = future
+                        try:
+                            embed_response = await asyncio.wait_for(
+                                deepinfra_client.embeddings.create(input=search_query, model="BAAI/bge-m3"),
+                                timeout=5.0,
+                            )
+                            query_embedding = embed_response.data[0].embedding
+
+                            response = await asyncio.wait_for(
+                                supabase_client.rpc(
+                                    "match_documents",
+                                    {"query_embedding": query_embedding, "match_count": match_count},
+                                ).execute(),
+                                timeout=5.0,
+                            )
+                            print(f"[{time.time()-t_rag_start:.2f}s] Supabase Vector Fallback ({match_count} chunks)")
+                            docs_data = response.data or []
+
+                            # HARD-GUARD FAIL-CLOSED DE DISCIPLINA (NUNCA cai de volta para documentos de outra matéria!)
+                            if sess_disc_norm:
+                                docs_data = [
                                     d for d in docs_data
-                                    if "-exercicios.md" in d.get("metadata", {}).get("source", "")
-                                    or d.get("metadata", {}).get("chunk_type") == "exercicio"
-                                    or "<!-- id: q" in d.get("content", "")
+                                    if extract_doc_discipline(d.get("metadata", {}).get("source", "")) == sess_disc_norm
                                 ]
-                                if ex_docs:
-                                    docs_data = ex_docs
-                        elif active_mode in {"modo_aprender", "modo_resumir", "modo_revisar", "modo_tira_duvidas"}:
-                            # Prioriza chunks teóricos do e-book (sem misturar listas de exercícios na teoria/microciclos)
-                            theo_docs = [
-                                d for d in docs_data
-                                if not d.get("metadata", {}).get("source", "").endswith("-exercicios.md")
-                                and d.get("metadata", {}).get("chunk_type") != "exercicio"
-                            ]
-                            if theo_docs:
-                                docs_data = theo_docs
 
-                            # Calibração Curricular por Série do Estudante (Grade-Aware Rerank)
-                            user_grade = user.get('grade_level') if isinstance(user, dict) else None
-                            if user_grade and user_grade != "Não informada" and docs_data:
-                                ug_lower = user_grade.lower()
-                                def grade_score_theo(doc):
-                                    meta = doc.get("metadata", {})
-                                    src = str(meta.get("source", "")).lower()
-                                    score = 0
-                                    if "5" in ug_lower:
-                                        if "5-ano" in src or "fundamental-1" in src:
-                                            score += 10
-                                        elif "fundamental-2" in src or "medio" in src:
-                                            score -= 5
-                                    elif any(x in ug_lower for x in ["6", "7", "8", "9"]):
-                                        if "fundamental-2" in src:
-                                            score += 10
-                                        elif "medio" in src:
-                                            score -= 5
-                                    elif "médio" in ug_lower or "medio" in ug_lower or "série" in ug_lower or "serie" in ug_lower:
-                                        if "medio" in src:
-                                            score += 10
-                                    return score
-                                docs_data.sort(key=grade_score_theo, reverse=True)
+                            if current_topic and docs_data:
+                                c_top_clean = strip_accents(current_topic.lower())
+                                if any(term in c_top_clean for term in ["segundo grau", "2 grau", "2º grau", "2o grau", "quadratica", "quadrática", "parabola"]):
+                                    docs_data = [d for d in docs_data if not any(term in d.get("metadata", {}).get("source", "").lower() for term in ["funcao-afim", "cap-12-funcao-afim"])]
+                                elif any(term in c_top_clean for term in ["primeiro grau", "1 grau", "1º grau", "1o grau", "afim", "linear"]):
+                                    docs_data = [d for d in docs_data if not any(term in d.get("metadata", {}).get("source", "").lower() for term in ["funcao-quadratica", "cap-13-funcao-quadratica"])]
 
-                            # Se o arquivo físico do e-book teórico existir em disco, carrega o e-book completo para garantir sequência integral dos microciclos
-                            top_src = docs_data[0].get("metadata", {}).get("source", "") if docs_data else ""
-                            if top_src:
-                                eb_src = top_src[:-14] + ".md" if top_src.endswith("-exercicios.md") else top_src
-                                clean_rel = eb_src.replace("../../", "")
-                                project_root = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
-                                for candidate in [os.path.join(project_root, clean_rel), eb_src, clean_rel, os.path.join("..", "..", clean_rel)]:
-                                    if candidate and os.path.exists(candidate) and not candidate.endswith("-exercicios.md"):
-                                        try:
-                                            with open(candidate, "r", encoding="utf-8") as ebf:
-                                                full_eb_text = ebf.read()
-                                            docs_data = [{"metadata": {"source": clean_rel}, "content": full_eb_text}]
-                                            break
-                                        except Exception:
-                                            pass
-                        
-                        context_str = "\n\n".join([f"--- Contexto Recuperado ({d.get('metadata', {}).get('source', 'Apostila')}) ---\n{d.get('content', '')}" for d in docs_data])
-                        
-                        future.set_result(context_str)
-                        RAG_CACHE[cache_key] = context_str  # Substitui o Future pela string resolvida
-                    except Exception as e:
-                        future.set_exception(e)
-                        if cache_key in RAG_CACHE:
-                            del RAG_CACHE[cache_key]
-                        raise e
+                            if active_mode in {"modo_aprender", "modo_resumir", "modo_revisar", "modo_tira_duvidas"} and docs_data:
+                                # Filtra chunks teóricos incondicionalmente (fail-closed)
+                                docs_data = [
+                                    d for d in docs_data
+                                    if not d.get("metadata", {}).get("source", "").endswith("-exercicios.md")
+                                    and d.get("metadata", {}).get("chunk_type") != "exercicio"
+                                ]
+                                user_grade = user.get('grade_level') if isinstance(user, dict) else None
+                                if user_grade and user_grade != "Não informada" and docs_data:
+                                    ug_lower = user_grade.lower()
+                                    def grade_score_theo(doc):
+                                        src = str(doc.get("metadata", {}).get("source", "")).lower()
+                                        sc = 0
+                                        if "5" in ug_lower:
+                                            sc += 10 if ("5-ano" in src or "fundamental-1" in src) else -5
+                                        elif any(x in ug_lower for x in ["6", "7", "8", "9"]):
+                                            sc += 10 if "fundamental-2" in src else -5
+                                        elif "médio" in ug_lower or "medio" in ug_lower or "série" in ug_lower or "serie" in ug_lower:
+                                            sc += 10 if "medio" in src else (-10 if "fundamental-1" in src else 0)
+                                        return sc
+                                    docs_data.sort(key=grade_score_theo, reverse=True)
+
+                                # Expansão segura do e-book apenas se passou no hard-guard de disciplina!
+                                if docs_data:
+                                    top_src = docs_data[0].get("metadata", {}).get("source", "")
+                                    if top_src:
+                                        eb_src = top_src[:-14] + ".md" if top_src.endswith("-exercicios.md") else top_src
+                                        eb_md, eb_lbl = await content_repo.get_ebook(None, eb_src, supabase_client)
+                                        if eb_md:
+                                            docs_data = [{"metadata": {"source": eb_lbl or eb_src}, "content": eb_md}]
+
+                            context_str = "\n\n".join(
+                                [f"--- Contexto Recuperado ({d.get('metadata', {}).get('source', 'Apostila')}) ---\n{d.get('content', '')}" for d in docs_data]
+                            )
+                            future.set_result(context_str)
+                            RAG_CACHE[cache_key] = context_str
+                        except Exception as e:
+                            future.set_exception(e)
+                            if cache_key in RAG_CACHE:
+                                del RAG_CACHE[cache_key]
+                            raise e
         except Exception as e:
             print(f"RAG bypass ou timeout controlado: {e}")
             context_str = ""
@@ -3154,78 +3441,118 @@ async def chat_endpoint(request: ChatRequest, background_tasks: BackgroundTasks)
                 # 1. Enviar o session_id imediatamente no primeiro chunk
                 yield f"data: {json.dumps({'session_id': current_session_id})}\n\n"
                 
-                # 2. Streaming Multi-LLM (DeepSeek Principal -> Gemini Fallback Resiliente)
+                # 2. Streaming Multi-LLM com Sanitização Universal de KaTeX em tempo real (Pilar 6)
                 t_start = time.time()
                 full_text = ""
-                
+                stream_buf = ""
+
+                def flush_safe_stream_buf(buf: str, force: bool = False) -> tuple[str, str]:
+                    """Libera prefixo seguro de stream sem quebrar delimitadores '\\(...\\)', '\\[...\\]' ou 'R$ 100,00'."""
+                    if not buf:
+                        return "", ""
+                    if force:
+                        return sanitize_katex_text(buf), ""
+                    # Se houver delimitador LaTeX aberto sem fechamento ou possível 'R$' incompleto no fim, segura no buffer
+                    if ("\\(" in buf and "\\)" not in buf.split("\\(")[-1]) or ("\\[" in buf and "\\]" not in buf.split("\\[")[-1]):
+                        if len(buf) < 600:
+                            return "", buf
+                    if re.search(r"R\$?\s*[\d\.,]*$", buf) or buf.endswith("\\"):
+                        if len(buf) < 600:
+                            return "", buf
+                    # Libera até a última quebra de linha (ou quando acumular >= 48 chars seguros)
+                    if "\n" in buf:
+                        idx_nl = buf.rfind("\n") + 1
+                        head, tail = buf[:idx_nl], buf[idx_nl:]
+                        return sanitize_katex_text(head), tail
+                    if len(buf) >= 48 and buf[-1] in " .,;:!?)":
+                        return sanitize_katex_text(buf), ""
+                    return "", buf
+
                 try:
                     # Rota Principal: DeepSeek via DeepInfra (Timeout realista de 25s no TTFT)
                     max_toks = 8192 if active_mode in {"modo_aprender", "modo_resumir"} else (700 if active_mode in {"modo_tira_duvidas", "modo_resolve_questao"} else 4096)
-                    
-                    # 1. Timeout de conexão e criação do stream: 25 segundos
+
                     response = await asyncio.wait_for(
                         deepinfra_client.chat.completions.create(
                             model="deepseek-ai/DeepSeek-V4-Flash-0731",
                             messages=openai_messages,
                             max_tokens=max_toks,
-                            stream=True
+                            stream=True,
                         ),
-                        timeout=25.0
+                        timeout=25.0,
                     )
-                    
-                    # 2. Timeout do primeiro chunk (Time To First Token - 25 segundos)
+
                     chunk_iter = response.__aiter__()
                     first_chunk = await asyncio.wait_for(chunk_iter.__anext__(), timeout=25.0)
-                    
+
                     if first_chunk.choices and first_chunk.choices[0].delta.content is not None:
-                        text = first_chunk.choices[0].delta.content
-                        full_text += text
-                        yield f"data: {json.dumps({'chunk': text})}\n\n"
-                        await asyncio.sleep(0)
-                        
+                        stream_buf += first_chunk.choices[0].delta.content
+                        emit, stream_buf = flush_safe_stream_buf(stream_buf, force=False)
+                        if emit:
+                            full_text += emit
+                            yield f"data: {json.dumps({'chunk': emit})}\n\n"
+                            await asyncio.sleep(0)
+
                     async for chunk in chunk_iter:
                         if chunk.choices and chunk.choices[0].delta.content is not None:
-                            text = chunk.choices[0].delta.content
-                            full_text += text
-                            yield f"data: {json.dumps({'chunk': text})}\n\n"
-                            await asyncio.sleep(0)
-                            
+                            stream_buf += chunk.choices[0].delta.content
+                            emit, stream_buf = flush_safe_stream_buf(stream_buf, force=False)
+                            if emit:
+                                full_text += emit
+                                yield f"data: {json.dumps({'chunk': emit})}\n\n"
+                                await asyncio.sleep(0)
+
+                    if stream_buf:
+                        emit, stream_buf = flush_safe_stream_buf(stream_buf, force=True)
+                        if emit:
+                            full_text += emit
+                            yield f"data: {json.dumps({'chunk': emit})}\n\n"
+
                 except Exception as e:
                     error_str = str(e).lower()
                     print(f"[{time.time()-t_start:.2f}s] AVISO: Falha ou timeout no DeepSeek ({error_str}). Acionando Fallback Gemini 2.5 Flash...")
-                    
-                    # Fallback de Resiliência usando Gemini com proteção contra erros de cota (429)
+                    stream_buf = ""
                     try:
                         max_toks = 8192 if active_mode in {"modo_aprender", "modo_resumir"} else (700 if active_mode in {"modo_tira_duvidas", "modo_resolve_questao"} else 4096)
                         model = genai.GenerativeModel(
-                            "gemini-2.5-flash", 
+                            "gemini-2.5-flash",
                             system_instruction=dynamic_system_prompt,
-                            generation_config={"max_output_tokens": max_toks}
+                            generation_config={"max_output_tokens": max_toks},
                         )
                         response = await call_with_retry_async(model.generate_content_async, google_contents, stream=True)
-                        
+
                         async for chunk in response:
                             try:
                                 text = chunk.text
                             except ValueError:
                                 continue
                             if text:
-                                full_text += text
-                                yield f"data: {json.dumps({'chunk': text})}\n\n"
-                                await asyncio.sleep(0)
+                                stream_buf += text
+                                emit, stream_buf = flush_safe_stream_buf(stream_buf, force=False)
+                                if emit:
+                                    full_text += emit
+                                    yield f"data: {json.dumps({'chunk': emit})}\n\n"
+                                    await asyncio.sleep(0)
+                        if stream_buf:
+                            emit, stream_buf = flush_safe_stream_buf(stream_buf, force=True)
+                            if emit:
+                                full_text += emit
+                                yield f"data: {json.dumps({'chunk': emit})}\n\n"
                     except Exception as gemini_err:
                         print(f"[{time.time()-t_start:.2f}s] ⚠️ Falha no Fallback Gemini ({gemini_err}). Provedores esgotados.")
-                
+
                 # Trava Final Anti-Vácuo: Se por qualquer motivo nenhum chunk foi emitido, garante mensagem na tela
                 if not full_text.strip():
                     full_text = "⚠️ Tive uma instabilidade momentânea na conexão. Por favor, envie sua mensagem novamente!"
                     yield f"data: {json.dumps({'chunk': full_text})}\n\n"
-                
+
                 print(f"[{time.time()-t_start:.2f}s] API Streaming Completed")
 
-                # 3. Salvar resposta final da IA no banco em background
+                # 3. Salvar resposta final sanitizada + persistir estado da sessão em background
+                full_text = sanitize_katex_text(full_text)
                 opt_msg_ai = add_to_transient_cache(current_session_id, "ai", full_text, None)
                 background_tasks.add_task(save_message, supabase_client, current_session_id, "ai", full_text, None, opt_msg_ai)
+                background_tasks.add_task(save_session_state_db, supabase_client, current_session_id, dict(session_state))
 
                 # 4. Atualizar Memória Longo Prazo se necessário
                 if len(db_history) > 0 and len(db_history) % 5 == 0:

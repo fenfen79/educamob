@@ -218,7 +218,7 @@ e) Uma Progressão Aritmética no Plano A e uma Progressão Geométrica no Plano
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** a
+**Gabarito:** B
 **Resolução:** A lei de formação $a_n = 3n + 2$ define explicitamente o termo $a_n$ em função de sua posição ordinal $n \in \{1, 2, 3, 4\}$. Substituindo ordenadamente os índices naturais:
 - Para $n = 1$: $a_1 = 3(1) + 2 = 3 + 2 = 5$;
 - Para $n = 2$: $a_2 = 3(2) + 2 = 6 + 2 = 8$;
@@ -558,7 +558,7 @@ e) $30$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:**
 A distribuição de painéis por fileira configura uma Progressão Aritmética (P.A.) crescente em que o primeiro termo é $a_1 = 18$, a razão de incremento linear é $r = 4$ e o número total de fileiras é $n = 25$.
 1. Determinação do número de painéis na 25ª fileira ($a_{25}$):
@@ -776,7 +776,7 @@ $$a_5 = a_1 \cdot q^4 \implies 162 = 2 \cdot q^4 \implies q^4 = 81 \implies q = 
 $$S_{\text{meios}} = 6 + 18 + 54 = 78\text{ unidades}$$
 
 **Questão 40**
-**Gabarito:** E
+**Gabarito:** A
 **Resolução:**
 Análise da evolução de cada variável ao longo dos 3 meses decorridos:
 1. Oferta de biomassa vegetal (P.A.):
@@ -995,7 +995,7 @@ e) 36
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** e
+**Gabarito:** D
 - **Etapa 1:** Modelagem algébrica das condições iniciais. Denotando as três populações originais em PG crescente por $(a, aq, aq^2)$, com $q > 1$, temos a equação da soma: $a(1 + q + q^2) = 26$. Ao modificar os termos, obtém-se a sequência $(a + 1, aq, aq^2 - 9)$. Pela propriedade fundamental da PA (o dobro do termo médio é a soma dos vizinhos), estabelece-se: $2(aq) = (a + 1) + (aq^2 - 9) \implies aq^2 - 2aq + a = 8 \implies a(q - 1)^2 = 8$.
 - **Etapa 2:** Resolução do sistema e conclusão. Dividindo a equação da soma pela equação da PA, obtém-se $\frac{a(q^2 + q + 1)}{a(q - 1)^2} = \frac{26}{8} \implies \frac{q^2 + q + 1}{q^2 - 2q + 1} = \frac{13}{4}$. Multiplicando em cruz: $4q^2 + 4q + 4 = 13q^2 - 26q + 13 \implies 9q^2 - 30q + 9 = 0 \implies 3q^2 - 10q + 3 = 0$. Suas raízes são $q = 3$ ou $q = \frac{1}{3}$. Sendo a progressão crescente ($q > 1$), fixa-se $q = 3$. Retornando a $a(q - 1)^2 = 8$, encontramos $a(3 - 1)^2 = 8 \implies 4a = 8 \implies a = 2$. Portanto, a população original da terceira colônia era $aq^2 = 2 \cdot 3^2 = 18$ mil indivíduos.
 
@@ -1090,7 +1090,7 @@ e) 36
 - **Etapa 2:** Reconhecimento da PA e soma dos 20 primeiros termos. A sequência $a_n = 2n - 1$ corresponde aos números ímpares positivos, constituindo uma progressão aritmética de primeiro termo $a_1 = 1$ e razão $r = 2$. O vigésimo termo é $a_{20} = 2(20) - 1 = 39$. Calculando a soma dos 20 termos pela fórmula da PA: $S_{20} = \frac{(a_1 + a_{20}) \cdot 20}{2} = (1 + 39) \times 10 = 40 \times 10 = 400$.
 
 **Questão 60**
-**Gabarito:** b
+**Gabarito:** B
 - **Etapa 1:** Representação simétrica da PG e modelagem da PA modificada. Representando os três termos da PG por $\left(\frac{x}{q}, x, xq\right)$, a condição de que o produto é $216$ estabelece: $\frac{x}{q} \cdot x \cdot xq = x^3 = 216 \implies x = 6$. Os termos alterados passam a ser $\left(\frac{6}{q} + 2, 11, 6q\right)$. Como formam uma progressão aritmética, o dobro do termo central é a soma dos extremos: $2 \times 11 = \left(\frac{6}{q} + 2\right) + 6q \implies 22 = \frac{6}{q} + 6q + 2 \implies 20 = \frac{6}{q} + 6q$.
 - **Etapa 2:** Resolução da equação e identificação do termo máximo. Multiplicando a equação por $q$ e simplificando: $6q^2 - 20q + 6 = 0 \implies 3q^2 - 10q + 3 = 0 \implies (3q - 1)(q - 3) = 0$. As razões possíveis são $q = 3$ ou $q = \frac{1}{3}$. Para $q = 3$, os números originais são $(2, 6, 18)$. Para $q = \frac{1}{3}$, os números são $(18, 6, 2)$. Em ambos os casos, o maior número da progressão geométrica original é $18$.
 

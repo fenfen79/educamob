@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 25: A Questão do Lixo, Poluição Urbana e Vulnerabilidade Social
+# A Questão do Lixo, Poluição Urbana e Vulnerabilidade Social
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

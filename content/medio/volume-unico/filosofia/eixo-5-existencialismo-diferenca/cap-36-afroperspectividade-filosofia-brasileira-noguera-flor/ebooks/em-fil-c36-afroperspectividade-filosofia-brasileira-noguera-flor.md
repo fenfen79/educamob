@@ -51,7 +51,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 36: Afroperspectividade e Filosofia Negra Brasileira
+# Afroperspectividade e Filosofia Negra Brasileira
 
 Historicamente, os departamentos acadêmicos de Filosofia e os manuais escolares de Ensino Médio no Brasil operaram sob um rigoroso modelo de colonização mental: ensinava-se que a Filosofia era uma invenção exclusivamente europeia que teria nascido na Grécia antiga e viajado em linha reta pela França, Grã-Bretanha e Alemanha até desembarcar como um modelo importado a ser passivamente memorizado e repetido pelos estudantes brasileiros. Sob essa lógica eurocêntrica e monocultural, o pensamento formulado por intelectuais negros, indígenas e latino-americanos era desqualificado com arrogância, rebaixado a "mero folclore", "antropologia exótica" ou "opinião política militante desprovida de rigor conceitual".
 

@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 12: Dinâmica Externa da Litosfera: Intemperismo e Processos Erosivos
+# Dinâmica Externa da Litosfera: Intemperismo e Processos Erosivos
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 
@@ -85,7 +85,8 @@ Consiste na alteração mineralógica profunda e na decomposição das rochas po
 As principais reações geoquímicas incluem:
 
 * **Hidrólise:** É a reação mais importante do intemperismo químico na crosta terrestre continental. Consiste na troca iônica entre os íons de hidrogênio ($H^+$) e hidroxila ($OH^-$) dissociados da água e os cátions metálicos da estrutura cristalina dos silicatos (como potássio, sódio, cálcio e magnésio). Por exemplo, a hidrólise ácida do feldspato potássico (abundante em granitos e gnaisses) pela água de chuva saturada de dióxido de carbono atmosférico dissolve o potássio e a sílica, transformando o feldspato original em caulinita (uma argila macia):
-  $$2KAlSi_3O_8 + 2H_2CO_3 + 9H_2O ightarrow Al_2Si_2O_5(OH)_4 + 2K^+ + 2HCO_3^- + 4H_4SiO_4$$
+  $$2KAlSi_3O_8 + 2H_2CO_3 + 9H_2O 
+ightarrow Al_2Si_2O_5(OH)_4 + 2K^+ + 2HCO_3^- + 4H_4SiO_4$$
 * **Oxidação:** Ocorre quando cátions metálicos de valência reduzida (especialmente o ferro ferroso, $Fe^{2+}$) presentes em silicatos máficos (como olivinas, piroxênios e biotitas) reagem com o oxigênio livre ($O_2$) dissolvido na água, oxidando-se a ferro férrico ($Fe^{3+}$). O ferro precipita na forma de óxidos e hidróxidos insolúveis, como a hematita ($Fe_2O_3$) e a goethita ($FeO(OH)$), conferindo às terras tropicais e regolitos suas tonalidades características avermelhadas e amareladas.
 * **Dissolução Simples e Carbonatação:** Certos minerais evaporíticos (como o sal-gema) dissolvem-se espontaneamente em água pura. No caso de rochas carbonáticas (como o calcário, formado por calcita, $CaCO_3$), a dissolução só atinge taxas catastróficas quando a água é acidulada pela dissolução de $CO_2$ atmosférico e biogênico, formando ácido carbônico fraco ($H_2CO_3$). O ácido transforma o carbonato insolúvel em bicarbonato de cálcio solúvel ($Ca(HCO_3)_2$), que é carreado em solução aquosa. Esse processo de corrosão química contínua é a gênese de todo o relevo cárstico mundial (grutas, cavernas, dolinas, estalactites e rios subterrâneos).
 * **Hidratação:** Absorção molecular de água na malha cristalina de um mineral sem que ocorra decomposição química, resultando em aumento de volume e enfraquecimento mecânico. Um exemplo clássico é a hidratação da anidrita ($CaSO_4$), que se expande em até 60% ao transformar-se em gesso ($CaSO_4 \cdot 2H_2O$).
@@ -214,7 +215,9 @@ Para que uma partícula de sedimento de determinado diâmetro seja arrancada do 
 
 ### Conexão com a Química: Hidrólise Ácida e a Transformação Mineral do Feldspato em Caulinita
 A formação dos solos tropicais é uma grandiosa demonstração de equilíbrio químico e lixiviação seletiva. O dióxido de carbono dissolvido na água de chuva gera ácido carbônico:
-$$CO_2 + H_2O ightleftharpoons H_2CO_3 ightleftharpoons H^+ + HCO_3^-$$
+$$CO_2 + H_2O 
+ightleftharpoons H_2CO_3 
+ightleftharpoons H^+ + HCO_3^-$$
 Os íons $H^+$ penetram na malha cristalina de minerais como os feldspatos e micas, atacando as ligações silício-oxigênio e alumínio-oxigênio. Em condições de drenagem perfeita e altas temperaturas, bases solúveis ($K^+, Na^+, Ca^{2+}$) e sílica ($SiO_2$) são lixiviadas (lavadas para os rios), deixando no regolito apenas óxidos e hidróxidos residuais insolúveis de alumínio (gibsita/bauxita) e ferro (hematita). Esse processo extremo é denominado **laterização** ou **ferralitização**, responsável pelos solos ácidos e intemperizados do Cerrado brasileiro.
 
 ### Conexão com a Biologia e Ecologia: O Papel Protetor da Cobertura Florestal e dos Horizontes Orgânicos
@@ -232,7 +235,11 @@ Além disso, a densa malha de raízes vegetais no horizonte superficial funciona
   * *Químico:* Decomposição mineralógica por ação aquosa (hidrólise, oxidação, dissolução e carbonatação cárstica). Máxima intensidade em climas quentes e úmidos (trópicos).
   * *Biológico:* Atuação biomecânica de raízes e ataque bioquímico de ácidos orgânicos e microrganismos.
 * **Ciclo da Erosão:** Desgaste (desagregação e retirada), Transporte (deslocamento por fluidos ou gravidade) e Sedimentação (decantação e deposição em bacias deprimidas).
-* **Erosão Pluvial:** Splash (salpicamento) $ightarrow$ Erosão Laminar $ightarrow$ Sulcos $ightarrow$ Ravinas $ightarrow$ Voçorocas (quando atinge o lençol freático e desencadeia *piping*).
+* **Erosão Pluvial:** Splash (salpicamento) $
+ightarrow$ Erosão Laminar $
+ightarrow$ Sulcos $
+ightarrow$ Ravinas $
+ightarrow$ Voçorocas (quando atinge o lençol freático e desencadeia *piping*).
 * **Erosão Fluvial:** Escavação de vales em V no alto curso; formação de meandros divagantes com margem erosiva côncava e margem deposicional convexa no médio/baixo curso; foz em estuário ou delta.
 * **Outras Erosões:** Eólica (deflação e abrasão gerando desertos rochosos, tafoni e dunas); Marinha (abrasão de ondas solapando a base de falésias vivas e gerando restingas e praias); Glacial (escavação mecânica de vales em U, fiordes e morainas de tilitos).
 * **Impactos Antrópicos Críticos:** Desmatamento e manejo agrícola inadequado provocam voçorocas monstruosas no Cerrado, assoreamento catastrófico de rios (como o Taquari no Pantanal) e deslizamentos trágicos em encostas urbanas da Serra do Mar por saturação do manto de alteração.

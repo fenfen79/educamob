@@ -22,3 +22,7 @@ temp_*.md
 temp.py
 test_write.txt
 backup_*/
+credentials_dump.txt
+msgs.txt
+recent_msgs.txt
+scratch_last_session.txt

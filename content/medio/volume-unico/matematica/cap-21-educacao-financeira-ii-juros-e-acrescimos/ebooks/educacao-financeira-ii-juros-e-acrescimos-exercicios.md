@@ -218,7 +218,7 @@ e) 560 reais
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** d
+**Gabarito:** D
 **Resolução:** O valor inicial do fone de ouvido é de 200 reais e a taxa de desconto concedida é de 15% ($i = 0,15$). O fator de desconto correspondente é $(1 - i) = 1 - 0,15 = 0,85$. Multiplicando o valor inicial pelo fator de desconto, obtém-se o valor final: $V_f = 200 \cdot 0,85 = 170$ reais. De modo alternativo, calcula-se o desconto nominal: $200 \cdot 0,15 = 30$ reais; subtraindo do valor original, temos $200 - 30 = 170$ reais.
 
 **Questão 2**
@@ -294,7 +294,7 @@ e) 560 reais
 **Resolução:** Para $t = 1$ período de capitalização, as fórmulas dos regimes coincidem: no regime simples, $M = C \cdot (1 + i \cdot 1) = C \cdot (1 + i)$; no regime composto, $M = C \cdot (1 + i)^1 = C \cdot (1 + i)$. Com $C = 1.000$ reais e $i = 10\% = 0,10$, ambos os regimes resultam em $M = 1.000 \cdot 1,10 = 1.100$ reais. Portanto, para o prazo unitário ($t = 1$), a diferença entre os montantes é estritamente nula.
 
 **Questão 20**
-**Gabarito:** a
+**Gabarito:** A
 **Resolução:** A taxa de inflação representa uma variação percentual positiva sobre os preços dos produtos ao longo do tempo. Com taxa de inflação de 6% ($i = 0,06$), o fator de atualização do custo de vida é $(1 + 0,06) = 1,06$. O novo custo da cesta básica para preservar o mesmo poder aquisitivo é: $V_f = 500 \cdot 1,06 = 530$ reais. Alternativamente, o aumento de preço foi de $500 \cdot 0,06 = 30$ reais, resultando em $500 + 30 = 530$ reais.
 
 ## Nível Intermediário
@@ -505,7 +505,7 @@ e) $10\%$ ao mês
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** C
 **Resolução:** 
 No regime de juros simples, o montante após meio mês ($t = 0,5$) é dado por:
 $M_s = C \cdot (1 + i \cdot t) = 50.000 \cdot (1 + 0,06 \cdot 0,5) = 50.000 \cdot 1,03 = 51.500\text{ reais}$.
@@ -755,7 +755,7 @@ $550 \cdot 1,20 = 660\text{ reais}$ (preço de vitrine).
 $660 \cdot 0,85 = 561\text{ reais}$ (preço promocional final).
 
 **Questão 40**
-**Gabarito:** b
+**Gabarito:** B
 **Resolução:** 
 O valor real do computador à vista é de $2.700\text{ reais}$ (com o desconto financeiro concedido).
 Na modalidade a prazo em duas vezes:
@@ -965,7 +965,7 @@ e) 120.000 reais
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** c
+**Gabarito:** B
 - **Etapa 1:** No Sistema de Amortização Constante (SAC), o valor da amortização mensal $A$ é invariável e obtido dividindo-se o saldo principal pelo número total de períodos: $A = \frac{360.000}{180} = 2.000$ reais. Para o cálculo da 61ª prestação, observa-se que já foram liquidadas 60 cotas de amortização, restando um saldo devedor imediatamente anterior de $SD_{60} = 360.000 - (60 \cdot 2.000) = 360.000 - 120.000 = 240.000$ reais.
 - **Etapa 2:** Os juros devidos no 61º mês incidem unicamente sobre o saldo residual $SD_{60}$, resultando em $J_{61} = 0,008 \cdot 240.000 = 1.920$ reais. Como a prestação no SAC é a soma da amortização com os juros periódicos, obtém-se $P_{61} = A + J_{61} = 2.000 + 1.920 = 3.920$ reais.
 

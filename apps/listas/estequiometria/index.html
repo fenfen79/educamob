@@ -1,0 +1,1129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Estequiometria — 15 Exercícios Resolvidos | Educamob · Mob.me</title>
+  <meta name="description" content="15 exercícios oficiais do acervo Mob.me de Cálculo Estequiométrico (5 fáceis e 5 médios já balanceados + 5 difíceis com balanceamento obrigatório), com resolução simples e detalhada em KaTeX.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Estequiometria — 15 Exercícios Resolvidos | Mob.me">
+  <meta property="og:description" content="5 questões fáceis e 5 médias já balanceadas + 5 difíceis com balanceamento obrigatório, todas retiradas do acervo Mob.me.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6b00'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='34'%3EM%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --primary: #ff6b00;
+      --primary-soft: rgba(255, 107, 0, 0.09);
+      --primary-border: rgba(255, 107, 0, 0.30);
+
+      --accent-blue: #2563eb;
+      --accent-blue-soft: rgba(37, 99, 235, 0.08);
+
+      --easy-bg: #ecfdf5; --easy-text: #047857; --easy-border: #a7f3d0;
+      --med-bg: #fffbeb;  --med-text: #b45309;  --med-border: #fde68a;
+      --hard-bg: #fef2f2; --hard-text: #b91c1c; --hard-border: #fecaca;
+
+      --bg: #f4f6fa;
+      --bg-card: #ffffff;
+      --bg-elevated: #f8fafc;
+      --bg-math: #ffffff;
+      --bg-header: rgba(255, 255, 255, 0.93);
+
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --ok-bg: #ecfdf5; --ok-border: #10b981; --ok-text: #065f46;
+      --err-bg: #fef2f2; --err-border: #ef4444; --err-text: #991b1b;
+
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.07);
+      --radius-md: 16px;
+      --radius-lg: 22px;
+
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #090d16;
+      --bg-card: #111827;
+      --bg-elevated: #172033;
+      --bg-math: #0d1320;
+      --bg-header: rgba(9, 13, 22, 0.93);
+
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+
+      --easy-bg: rgba(16, 185, 129, 0.14); --easy-text: #34d399; --easy-border: rgba(52, 211, 153, 0.35);
+      --med-bg: rgba(245, 158, 11, 0.14);  --med-text: #fbbf24;  --med-border: rgba(251, 191, 36, 0.35);
+      --hard-bg: rgba(239, 68, 68, 0.14);  --hard-text: #f87171; --hard-border: rgba(248, 113, 113, 0.35);
+
+      --ok-bg: rgba(16, 185, 129, 0.14); --ok-border: #10b981; --ok-text: #6ee7b7;
+      --err-bg: rgba(239, 68, 68, 0.14); --err-border: #ef4444; --err-text: #fca5a5;
+      --accent-blue: #60a5fa; --accent-blue-soft: rgba(96, 165, 250, 0.12);
+
+      --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body); background: var(--bg); color: var(--text);
+      line-height: 1.65; min-height: 100vh; -webkit-font-smoothing: antialiased;
+    }
+    .container { width: 100%; max-width: 940px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* Topbar & Subbar */
+    .topbar {
+      position: sticky; top: 0; z-index: 100; background: var(--bg-header);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; padding: 0.7rem 0; flex-wrap: wrap;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--text); }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #ff6b00 0%, #ff9233 100%);
+      color: #fff; display: grid; place-items: center;
+      font-family: var(--font-display); font-weight: 800; font-size: 1.05rem;
+      box-shadow: 0 4px 12px rgba(255, 107, 0, 0.28); flex-shrink: 0;
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-family: var(--font-display); font-weight: 800; font-size: 1rem; letter-spacing: -0.02em; }
+    .brand-name span { color: var(--primary); }
+    .brand-sub { font-size: 0.74rem; color: var(--text-muted); font-weight: 500; }
+
+    .topbar-actions { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .stat-pill {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      height: 34px; padding: 0 0.75rem; border-radius: 999px;
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      font-size: 0.78rem; font-weight: 600; color: var(--text-secondary);
+    }
+    .stat-pill strong { color: var(--primary); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      height: 34px; padding: 0 0.72rem; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg-card);
+      color: var(--text-secondary); font-family: inherit; font-size: 0.8rem;
+      font-weight: 600; cursor: pointer; transition: all 0.18s ease; text-decoration: none;
+    }
+    .btn-ghost:hover { border-color: var(--primary); color: var(--primary); }
+
+    .subbar { border-top: 1px solid var(--border); background: var(--bg-elevated); padding: 0.42rem 0; }
+    .q-nav { display: flex; align-items: center; gap: 0.35rem; overflow-x: auto; scrollbar-width: none; }
+    .q-nav::-webkit-scrollbar { display: none; }
+    .q-nav-label {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--text-muted); margin-right: 0.25rem; white-space: nowrap;
+    }
+    .q-jump {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 36px; height: 28px; padding: 0 0.5rem; border-radius: 7px;
+      border: 1px solid var(--border); background: var(--bg-card);
+      color: var(--text-secondary); font-family: var(--font-display);
+      font-size: 0.77rem; font-weight: 700; text-decoration: none;
+      transition: all 0.15s ease; flex-shrink: 0;
+    }
+    .q-jump:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
+
+    /* Hero + Roteiro 4 Passos */
+    .hero { padding: 2rem 0 1.4rem; }
+    .hero-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-md);
+      position: relative; overflow: hidden;
+    }
+    .hero-card::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+      background: linear-gradient(90deg, #ff6b00 0%, #ff9233 55%, #f59e0b 100%);
+    }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.85rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      padding: 0.26rem 0.7rem; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+    }
+    .badge-primary { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--primary-border); }
+    .badge-neutral { background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border); }
+    .badge-warn { background: var(--hard-bg); color: var(--hard-text); border: 1px solid var(--hard-border); }
+
+    .hero h1 {
+      font-family: var(--font-display); font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 800; line-height: 1.18; letter-spacing: -0.025em; margin-bottom: 0.6rem;
+    }
+    .hero p { color: var(--text-muted); font-size: 0.96rem; max-width: 74ch; margin-bottom: 1.35rem; }
+
+    .guide-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.65rem; margin-bottom: 1.4rem;
+    }
+    .guide-card {
+      background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 13px;
+      padding: 0.85rem 0.75rem; display: flex; flex-direction: column; gap: 0.35rem;
+    }
+    .guide-step {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-family: var(--font-display); font-weight: 800; font-size: 0.8rem; color: var(--text);
+    }
+    .guide-num {
+      width: 22px; height: 22px; border-radius: 7px; background: var(--primary); color: #fff;
+      display: grid; place-items: center; font-size: 0.74rem; flex-shrink: 0;
+    }
+    .guide-formula { font-size: 0.82rem; color: var(--primary); font-weight: 600; }
+    .guide-desc { font-size: 0.74rem; color: var(--text-muted); line-height: 1.35; }
+
+    .controls-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.85rem; flex-wrap: wrap; padding-top: 1.1rem; border-top: 1px solid var(--border);
+    }
+    .segmented {
+      display: inline-flex; background: var(--bg-elevated); padding: 4px;
+      border-radius: 12px; border: 1px solid var(--border); gap: 4px; flex-wrap: wrap;
+    }
+    .seg-btn {
+      border: none; background: transparent; color: var(--text-muted);
+      font-family: inherit; font-size: 0.81rem; font-weight: 600;
+      padding: 0.44rem 0.85rem; border-radius: 8px; cursor: pointer; transition: all 0.18s ease;
+    }
+    .seg-btn.active { background: var(--bg-card); color: var(--primary); box-shadow: var(--shadow-sm); }
+    .seg-btn:hover:not(.active) { color: var(--text); }
+
+    /* Question Cards */
+    .q-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.8rem; margin-bottom: 1.45rem;
+      box-shadow: var(--shadow-sm); scroll-margin-top: 112px;
+    }
+    .q-card.hidden { display: none; }
+    .q-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.7rem;
+    }
+    .q-head-left { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .q-num {
+      font-family: var(--font-display); font-weight: 800; font-size: 0.85rem;
+      color: #fff; background: linear-gradient(135deg, #ff6b00 0%, #f97316 100%);
+      padding: 0.26rem 0.74rem; border-radius: 8px;
+    }
+    .q-tag {
+      font-size: 0.73rem; font-weight: 700; padding: 0.22rem 0.64rem;
+      border-radius: 999px; background: var(--bg-elevated);
+      color: var(--text-secondary); border: 1px solid var(--border);
+    }
+    .q-tag.lvl-facil { background: var(--easy-bg); color: var(--easy-text); border-color: var(--easy-border); }
+    .q-tag.lvl-medio { background: var(--med-bg); color: var(--med-text); border-color: var(--med-border); }
+    .q-tag.lvl-dificil { background: var(--hard-bg); color: var(--hard-text); border-color: var(--hard-border); }
+    .q-source { font-size: 0.72rem; font-weight: 600; color: var(--text-muted); }
+
+    .q-title {
+      font-family: var(--font-display); font-size: 1.08rem; font-weight: 800;
+      color: var(--text); margin-bottom: 0.55rem; letter-spacing: -0.015em;
+    }
+    .q-stem { font-size: 0.99rem; font-weight: 500; color: var(--text); margin-bottom: 0.9rem; line-height: 1.7; }
+    .q-stem .given-line {
+      margin-top: 0.5rem; font-size: 0.87rem; color: var(--text-secondary);
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      padding: 0.42rem 0.75rem; border-radius: 9px; display: inline-block;
+    }
+
+    /* Equation Banner */
+    .eq-banner {
+      display: flex; flex-direction: column; align-items: center; gap: 0.45rem;
+      margin: 0.8rem 0 1.15rem; padding: 1rem 1.2rem;
+      background: var(--bg-elevated); border: 1.5px solid var(--border-strong);
+      border-radius: var(--radius-md); text-align: center; overflow-x: auto;
+    }
+    .eq-banner.eq-balanced { border-color: var(--easy-border); }
+    .eq-banner.eq-unbalanced { border-color: var(--hard-border); background: var(--hard-bg); }
+    .eq-banner-lbl {
+      font-family: var(--font-display); font-size: 0.69rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.06em; padding: 0.18rem 0.68rem; border-radius: 999px;
+    }
+    .lbl-bal { background: var(--easy-bg); color: var(--easy-text); border: 1px solid var(--easy-border); }
+    .lbl-unbal { background: var(--bg-card); color: var(--hard-text); border: 1px solid var(--hard-border); }
+    .eq-banner-math { font-size: 1.1rem; color: var(--text); white-space: nowrap; }
+
+    /* Options */
+    .options-grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.55rem; margin-bottom: 0.8rem; }
+    .options-grid-1 { display: grid; grid-template-columns: 1fr; gap: 0.5rem; margin-bottom: 0.8rem; }
+
+    .opt-btn {
+      display: flex; align-items: center; gap: 0.65rem; width: 100%; text-align: left;
+      padding: 0.74rem 0.88rem; border-radius: 12px; border: 1.5px solid var(--border);
+      background: var(--bg-elevated); color: var(--text); font-family: inherit;
+      font-size: 0.93rem; font-weight: 500; line-height: 1.45; cursor: pointer;
+      transition: all 0.16s ease; overflow-x: auto;
+    }
+    .opt-btn:hover { border-color: var(--primary); background: var(--primary-soft); transform: translateY(-1px); }
+    .opt-letter {
+      width: 26px; height: 26px; border-radius: 7px; background: var(--bg-card);
+      border: 1px solid var(--border-strong); color: var(--text-secondary);
+      font-family: var(--font-display); font-weight: 800; font-size: 0.79rem;
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .opt-btn.is-correct { border-color: var(--ok-border); background: var(--ok-bg); color: var(--ok-text); }
+    .opt-btn.is-correct .opt-letter { background: var(--ok-border); border-color: var(--ok-border); color: #fff; }
+    .opt-btn.is-wrong { border-color: var(--err-border); background: var(--err-bg); color: var(--err-text); }
+    .opt-btn.is-wrong .opt-letter { background: var(--err-border); border-color: var(--err-border); color: #fff; }
+
+    .opt-feedback { font-size: 0.87rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .opt-feedback.ok { color: var(--ok-text); }
+    .opt-feedback.err { color: var(--err-text); }
+
+    .res-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.4rem; }
+    .res-toggle {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: var(--primary-soft); border: 1px solid var(--primary-border);
+      color: var(--primary); font-family: inherit; font-size: 0.82rem; font-weight: 700;
+      padding: 0.44rem 0.92rem; border-radius: 9px; cursor: pointer; transition: all 0.18s ease;
+    }
+    .res-toggle:hover { background: var(--primary); color: #fff; }
+
+    .res-box {
+      margin-top: 1rem; padding: 1.35rem 1.45rem; border-radius: var(--radius-md);
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-left: 5px solid var(--primary); display: none;
+    }
+    .res-box.open { display: block; animation: fadeSlide 0.2s ease; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .res-header {
+      font-family: var(--font-display); font-size: 0.8rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary); margin-bottom: 0.9rem;
+    }
+
+    .step-list { list-style: none; display: grid; gap: 0.95rem; }
+    .step-item { display: flex; align-items: flex-start; gap: 0.78rem; font-size: 0.94rem; color: var(--text-secondary); }
+    .step-badge {
+      width: 25px; height: 25px; border-radius: 50%; background: var(--primary); color: #fff;
+      font-family: var(--font-display); font-weight: 800; font-size: 0.76rem;
+      display: grid; place-items: center; flex-shrink: 0; margin-top: 1px;
+    }
+    .step-body { flex: 1; min-width: 0; }
+    .step-body strong { color: var(--text); }
+
+    .eq-stack {
+      margin-top: 0.55rem; padding: 0.8rem 1rem; background: var(--bg-math);
+      border: 1px solid var(--border); border-radius: 12px;
+      display: flex; flex-direction: column; gap: 0.6rem; overflow-x: auto;
+    }
+    .eq-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.85rem; flex-wrap: wrap; padding-bottom: 0.5rem; border-bottom: 1px dashed var(--border);
+    }
+    .eq-row:last-child { padding-bottom: 0; border-bottom: none; }
+    .eq-math { font-size: 0.99rem; color: var(--text); white-space: nowrap; }
+    .eq-note {
+      font-size: 0.76rem; font-weight: 600; color: var(--text-muted);
+      background: var(--bg-elevated); padding: 0.18rem 0.58rem; border-radius: 999px;
+      border: 1px solid var(--border); white-space: nowrap;
+    }
+
+    /* Atom Conservation Table (Difícil) */
+    .atom-section-lbl {
+      margin-top: 0.75rem; margin-bottom: 0.35rem;
+      font-family: var(--font-display); font-size: 0.72rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted);
+    }
+    .atom-table {
+      width: 100%; border-collapse: separate; border-spacing: 0;
+      border-radius: 11px; overflow: hidden; border: 1px solid var(--border);
+      background: var(--bg-math); font-size: 0.84rem;
+    }
+    .atom-table th, .atom-table td {
+      padding: 0.45rem 0.7rem; text-align: center;
+      border-bottom: 1px solid var(--border); border-right: 1px solid var(--border);
+    }
+    .atom-table th:first-child, .atom-table td:first-child { text-align: left; }
+    .atom-table tr:last-child td { border-bottom: none; }
+    .atom-table th:last-child, .atom-table td:last-child { border-right: none; }
+    .atom-table thead th { background: var(--bg-elevated); font-family: var(--font-display); font-weight: 800; font-size: 0.76rem; color: var(--text-secondary); }
+    .atom-table .chk-ok { color: var(--ok-text); font-weight: 800; }
+
+    .tip-note {
+      margin-top: 0.85rem; padding: 0.78rem 1rem; border-radius: 11px;
+      background: var(--accent-blue-soft); border-left: 3.5px solid var(--accent-blue);
+      font-size: 0.87rem; color: var(--text-secondary);
+    }
+    .tip-note strong { color: var(--accent-blue); }
+
+    .final-ans {
+      margin-top: 1rem; padding: 0.8rem 1.05rem; border-radius: 12px;
+      background: var(--ok-bg); border: 1.5px solid var(--ok-border); color: var(--ok-text);
+      font-family: var(--font-display); font-weight: 800; font-size: 0.95rem;
+      display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;
+    }
+
+    .gabarito-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.7rem; margin: 2rem 0 2.5rem;
+      box-shadow: var(--shadow-md); scroll-margin-top: 112px;
+    }
+    .gabarito-card h2 { font-family: var(--font-display); font-size: 1.24rem; font-weight: 800; margin-bottom: 1rem; }
+    .gabarito-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(145px, 1fr)); gap: 0.55rem; }
+    .gab-item {
+      background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px;
+      padding: 0.6rem 0.8rem; font-size: 0.88rem; font-weight: 600;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .gab-item strong { color: var(--primary); font-family: var(--font-display); }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 1.6rem 0 2.5rem;
+      text-align: center; font-size: 0.84rem; color: var(--text-muted);
+    }
+    footer strong { color: var(--text); }
+
+    .katex { font-size: 1.03em; }
+
+    @media (max-width: 820px) {
+      .guide-grid { grid-template-columns: repeat(2, 1fr); }
+      .options-grid-5 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .hero-card, .q-card { padding: 1.2rem; }
+      .guide-grid { grid-template-columns: 1fr; }
+      .options-grid-5 { grid-template-columns: 1fr; }
+      .res-box { padding: 1.05rem; }
+    }
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .topbar, .controls-bar, .res-toggle { display: none !important; }
+      .q-card, .hero-card, .gabarito-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-card.hidden { display: block !important; }
+      .res-box { display: block !important; background: #f8fafc !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <a href="#topo" class="brand" aria-label="Educamob Mob.me">
+          <div class="brand-mark">M</div>
+          <div class="brand-text">
+            <span class="brand-name">educa<span>mob</span> · mob.me</span>
+            <span class="brand-sub">Química · Cálculo Estequiométrico</span>
+          </div>
+        </a>
+        <div class="topbar-actions">
+          <div class="stat-pill">Acertos: <strong id="stat-score">0/15</strong></div>
+          <a href="#gabarito" class="btn-ghost">📋 Gabarito</a>
+          <button type="button" class="btn-ghost" id="btn-print" title="Imprimir ou salvar em PDF">🖨️ PDF</button>
+          <button type="button" class="btn-ghost" id="btn-theme" title="Alternar modo claro/escuro">🌙 Escuro</button>
+        </div>
+      </div>
+    </div>
+    <div class="subbar">
+      <div class="container">
+        <nav class="q-nav" aria-label="Navegação rápida entre as 15 questões">
+          <span class="q-nav-label">Ir para:</span>
+          <a class="q-jump" href="#q1">Q1</a><a class="q-jump" href="#q2">Q2</a><a class="q-jump" href="#q3">Q3</a><a class="q-jump" href="#q4">Q4</a><a class="q-jump" href="#q5">Q5</a><a class="q-jump" href="#q6">Q6</a><a class="q-jump" href="#q7">Q7</a><a class="q-jump" href="#q8">Q8</a><a class="q-jump" href="#q9">Q9</a><a class="q-jump" href="#q10">Q10</a><a class="q-jump" href="#q11">Q11</a><a class="q-jump" href="#q12">Q12</a><a class="q-jump" href="#q13">Q13</a><a class="q-jump" href="#q14">Q14</a><a class="q-jump" href="#q15">Q15</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="topo">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-badges">
+          <span class="badge badge-primary">⚗️ Química · Acervo Oficial Mob.me</span>
+          <span class="badge badge-neutral">15 Exercícios de Estequiometria</span>
+          <span class="badge badge-neutral">5 Fáceis · 5 Médias (balanceadas)</span>
+          <span class="badge badge-warn">5 Difíceis (balanceie antes!)</span>
+        </div>
+        <h1>Estequiometria — Lista Resolvida Passo a Passo</h1>
+        <p>
+          15 exercícios selecionados do acervo da <strong>Mob.me</strong> (5 de cada nível). Nas questões <strong>fáceis (Q01–Q05)</strong> e <strong>médias (Q06–Q10)</strong> as equações já vêm balanceadas; nas <strong>difíceis (Q11–Q15)</strong> você deve <strong>balancear a equação no Passo 1</strong> antes de resolver o cálculo estequiométrico.
+        </p>
+
+        <div class="guide-grid" aria-label="Roteiro em 4 passos para resolver Estequiometria">
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">1</span> Balancear</div>
+            <div class="guide-formula">Regra do MACHO</div>
+            <div class="guide-desc">Obrigatório nas Difíceis (Q11–Q15): ajuste Metais → Ametais → C → H → O.</div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">2</span> Passar para Mols</div>
+            <div class="guide-formula" data-tex="n = \frac{m}{M} \quad\text{ou}\quad n = \frac{V}{22{,}4}"></div>
+            <div class="guide-desc">Converta massas (g) ou volumes gasosos nas CNTP (L) para quantidade de matéria.</div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">3</span> Proporção Molar</div>
+            <div class="guide-formula" data-tex="a\,A \longrightarrow b\,B"></div>
+            <div class="guide-desc">Monte a regra de três usando os coeficientes da equação balanceada.</div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">4</span> Casos Especiais</div>
+            <div class="guide-formula" data-tex="m_{\text{puro}} = p\cdot m \;\;|\;\; \eta = \frac{m_{\text{real}}}{m_{\text{teor}}}"></div>
+            <div class="guide-desc">Pureza no início (reagente), rendimento no final (produto) e atenção ao limitante.</div>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="segmented" role="tablist" aria-label="Modo de exibição das resoluções">
+            <button type="button" class="seg-btn active" id="mode-estudo" role="tab" aria-selected="true">📖 Ver resoluções</button>
+            <button type="button" class="seg-btn" id="mode-pratica" role="tab" aria-selected="false">🎯 Modo Prática</button>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Filtro por dificuldade">
+            <button type="button" class="seg-btn active" data-filter="todos">Todas (15)</button>
+            <button type="button" class="seg-btn" data-filter="facil">🟢 Fácil (5)</button>
+            <button type="button" class="seg-btn" data-filter="medio">🟡 Médio (5)</button>
+            <button type="button" class="seg-btn" data-filter="dificil">🔴 Difícil (5)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="questions-root">
+      <article class="q-card" id="q1" data-level="facil" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 01</span>
+            <span class="q-tag lvl-facil">Fácil</span>
+            <span class="q-tag">Proporção Mol–Mol</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q16</span>
+        </div>
+
+        <h2 class="q-title">Respiração Celular — Oxidação da Glicose</h2>
+        <div class="q-stem"><p>Na respiração celular, a oxidação de 1 mol de glicose consome 6 mols de gás oxigênio conforme a equação balanceada abaixo. Ao oxidar <span data-tex="0{,}5\text{ mol}"></span> de glicose (<span data-tex="\text{C}_6\text{H}_{12}\text{O}_6"></span>), quantos mols de dióxido de carbono (<span data-tex="\text{CO}_2"></span>) são exalados?</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="\text{C}_6\text{H}_{12}\text{O}_6 + 6\,\text{O}_2 \longrightarrow 6\,\text{CO}_2 + 6\,\text{H}_2\text{O}"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="1\text{ mol}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="2\text{ mols}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="3\text{ mols}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="6\text{ mols}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="12\text{ mols}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-1" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-1">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-1">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Leia a proporção molar diretamente na equação balanceada</strong><br>Os coeficientes estequiométricos indicam a relação direta em mols entre glicose e gás carbônico:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="1\text{ mol de }\text{C}_6\text{H}_{12}\text{O}_6 \;\longrightarrow\; 6\text{ mols de }\text{CO}_2"></div><span class="eq-note">Proporção da equação (1 : 6)</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Monte a regra de três para 0,5 mol de glicose</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="0{,}5\text{ mol de }\text{C}_6\text{H}_{12}\text{O}_6 \;\longrightarrow\; x"></div><span class="eq-note">Quantidade fornecida</span></div><div class="eq-row"><div class="eq-math" data-tex="x = 0{,}5 \times 6 = \mathbf{3\text{ mols de }\text{CO}_2}"></div><span class="eq-note">Metade de 6 mols</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="3\text{ mols}"></span> de <span data-tex="\text{CO}_2"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q2" data-level="facil" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 02</span>
+            <span class="q-tag lvl-facil">Fácil</span>
+            <span class="q-tag">Mol–Volume (CNTP)</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q05</span>
+        </div>
+
+        <h2 class="q-title">Combustão Completa do Gás Metano</h2>
+        <div class="q-stem"><p>A combustão completa do gás metano segue a equação balanceada abaixo. A queima de <span data-tex="1\text{ mol}"></span> de metano produz, nas CNTP, qual volume de dióxido de carbono (<span data-tex="\text{CO}_2"></span>)?</p><p class="given-line"><strong>Dado:</strong> Volume molar nas CNTP <span data-tex="= 22{,}4\text{ L/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="\text{CH}_4(g) + 2\,\text{O}_2(g) \longrightarrow \text{CO}_2(g) + 2\,\text{H}_2\text{O}(g)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="11{,}2\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="22{,}4\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="33{,}6\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="44{,}8\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="67{,}2\text{ L}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-2" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-2">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-2">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Identifique a proporção em mols entre metano e gás carbônico</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="1\text{ mol de }\text{CH}_4 \;\longrightarrow\; 1\text{ mol de }\text{CO}_2"></div><span class="eq-note">Proporção 1 : 1</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Converta a quantidade de mols de CO₂ em volume nas CNTP</strong><br>Nas Condições Normais de Temperatura e Pressão (CNTP), cada 1 mol de qualquer gás ideal ocupa exatamente 22,4 L:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="V_{\text{CO}_2} = n \times V_m = 1\text{ mol} \times 22{,}4\text{ L/mol} = \mathbf{22{,}4\text{ L}}"></div><span class="eq-note">Volume produzido</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) <span data-tex="22{,}4\text{ L}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q3" data-level="facil" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 03</span>
+            <span class="q-tag lvl-facil">Fácil</span>
+            <span class="q-tag">Massa–Massa</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q17</span>
+        </div>
+
+        <h2 class="q-title">Eletrólise da Água Pura</h2>
+        <div class="q-stem"><p>A eletrólise da água é representada pela equação balanceada abaixo. A decomposição de <span data-tex="36\text{ g}"></span> de água pura gera quantos gramas de gás oxigênio (<span data-tex="\text{O}_2"></span>)?</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{H}_2\text{O}) = 18\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{O}_2) = 32\text{ g/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="2\,\text{H}_2\text{O}(l) \longrightarrow 2\,\text{H}_2(g) + \text{O}_2(g)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="4\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="16\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="32\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="36\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="64\text{ g}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-3" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-3">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-3">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Converta a massa de água para mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{H}_2\text{O}} = \frac{m}{M} = \frac{36\text{ g}}{18\text{ g/mol}} = \mathbf{2\text{ mols}}"></div><span class="eq-note">Quantidade de água</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Use a proporção da equação para achar os mols de O₂</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ mols de }\text{H}_2\text{O} \;\longrightarrow\; 1\text{ mol de }\text{O}_2"></div><span class="eq-note">Proporção 2 : 1</span></div><div class="eq-row"><div class="eq-math" data-tex="n_{\text{O}_2} = \mathbf{1\text{ mol}}"></div><span class="eq-note">Oxigênio formado</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Converta 1 mol de O₂ em massa (gramas)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="m_{\text{O}_2} = n \times M = 1\text{ mol} \times 32\text{ g/mol} = \mathbf{32\text{ g}}"></div><span class="eq-note">Conservação: 32 g O₂ + 4 g H₂ = 36 g</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="32\text{ g}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q4" data-level="facil" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 04</span>
+            <span class="q-tag lvl-facil">Fácil</span>
+            <span class="q-tag">Volume–Volume (CNTP)</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q19</span>
+        </div>
+
+        <h2 class="q-title">Combustão do Gás Hidrogênio</h2>
+        <div class="q-stem"><p>Na combustão completa do gás hidrogênio, representada pela equação balanceada abaixo, se forem queimados <span data-tex="44{,}8\text{ litros}"></span> de gás hidrogênio (<span data-tex="\text{H}_2"></span>) nas CNTP, qual o volume de gás oxigênio (<span data-tex="\text{O}_2"></span>) consumido nas mesmas condições?</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="2\,\text{H}_2(g) + \text{O}_2(g) \longrightarrow 2\,\text{H}_2\text{O}(l)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="11{,}2\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="22{,}4\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="44{,}8\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="89{,}6\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="5{,}6\text{ L}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-4" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-4">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-4">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Aplique a Lei Volumétrica de Gay-Lussac para gases nas mesmas condições</strong><br>Quando reagentes gasosos estão nas mesmas condições de temperatura e pressão, a proporção entre os volumes é igual à proporção dos coeficientes molares:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ L de }\text{H}_2 \;\longrightarrow\; 1\text{ L de }\text{O}_2"></div><span class="eq-note">Proporção volumétrica 2 : 1</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule o volume de O₂ para 44,8 L de H₂</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="44{,}8\text{ L de }\text{H}_2 \;\longrightarrow\; V_{\text{O}_2}"></div><span class="eq-note">Regra de três direta</span></div><div class="eq-row"><div class="eq-math" data-tex="V_{\text{O}_2} = \frac{44{,}8}{2} = \mathbf{22{,}4\text{ L}}"></div><span class="eq-note">Metade do volume de H₂</span></div></div></div></li></ol>
+          <div class="tip-note"><strong>💡 Dica de ouro:</strong> Em reações entre gases nas mesmas condições de P e T, você nem precisa converter para mols e voltar — basta aplicar a razão dos coeficientes diretamente nos volumes!</div>
+          <div class="final-ans">✅ Alternativa b) <span data-tex="22{,}4\text{ L}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q5" data-level="facil" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 05</span>
+            <span class="q-tag lvl-facil">Fácil</span>
+            <span class="q-tag">Massa–Massa</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q20</span>
+        </div>
+
+        <h2 class="q-title">Queima de Fita de Magnésio</h2>
+        <div class="q-stem"><p>A queima completa de uma fita de magnésio segue a equação balanceada abaixo. A combustão de <span data-tex="48\text{ g}"></span> de magnésio produz quantos gramas de óxido de magnésio (<span data-tex="\text{MgO}"></span>)?</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{Mg}) = 24\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{MgO}) = 40\text{ g/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="2\,\text{Mg}(s) + \text{O}_2(g) \longrightarrow 2\,\text{MgO}(s)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="40\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="64\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="80\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="96\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="120\text{ g}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-5" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-5">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-5">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Converta a massa de magnésio para mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{Mg}} = \frac{48\text{ g}}{24\text{ g/mol}} = \mathbf{2\text{ mols de }\text{Mg}}"></div><span class="eq-note">Divide pela massa molar</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Relacione Mg e MgO pela proporção da equação</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ mols de }\text{Mg} \;\longrightarrow\; 2\text{ mols de }\text{MgO}"></div><span class="eq-note">Proporção 2 : 2 (ou 1 : 1)</span></div><div class="eq-row"><div class="eq-math" data-tex="n_{\text{MgO}} = \mathbf{2\text{ mols}}"></div><span class="eq-note">Mesma quantidade em mols</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Transforme os mols de MgO em gramas</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="m_{\text{MgO}} = 2\text{ mols} \times 40\text{ g/mol} = \mathbf{80\text{ g}}"></div><span class="eq-note">Massa de óxido formada</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="80\text{ g}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q6" data-level="medio" data-answer="D">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 06</span>
+            <span class="q-tag lvl-medio">Médio</span>
+            <span class="q-tag">Massa–Massa</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q21</span>
+        </div>
+
+        <h2 class="q-title">Combustão Completa do Gás Propano</h2>
+        <div class="q-stem"><p>O gás propano queima completamente segundo a equação balanceada abaixo. Qual a massa de gás oxigênio (<span data-tex="\text{O}_2"></span>) consumida na combustão completa de <span data-tex="44\text{ g}"></span> de propano (<span data-tex="\text{C}_3\text{H}_8"></span>)?</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{C}_3\text{H}_8) = 44\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{O}_2) = 32\text{ g/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="\text{C}_3\text{H}_8(g) + 5\,\text{O}_2(g) \longrightarrow 3\,\text{CO}_2(g) + 4\,\text{H}_2\text{O}(g)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="32\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="80\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="128\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="160\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="200\text{ g}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-6" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-6">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-6">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Converta a massa de propano em mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{C}_3\text{H}_8} = \frac{44\text{ g}}{44\text{ g/mol}} = \mathbf{1\text{ mol}}"></div><span class="eq-note">Exatamente 1 mol de propano</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Aplique a proporção molar da equação (1 : 5)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="1\text{ mol de }\text{C}_3\text{H}_8 \;\longrightarrow\; 5\text{ mols de }\text{O}_2"></div><span class="eq-note">Consome 5 mols de oxigênio</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Calcule a massa de 5 mols de O₂</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="m_{\text{O}_2} = 5\text{ mols} \times 32\text{ g/mol} = \mathbf{160\text{ g}}"></div><span class="eq-note">Massa total de O₂ consumida</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa d) <span data-tex="160\text{ g}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q7" data-level="medio" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 07</span>
+            <span class="q-tag lvl-medio">Médio</span>
+            <span class="q-tag">Massa–Volume (CNTP)</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q22</span>
+        </div>
+
+        <h2 class="q-title">Alumínio Metálico com Ácido Clorídrico</h2>
+        <div class="q-stem"><p>A reação entre alumínio metálico e ácido clorídrico é representada pela equação balanceada abaixo. Ao reagir <span data-tex="54\text{ g}"></span> de alumínio puro com ácido em excesso, qual o volume de gás hidrogênio (<span data-tex="\text{H}_2"></span>) liberado nas CNTP?</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{Al}) = 27\text{ g/mol}"></span> &nbsp;|&nbsp; Volume molar nas CNTP <span data-tex="= 22{,}4\text{ L/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="2\,\text{Al}(s) + 6\,\text{HCl}(aq) \longrightarrow 2\,\text{AlCl}_3(aq) + 3\,\text{H}_2(g)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="22{,}4\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="44{,}8\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="67{,}2\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="89{,}6\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="112\text{ L}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-7" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-7">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-7">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Converta a massa de alumínio para mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{Al}} = \frac{54\text{ g}}{27\text{ g/mol}} = \mathbf{2\text{ mols de }\text{Al}}"></div><span class="eq-note">Quantidade inicial de Al</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Relacione Al e H₂ usando os coeficientes da equação (2 : 3)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ mols de }\text{Al} \;\longrightarrow\; 3\text{ mols de }\text{H}_2"></div><span class="eq-note">Proporção direta</span></div><div class="eq-row"><div class="eq-math" data-tex="n_{\text{H}_2} = \mathbf{3\text{ mols}}"></div><span class="eq-note">Gás hidrogênio formado</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Converta os 3 mols de H₂ em volume nas CNTP</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="V_{\text{H}_2} = 3\text{ mols} \times 22{,}4\text{ L/mol} = \mathbf{67{,}2\text{ L}}"></div><span class="eq-note">Volume liberado</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="67{,}2\text{ L}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q8" data-level="medio" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 08</span>
+            <span class="q-tag lvl-medio">Médio</span>
+            <span class="q-tag">Rendimento Percentual</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q25</span>
+        </div>
+
+        <h2 class="q-title">Ustulação do Sulfeto de Zinco (Rendimento)</h2>
+        <div class="q-stem"><p>Em uma usina, realizou-se a ustulação de sulfeto de zinco segundo a equação balanceada abaixo. Se a queima de <span data-tex="194\text{ g}"></span> de <span data-tex="\text{ZnS}"></span> gerou efetivamente <span data-tex="129{,}6\text{ g}"></span> de óxido de zinco (<span data-tex="\text{ZnO}"></span>), o rendimento percentual dessa reação foi de:</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{ZnS}) = 97\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{ZnO}) = 81\text{ g/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="2\,\text{ZnS} + 3\,\text{O}_2 \longrightarrow 2\,\text{ZnO} + 2\,\text{SO}_2"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="65\%"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="70\%"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="80\%"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="85\%"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="90\%"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-8" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-8">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-8">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Calcule os mols de ZnS que reagiram</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{ZnS}} = \frac{194\text{ g}}{97\text{ g/mol}} = \mathbf{2\text{ mols}}"></div><span class="eq-note">Quantidade de reagente</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Ache a massa teórica (100%) de ZnO que deveria ser formada</strong><br>Pela equação, a proporção entre ZnS e ZnO é de 2 : 2 (ou seja, 1 : 1):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ mols de }\text{ZnS} \;\longrightarrow\; 2\text{ mols de }\text{ZnO}"></div><span class="eq-note">Produção teórica</span></div><div class="eq-row"><div class="eq-math" data-tex="m_{\text{teórica}} = 2\text{ mols} \times 81\text{ g/mol} = \mathbf{162\text{ g}}"></div><span class="eq-note">Se o rendimento fosse 100%</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Compare a massa real obtida com a massa teórica</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\eta = \frac{m_{\text{real}}}{m_{\text{teórica}}} \times 100\% = \frac{129{,}6}{162} \times 100\%"></div><span class="eq-note">Fórmula do rendimento</span></div><div class="eq-row"><div class="eq-math" data-tex="\eta = 0{,}80 \times 100\% = \mathbf{80\%}"></div><span class="eq-note">Rendimento percentual</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="80\%"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q9" data-level="medio" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 09</span>
+            <span class="q-tag lvl-medio">Médio</span>
+            <span class="q-tag">Pureza + CNTP</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q26</span>
+        </div>
+
+        <h2 class="q-title">Calcário Impuro com Ácido Clorídrico</h2>
+        <div class="q-stem"><p>Uma amostra de <span data-tex="250\text{ g}"></span> de calcário com <span data-tex="80\%"></span> de pureza em <span data-tex="\text{CaCO}_3"></span> foi tratada com excesso de ácido clorídrico, conforme a equação balanceada abaixo. O volume de <span data-tex="\text{CO}_2"></span> desprendido nas CNTP foi de:</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{CaCO}_3) = 100\text{ g/mol}"></span> &nbsp;|&nbsp; Volume molar nas CNTP <span data-tex="= 22{,}4\text{ L/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="\text{CaCO}_3 + 2\,\text{HCl} \longrightarrow \text{CaCl}_2 + \text{H}_2\text{O} + \text{CO}_2"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="11{,}2\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="22{,}4\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="44{,}8\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="56{,}0\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="67{,}2\text{ L}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-9" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-9">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-9">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Calcule a massa de CaCO₃ realmente pura na amostra</strong><br>As impurezas (20%) não participam da reação. Só os 80% de carbonato de cálcio puro reagem:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="m_{\text{puro}} = 0{,}80 \times 250\text{ g} = \mathbf{200\text{ g de }\text{CaCO}_3}"></div><span class="eq-note">Massa efetiva reagente</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Converta a massa pura em mols e ache os mols de CO₂</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{CaCO}_3} = \frac{200\text{ g}}{100\text{ g/mol}} = \mathbf{2\text{ mols}}"></div><span class="eq-note">Mols de CaCO₃</span></div><div class="eq-row"><div class="eq-math" data-tex="1\text{ mol de }\text{CaCO}_3 \;\longrightarrow\; 1\text{ mol de }\text{CO}_2 \implies n_{\text{CO}_2} = \mathbf{2\text{ mols}}"></div><span class="eq-note">Proporção 1 : 1</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Transforme os mols de CO₂ em volume nas CNTP</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="V_{\text{CO}_2} = 2\text{ mols} \times 22{,}4\text{ L/mol} = \mathbf{44{,}8\text{ L}}"></div><span class="eq-note">Volume desprendido</span></div></div></div></li></ol>
+          <div class="tip-note"><strong>💡 Dica de ouro:</strong> Regra de ouro para pureza: aplique a porcentagem de pureza SEMPRE no início, sobre a massa do reagente impuro, antes de entrar na regra de três!</div>
+          <div class="final-ans">✅ Alternativa c) <span data-tex="44{,}8\text{ L}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q10" data-level="medio" data-answer="A">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 10</span>
+            <span class="q-tag lvl-medio">Médio</span>
+            <span class="q-tag">Limitante e Excesso</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q27</span>
+        </div>
+
+        <h2 class="q-title">Síntese da Amônia — Reagente em Excesso</h2>
+        <div class="q-stem"><p>Na síntese da amônia, misturam-se <span data-tex="28\text{ g}"></span> de <span data-tex="\text{N}_2"></span> e <span data-tex="12\text{ g}"></span> de <span data-tex="\text{H}_2"></span>. Após o término da reação balanceada abaixo, qual reagente sobra em excesso e qual a sua massa residual?</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{N}_2) = 28\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{H}_2) = 2\text{ g/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-balanced">
+          <span class="eq-banner-lbl lbl-bal">✓ Equação já balanceada</span>
+          <div class="eq-banner-math" data-tex="\text{N}_2 + 3\,\text{H}_2 \longrightarrow 2\,\text{NH}_3"></div>
+        </div>
+
+        <div class="options-grid-1">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">Sobram <span data-tex="6\text{ g}"></span> de <span data-tex="\text{H}_2"></span>.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">Sobram <span data-tex="14\text{ g}"></span> de <span data-tex="\text{N}_2"></span>.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">Sobram <span data-tex="3\text{ g}"></span> de <span data-tex="\text{H}_2"></span>.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">Sobram <span data-tex="8\text{ g}"></span> de <span data-tex="\text{N}_2"></span>.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">Não sobra nenhum reagente.</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-10" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-10">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-10">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Converta a massa inicial de ambos os reagentes para mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{N}_2} = \frac{28\text{ g}}{28\text{ g/mol}} = \mathbf{1\text{ mol de }\text{N}_2}"></div><span class="eq-note">Disponível de N₂</span></div><div class="eq-row"><div class="eq-math" data-tex="n_{\text{H}_2} = \frac{12\text{ g}}{2\text{ g/mol}} = \mathbf{6\text{ mols de }\text{H}_2}"></div><span class="eq-note">Disponível de H₂</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Descubra quem acaba primeiro (limitante) e quem sobra (excesso)</strong><br>Pela equação balanceada, cada 1 mol de N₂ consome exatamente 3 mols de H₂:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="1\text{ mol de }\text{N}_2 \;\text{consome}\; 3\text{ mols de }\text{H}_2"></div><span class="eq-note">Proporção 1 : 3</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Sobra de }\text{H}_2 = 6 - 3 = \mathbf{3\text{ mols em excesso}}"></div><span class="eq-note">N₂ é o limitante; H₂ está em excesso</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Converta os mols de H₂ que sobraram para gramas</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="m_{\text{sobra de }\text{H}_2} = 3\text{ mols} \times 2\text{ g/mol} = \mathbf{6\text{ g de }\text{H}_2}"></div><span class="eq-note">Massa residual</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa a) Sobram <span data-tex="6\text{ g}"></span> de <span data-tex="\text{H}_2"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q11" data-level="dificil" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 11</span>
+            <span class="q-tag lvl-dificil">Difícil</span>
+            <span class="q-tag">Balanceamento + Pureza + CNTP</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q44</span>
+        </div>
+
+        <h2 class="q-title">Airbag Automotivo — Decomposição da Azida de Sódio</h2>
+        <div class="q-stem"><p>A bolsa de ar (airbag) de um automóvel funciona pela decomposição pirotécnica da azida de sódio, representada pela <strong>equação não balanceada</strong> abaixo. Após balancear a equação, determine qual deve ser a massa da pastilha comercial de azida com <span data-tex="90\%"></span> de pureza para inflar uma bolsa de <span data-tex="67{,}2\text{ litros}"></span> de <span data-tex="\text{N}_2"></span> nas CNTP:</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{NaN}_3) = 65\text{ g/mol}"></span> &nbsp;|&nbsp; Volume molar nas CNTP <span data-tex="= 22{,}4\text{ L/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-unbalanced">
+          <span class="eq-banner-lbl lbl-unbal">⚠️ Equação NÃO balanceada — balanceie antes de calcular</span>
+          <div class="eq-banner-math" data-tex="\text{NaN}_3(s) \longrightarrow \text{Na}(s) + \text{N}_2(g)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="130\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="144{,}4\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="162{,}5\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="195\text{ g}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="216{,}7\text{ g}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-11" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-11">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-11">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Balanceie a equação química (regra do MACHO)</strong><br>Na azida (NaN₃) temos <strong>3 átomos de N</strong> (ímpar), enquanto no gás N₂ temos <strong>2</strong> (par). Usamos o MMC(3, 2) = 6 para igualar o nitrogênio e depois acertamos o sódio (Na):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{NaN}_3 \longrightarrow \text{Na} + \mathbf{3}\,\text{N}_2"></div><span class="eq-note">2 × 3 = 6 N e 3 × 2 = 6 N</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{NaN}_3(s) \longrightarrow \mathbf{2}\,\text{Na}(s) + \mathbf{3}\,\text{N}_2(g)"></div><span class="eq-note">2 Na nos dois lados — balanceada!</span></div></div><div class="atom-section-lbl">Conferência de átomos após o balanceamento</div><table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Na (Sódio)</strong></td><td>2 × 1 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>N (Nitrogênio)</strong></td><td>2 × 3 = 6</td><td>3 × 2 = 6</td><td class="chk-ok">✓ Igual</td></tr></tbody></table></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Converta o volume de N₂ nas CNTP para mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{N}_2} = \frac{67{,}2\text{ L}}{22{,}4\text{ L/mol}} = \mathbf{3\text{ mols de }\text{N}_2}"></div><span class="eq-note">Gás necessário para o airbag</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Ache a massa de NaN₃ puro pela proporção balanceada (2 : 3)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ mols de }\text{NaN}_3 \;\longrightarrow\; 3\text{ mols de }\text{N}_2"></div><span class="eq-note">Proporção da equação balanceada</span></div><div class="eq-row"><div class="eq-math" data-tex="m_{\text{puro}} = 2\text{ mols} \times 65\text{ g/mol} = \mathbf{130\text{ g de }\text{NaN}_3\text{ puro}}"></div><span class="eq-note">Massa pura exigida</span></div></div></div></li><li class="step-item"><span class="step-badge">4</span><div class="step-body"><strong>Corrija para a pastilha comercial de 90% de pureza</strong><br>Como 130 g representam apenas 90% da pastilha (os outros 10% são impurezas), a massa total da pastilha precisa ser maior:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="0{,}90 \times m_{\text{pastilha}} = 130\text{ g}"></div><span class="eq-note">90% da pastilha = 130 g</span></div><div class="eq-row"><div class="eq-math" data-tex="m_{\text{pastilha}} = \frac{130}{0{,}90} \approx \mathbf{144{,}4\text{ g}}"></div><span class="eq-note">Massa da pastilha comercial</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) <span data-tex="144{,}4\text{ g}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q12" data-level="dificil" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 12</span>
+            <span class="q-tag lvl-dificil">Difícil</span>
+            <span class="q-tag">Balanceamento + Pureza + Rendimento</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q45</span>
+        </div>
+
+        <h2 class="q-title">Alto-Forno Siderúrgico — Redução da Hematita</h2>
+        <div class="q-stem"><p>Um alto-forno siderúrgico é alimentado com <span data-tex="10\text{ toneladas}"></span> de minério de ferro hematita contendo <span data-tex="70\%"></span> de <span data-tex="\text{Fe}_2\text{O}_3"></span> puro. A redução pelo monóxido de carbono opera com rendimento de <span data-tex="85\%"></span>, segundo a <strong>equação não balanceada</strong> abaixo. Após balancear a equação, determine a massa de ferro metálico (<span data-tex="\text{Fe}"></span>) obtida ao término da corrida:</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{Fe}_2\text{O}_3) = 160\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{Fe}) = 56\text{ g/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-unbalanced">
+          <span class="eq-banner-lbl lbl-unbal">⚠️ Equação NÃO balanceada — balanceie antes de calcular</span>
+          <div class="eq-banner-math" data-tex="\text{Fe}_2\text{O}_3 + \text{CO} \longrightarrow \text{Fe} + \text{CO}_2"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="2{,}94\text{ t}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="4{,}165\text{ t}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="4{,}90\text{ t}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="5{,}60\text{ t}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="7{,}00\text{ t}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-12" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-12">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-12">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Balanceie a equação química (MACHO)</strong><br>Fixando <strong>1</strong> em Fe₂O₃, colocamos <strong>2</strong> em Fe. Cada molécula de CO captura 1 átomo de O da hematita para virar CO₂; como a hematita cede <strong>3 oxigênios</strong>, precisamos de <strong>3 CO</strong> formando <strong>3 CO₂</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{Fe}_2\text{O}_3 + \mathbf{3}\,\text{CO} \longrightarrow \mathbf{2}\,\text{Fe} + \mathbf{3}\,\text{CO}_2"></div><span class="eq-note">Equação balanceada (1 : 3 : 2 : 3)</span></div></div><div class="atom-section-lbl">Conferência de átomos após o balanceamento</div><table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Fe (Ferro)</strong></td><td>1 × 2 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>C (Carbono)</strong></td><td>3 × 1 = 3</td><td>3 × 1 = 3</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>3 + 3 = 6</td><td>3 × 2 = 6</td><td class="chk-ok">✓ Igual</td></tr></tbody></table></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule a massa de hematita pura (70% de pureza)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="m_{\text{Fe}_2\text{O}_3\text{ puro}} = 0{,}70 \times 10\text{ t} = \mathbf{7\text{ t}}"></div><span class="eq-note">Somente a fração pura reage</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Calcule a massa teórica (100%) de ferro pela proporção molar (1 : 2)</strong><br>Como 1 mol de Fe₂O₃ (160 g) gera 2 mols de Fe (2 × 56 = 112 g), a mesma razão vale diretamente em toneladas:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="160\text{ t de }\text{Fe}_2\text{O}_3 \;\longrightarrow\; 112\text{ t de }\text{Fe}"></div><span class="eq-note">Proporção em massa (160 : 112)</span></div><div class="eq-row"><div class="eq-math" data-tex="7\text{ t de }\text{Fe}_2\text{O}_3 \;\longrightarrow\; m_{\text{teórica}}"></div><span class="eq-note">Regra de três direta</span></div><div class="eq-row"><div class="eq-math" data-tex="m_{\text{teórica}} = \frac{7 \times 112}{160} = \frac{784}{160} = \mathbf{4{,}90\text{ t de }\text{Fe}}"></div><span class="eq-note">Produção se rendimento fosse 100%</span></div></div></div></li><li class="step-item"><span class="step-badge">4</span><div class="step-body"><strong>Aplique o rendimento real de 85% do alto-forno</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="m_{\text{real}} = 0{,}85 \times 4{,}90\text{ t} = \mathbf{4{,}165\text{ t de }\text{Fe}}"></div><span class="eq-note">Massa efetivamente obtida</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) <span data-tex="4{,}165\text{ t}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q13" data-level="dificil" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 13</span>
+            <span class="q-tag lvl-dificil">Difícil</span>
+            <span class="q-tag">Balanceamento + Massa–Volume</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q51</span>
+        </div>
+
+        <h2 class="q-title">Submarinos e Estações Espaciais — Regeneração de O₂</h2>
+        <div class="q-stem"><p>Em submarinos nucleares e estações espaciais, o dióxido de carbono exalado pelos tripulantes é absorvido por superóxido de potássio (<span data-tex="\text{KO}_2"></span>), regenerando gás oxigênio respirável conforme a <strong>equação não balanceada</strong> abaixo. Após balancear a equação, determine o volume de gás oxigênio (<span data-tex="\text{O}_2"></span>) liberado nas CNTP ao absorver <span data-tex="440\text{ g}"></span> de <span data-tex="\text{CO}_2"></span>:</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{CO}_2) = 44\text{ g/mol}"></span> &nbsp;|&nbsp; Volume molar nas CNTP <span data-tex="= 22{,}4\text{ L/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-unbalanced">
+          <span class="eq-banner-lbl lbl-unbal">⚠️ Equação NÃO balanceada — balanceie antes de calcular</span>
+          <div class="eq-banner-math" data-tex="\text{KO}_2(s) + \text{CO}_2(g) \longrightarrow \text{K}_2\text{CO}_3(s) + \text{O}_2(g)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="112\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="224\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="336\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="448\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="672\text{ L}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-13" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-13">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-13">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Balanceie a equação química (MACHO + eliminação de fração)</strong><br>Fixando <strong>1</strong> em K₂CO₃, acertamos Metal (K → 2 KO₂) e Carbono (C → 1 CO₂). Depois contamos os oxigênios:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{KO}_2 + \mathbf{1}\,\text{CO}_2 \longrightarrow \mathbf{1}\,\text{K}_2\text{CO}_3 + \text{O}_2"></div><span class="eq-note">Reagentes: 4 + 2 = 6 O; em K₂CO₃ há 3 O</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{O faltantes} = 6 - 3 = 3 \implies \mathbf{\frac{3}{2}}\,\text{O}_2"></div><span class="eq-note">Passo intermediário fracionário</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{4}\,\text{KO}_2(s) + \mathbf{2}\,\text{CO}_2(g) \longrightarrow \mathbf{2}\,\text{K}_2\text{CO}_3(s) + \mathbf{3}\,\text{O}_2(g)"></div><span class="eq-note">Multiplica tudo por 2 → inteiros!</span></div></div><div class="atom-section-lbl">Conferência de átomos após o balanceamento</div><table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>K (Potássio)</strong></td><td>4 × 1 = 4</td><td>2 × 2 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>C (Carbono)</strong></td><td>2 × 1 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>8 + 4 = 12</td><td>6 + 6 = 12</td><td class="chk-ok">✓ Igual</td></tr></tbody></table></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Converta a massa de CO₂ absorvida para mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{CO}_2} = \frac{440\text{ g}}{44\text{ g/mol}} = \mathbf{10\text{ mols de }\text{CO}_2}"></div><span class="eq-note">Quantidade absorvida</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Ache os mols de O₂ pela proporção balanceada (2 : 3) e converta para CNTP</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ mols de }\text{CO}_2 \;\longrightarrow\; 3\text{ mols de }\text{O}_2"></div><span class="eq-note">Proporção da equação balanceada</span></div><div class="eq-row"><div class="eq-math" data-tex="n_{\text{O}_2} = 10 \times \frac{3}{2} = \mathbf{15\text{ mols de }\text{O}_2}"></div><span class="eq-note">Oxigênio regenerado</span></div><div class="eq-row"><div class="eq-math" data-tex="V_{\text{O}_2} = 15\text{ mols} \times 22{,}4\text{ L/mol} = \mathbf{336\text{ L}}"></div><span class="eq-note">Volume nas CNTP</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="336\text{ L}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q14" data-level="dificil" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 14</span>
+            <span class="q-tag lvl-dificil">Difícil</span>
+            <span class="q-tag">Balanceamento + Limitante e Excesso</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q55</span>
+        </div>
+
+        <h2 class="q-title">Forno Elétrico — Produção de Carbeto de Silício</h2>
+        <div class="q-stem"><p>O carbeto de silício (<span data-tex="\text{SiC}"></span>, carborundeto), um dos materiais sintéticos mais duros conhecidos, é produzido em forno elétrico a 2000 °C segundo a <strong>equação não balanceada</strong> abaixo. Após balancear a equação, ao reagir <span data-tex="60\text{ kg}"></span> de sílica (<span data-tex="\text{SiO}_2"></span>) com <span data-tex="48\text{ kg}"></span> de carbono (<span data-tex="\text{C}"></span>), qual o reagente em excesso e qual a massa teórica de carbeto de silício gerada?</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{SiO}_2) = 60\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{C}) = 12\text{ g/mol}"></span> &nbsp;|&nbsp; <span data-tex="M(\text{SiC}) = 40\text{ g/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-unbalanced">
+          <span class="eq-banner-lbl lbl-unbal">⚠️ Equação NÃO balanceada — balanceie antes de calcular</span>
+          <div class="eq-banner-math" data-tex="\text{SiO}_2 + \text{C} \longrightarrow \text{SiC} + \text{CO}"></div>
+        </div>
+
+        <div class="options-grid-1">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">A sílica está em excesso; formam-se <span data-tex="40\text{ kg}"></span> de <span data-tex="\text{SiC}"></span>.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">O carbono está em excesso (sobram <span data-tex="12\text{ kg}"></span>); formam-se <span data-tex="40\text{ kg}"></span> de <span data-tex="\text{SiC}"></span>.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">O carbono é limitante; formam-se <span data-tex="30\text{ kg}"></span> de <span data-tex="\text{SiC}"></span>.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">Reagentes em proporção exata; formam-se <span data-tex="80\text{ kg}"></span> de <span data-tex="\text{SiC}"></span>.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">A sílica é limitante; formam-se <span data-tex="60\text{ kg}"></span> de <span data-tex="\text{SiC}"></span>.</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-14" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-14">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-14">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Balanceie a equação química (atenção ao Carbono nos dois produtos!)</strong><br>Fixando <strong>1</strong> em SiO₂, temos <strong>1 Si</strong> (→ 1 SiC) e <strong>2 O</strong> (→ 2 CO). Agora somamos todos os carbonos nos produtos: 1 C (em SiC) + 2 C (em 2 CO) = <strong>3 C</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{SiO}_2 + \mathbf{3}\,\text{C} \longrightarrow \mathbf{1}\,\text{SiC} + \mathbf{2}\,\text{CO}"></div><span class="eq-note">Equação balanceada (1 : 3 : 1 : 2)</span></div></div><div class="atom-section-lbl">Conferência de átomos após o balanceamento</div><table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>Si (Silício)</strong></td><td>1 × 1 = 1</td><td>1 × 1 = 1</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>1 × 2 = 2</td><td>2 × 1 = 2</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>C (Carbono)</strong></td><td>3 × 1 = 3</td><td>1 + 2 = 3</td><td class="chk-ok">✓ Igual</td></tr></tbody></table></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Converta as massas iniciais para mols (60 kg = 60 000 g; 48 kg = 48 000 g)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{SiO}_2} = \frac{60\,000\text{ g}}{60\text{ g/mol}} = \mathbf{1\,000\text{ mols de }\text{SiO}_2}"></div><span class="eq-note">Sílica disponível</span></div><div class="eq-row"><div class="eq-math" data-tex="n_{\text{C}} = \frac{48\,000\text{ g}}{12\text{ g/mol}} = \mathbf{4\,000\text{ mols de }\text{C}}"></div><span class="eq-note">Carbono disponível</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Identifique o limitante e o excesso pela proporção 1 : 3</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="1\,000\text{ mols de }\text{SiO}_2 \;\text{consomem}\; 3 \times 1\,000 = \mathbf{3\,000\text{ mols de }\text{C}}"></div><span class="eq-note">SiO₂ é o limitante</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Sobra de C} = 4\,000 - 3\,000 = 1\,000\text{ mols} \implies 1\,000 \times 12\text{ g} = \mathbf{12\text{ kg}}"></div><span class="eq-note">Carbono em excesso</span></div></div></div></li><li class="step-item"><span class="step-badge">4</span><div class="step-body"><strong>Calcule a massa de SiC produzida a partir do limitante (SiO₂)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="1\text{ mol de }\text{SiO}_2 \;\longrightarrow\; 1\text{ mol de }\text{SiC} \implies n_{\text{SiC}} = 1\,000\text{ mols}"></div><span class="eq-note">Proporção 1 : 1</span></div><div class="eq-row"><div class="eq-math" data-tex="m_{\text{SiC}} = 1\,000\text{ mols} \times 40\text{ g/mol} = 40\,000\text{ g} = \mathbf{40\text{ kg}}"></div><span class="eq-note">Massa de carbeto de silício</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) O carbono está em excesso (sobram <span data-tex="12\text{ kg}"></span>); formam-se <span data-tex="40\text{ kg}"></span> de <span data-tex="\text{SiC}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q15" data-level="dificil" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 15</span>
+            <span class="q-tag lvl-dificil">Difícil</span>
+            <span class="q-tag">Balanceamento + Volume Total de Gases</span>
+          </div>
+          <span class="q-source">Acervo Mob.me · EM-QUI-C18-q56</span>
+        </div>
+
+        <h2 class="q-title">Maçarico de Solda — Combustão do Acetileno</h2>
+        <div class="q-stem"><p>A combustão completa do gás acetileno em maçaricos de solda atinge temperaturas superiores a 3000 °C, conforme a <strong>equação não balanceada</strong> abaixo. Após balancear a equação, para queimar completamente <span data-tex="52\text{ g}"></span> de acetileno (<span data-tex="\text{C}_2\text{H}_2"></span>), qual o volume <strong>total</strong> de gases produtos (<span data-tex="\text{CO}_2 + \text{H}_2\text{O}"></span>) recolhido nas CNTP?</p><p class="given-line"><strong>Dados:</strong> <span data-tex="M(\text{C}_2\text{H}_2) = 26\text{ g/mol}"></span> &nbsp;|&nbsp; Volume molar nas CNTP <span data-tex="= 22{,}4\text{ L/mol}"></span>.</p></div>
+
+        <div class="eq-banner eq-unbalanced">
+          <span class="eq-banner-lbl lbl-unbal">⚠️ Equação NÃO balanceada — balanceie antes de calcular</span>
+          <div class="eq-banner-math" data-tex="\text{C}_2\text{H}_2(g) + \text{O}_2(g) \longrightarrow \text{CO}_2(g) + \text{H}_2\text{O}(g)"></div>
+        </div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="44{,}8\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="89{,}6\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="134{,}4\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="179{,}2\text{ L}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="224{,}0\text{ L}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-15" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-15">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-15">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Balanceie a combustão do acetileno (C → H → O + eliminação de fração)</strong><br>Fixando <strong>1</strong> para C₂H₂, temos 2 C (→ 2 CO₂) e 2 H (→ 1 H₂O). Somando o oxigênio dos produtos: (2 × 2) + 1 = <strong>5 O</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\mathbf{1}\,\text{C}_2\text{H}_2 + \mathbf{\frac{5}{2}}\,\text{O}_2 \longrightarrow \mathbf{2}\,\text{CO}_2 + \mathbf{1}\,\text{H}_2\text{O}"></div><span class="eq-note">5 O ÷ 2 = 5/2 de O₂</span></div><div class="eq-row"><div class="eq-math" data-tex="\mathbf{2}\,\text{C}_2\text{H}_2(g) + \mathbf{5}\,\text{O}_2(g) \longrightarrow \mathbf{4}\,\text{CO}_2(g) + \mathbf{2}\,\text{H}_2\text{O}(g)"></div><span class="eq-note">Multiplica tudo por 2 → inteiros!</span></div></div><div class="atom-section-lbl">Conferência de átomos após o balanceamento</div><table class="atom-table" aria-label="Conferência de átomos"><thead><tr><th>Elemento</th><th>Reagentes (esquerda)</th><th>Produtos (direita)</th><th>Balanço</th></tr></thead><tbody><tr><td><strong>C (Carbono)</strong></td><td>2 × 2 = 4</td><td>4 × 1 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>H (Hidrogênio)</strong></td><td>2 × 2 = 4</td><td>2 × 2 = 4</td><td class="chk-ok">✓ Igual</td></tr><tr><td><strong>O (Oxigênio)</strong></td><td>5 × 2 = 10</td><td>8 + 2 = 10</td><td class="chk-ok">✓ Igual</td></tr></tbody></table></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Converta a massa de acetileno queimada para mols</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="n_{\text{C}_2\text{H}_2} = \frac{52\text{ g}}{26\text{ g/mol}} = \mathbf{2\text{ mols de }\text{C}_2\text{H}_2}"></div><span class="eq-note">Coincide com o coeficiente 2!</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Some os mols de TODOS os gases produtos e converta para CNTP</strong><br>Atenção: a pergunta pede o volume <strong>total</strong> dos gases produtos (CO₂ + H₂O vapor):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2\text{ mols de }\text{C}_2\text{H}_2 \;\longrightarrow\; 4\text{ mols de }\text{CO}_2 + 2\text{ mols de }\text{H}_2\text{O}(g)"></div><span class="eq-note">Total = 4 + 2 = 6 mols gasosos</span></div><div class="eq-row"><div class="eq-math" data-tex="V_{\text{total}} = 6\text{ mols} \times 22{,}4\text{ L/mol} = \mathbf{134{,}4\text{ L}}"></div><span class="eq-note">Volume gasoso total nas CNTP</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="134{,}4\text{ L}"></span>.</div>
+        </div>
+      </article>
+    </div>
+
+    <section class="gabarito-card" id="gabarito">
+      <h2>📋 Gabarito Oficial Consolidado (15 Questões)</h2>
+      <div class="gabarito-grid"><div class="gab-item"><strong>Q01 (F)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q02 (F)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q03 (F)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q04 (F)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q05 (F)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q06 (M)</strong><span>Letra d</span></div><div class="gab-item"><strong>Q07 (M)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q08 (M)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q09 (M)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q10 (M)</strong><span>Letra a</span></div><div class="gab-item"><strong>Q11 (D)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q12 (D)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q13 (D)</strong><span>Letra c</span></div><div class="gab-item"><strong>Q14 (D)</strong><span>Letra b</span></div><div class="gab-item"><strong>Q15 (D)</strong><span>Letra c</span></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Educamob Escola Digital · Mob.me</strong> — Cálculo Estequiométrico.<br>
+      15 questões selecionadas do acervo oficial Mob.me (5 fáceis, 5 médias e 5 difíceis com balanceamento obrigatório).
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const THEME_KEY = 'educamob_theme_v1';
+      const userAnswers = {};
+
+      function renderAllMath() {
+        if (!window.katex) return;
+        document.querySelectorAll('[data-tex]').forEach(el => {
+          const tex = el.getAttribute('data-tex');
+          if (!tex) return;
+          try {
+            window.katex.render(tex, el, { throwOnError: false, displayMode: false });
+          } catch (_) {
+            el.textContent = tex;
+          }
+        });
+      }
+      if (document.readyState === 'complete') renderAllMath();
+      else window.addEventListener('load', renderAllMath);
+
+      if (localStorage.getItem(THEME_KEY) === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+      function syncThemeBtn() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.getElementById('btn-theme').textContent = dark ? '☀️ Claro' : '🌙 Escuro';
+      }
+      document.getElementById('btn-theme').addEventListener('click', () => {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (dark) { document.documentElement.removeAttribute('data-theme'); localStorage.setItem(THEME_KEY, 'light'); }
+        else { document.documentElement.setAttribute('data-theme', 'dark'); localStorage.setItem(THEME_KEY, 'dark'); }
+        syncThemeBtn();
+      });
+      document.getElementById('btn-print').addEventListener('click', () => window.print());
+
+      function setAllResolutions(open) {
+        document.querySelectorAll('.res-box').forEach(b => b.classList.toggle('open', open));
+        document.querySelectorAll('.res-toggle').forEach(b => b.textContent = open ? 'Ocultar resolução' : 'Ver resolução passo a passo');
+        document.getElementById('mode-estudo').classList.toggle('active', open);
+        document.getElementById('mode-pratica').classList.toggle('active', !open);
+      }
+      document.getElementById('mode-estudo').addEventListener('click', () => setAllResolutions(true));
+      document.getElementById('mode-pratica').addEventListener('click', () => setAllResolutions(false));
+
+      document.querySelectorAll('.seg-btn[data-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const f = btn.dataset.filter;
+          document.querySelectorAll('.seg-btn[data-filter]').forEach(b => b.classList.toggle('active', b === btn));
+          document.querySelectorAll('.q-card').forEach(card => {
+            card.classList.toggle('hidden', f !== 'todos' && card.dataset.level !== f);
+          });
+        });
+      });
+
+      document.querySelectorAll('.res-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.target);
+          const isOpen = target.classList.toggle('open');
+          btn.textContent = isOpen ? 'Ocultar resolução' : 'Ver resolução passo a passo';
+        });
+      });
+
+      function updateScore() {
+        const ok = Object.values(userAnswers).filter(Boolean).length;
+        document.getElementById('stat-score').textContent = `${ok}/15`;
+      }
+
+      document.querySelectorAll('.q-card[data-answer]').forEach(card => {
+        const correct = card.dataset.answer;
+        const qId = card.id.replace('q', '');
+        const fb = document.getElementById('fb-' + qId);
+        const buttons = card.querySelectorAll('.opt-btn');
+
+        buttons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const chosen = btn.dataset.opt;
+            userAnswers[qId] = (chosen === correct);
+            updateScore();
+            buttons.forEach(b => {
+              b.classList.remove('is-correct', 'is-wrong');
+              if (b.dataset.opt === correct) b.classList.add('is-correct');
+              else if (b.dataset.opt === chosen && chosen !== correct) b.classList.add('is-wrong');
+            });
+            if (chosen === correct) {
+              fb.className = 'opt-feedback ok';
+              fb.textContent = '✓ Resposta correta! Gabarito: alternativa ' + correct.toLowerCase() + ').';
+            } else {
+              fb.className = 'opt-feedback err';
+              fb.textContent = '✕ Você marcou ' + chosen.toLowerCase() + '). A correta é a alternativa ' + correct.toLowerCase() + ') — confira a resolução abaixo!';
+            }
+            const resBox = document.getElementById('res-' + qId);
+            if (resBox && !resBox.classList.contains('open')) {
+              resBox.classList.add('open');
+              const tog = card.querySelector('.res-toggle');
+              if (tog) tog.textContent = 'Ocultar resolução';
+            }
+          });
+        });
+      });
+
+      syncThemeBtn();
+    })();
+  </script>
+</body>
+</html>

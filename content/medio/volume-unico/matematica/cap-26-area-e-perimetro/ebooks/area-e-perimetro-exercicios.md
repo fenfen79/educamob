@@ -198,7 +198,7 @@ e) Quadrados, hexágonos regulares e octógonos regulares.
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** O perímetro de uma figura retangular corresponde à soma dos comprimentos de todos os seus quatro lados externos: $P = 2 \cdot (b + h)$. Substituindo as dimensões fornecidas, temos $P = 2 \cdot (28 + 15) = 2 \cdot 43 = 86\text{ metros}$. Portanto, são necessários $86\text{ metros}$ de faixa emborrachada.
 
 **Questão 2**
@@ -274,7 +274,7 @@ e) Quadrados, hexágonos regulares e octógonos regulares.
 **Resolução:** O triângulo equilátero possui todos os três lados com medidas rigorosamente idênticas. Assim, o seu perímetro é dado por $p = 3 \cdot l$. Para determinar a medida de cada lado individual, divide-se o perímetro por 3: $l = \frac{27}{3} = 9\text{ metros}$.
 
 **Questão 20**
-**Gabarito:** a
+**Gabarito:** A
 **Resolução:** Para que um polígono regular realize uma tesselação pura no plano, seu ângulo interno $a_i$ deve ser um divisor exato de $360^\circ$. Os únicos polígonos regulares que atendem a essa restrição geométrica são: o triângulo equilátero ($a_i = 60^\circ$, onde $6 \cdot 60^\circ = 360^\circ$), o quadrado ($a_i = 90^\circ$, onde $4 \cdot 90^\circ = 360^\circ$) e o hexágono regular ($a_i = 120^\circ$, onde $3 \cdot 120^\circ = 360^\circ$). Polígonos como o pentágono regular ($a_i = 108^\circ$) ou octógono regular ($a_i = 135^\circ$) não dividem $360^\circ$ de forma inteira e não pavimentam sozinhos o plano.
 
 ## Nível Intermediário<!-- id: q21 | tipo: multipla-escolha | habilidade: EM13MAT308 | dificuldade: intermediario | objeto: area-e-perimetro -->
@@ -480,7 +480,7 @@ e) Um decágono regular, um hexágono regular e um quadrado
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** b
+**Gabarito:** B
 **Resolução:** 
 O perímetro do hexágono regular é $p = 36\text{ metros}$.
 Como o polígono possui 6 lados congruentes, o comprimento de cada lado mede:
@@ -727,7 +727,7 @@ O polígono regular cujo ângulo interno mede exatamente $60^\circ$ é o triâng
 $a_3 = \frac{180^\circ(3 - 2)}{3} = 60^\circ$.
 
 **Questão 40**
-**Gabarito:** e
+**Gabarito:** E
 **Resolução:** 
 Avaliando a soma dos ângulos internos que concorrem em um vértice para cada alternativa:
 a) Dois octógonos e um quadrado: $2 \cdot 135^\circ + 90^\circ = 270^\circ + 90^\circ = 360^\circ$ (possível).
@@ -948,7 +948,7 @@ e) $R = 157\text{ m}\text{ e }\text{Área} = 38.686\text{ m}^2$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** D
 - **Etapa 1:** Modelagem analítica da função de área sob restrição perimétrica. Denotando as dimensões do retângulo por $x$ para os dois lados perpendiculares ao rio e $y$ para o lado paralelo ao rio, o perímetro de cerca é $2x + y = 120\text{ m}$, o que fornece a relação linear $y = 120 - 2x$. A área da reserva é dada pelo produto das dimensões: $A(x) = x \cdot y = x(120 - 2x) = -2x^2 + 120x$.
 - **Etapa 2:** Otimização quadrática e cálculo da área máxima. A função $A(x)$ é uma parábola com concavidade voltada para baixo. O ponto de máximo ocorre no vértice da parábola: $x_v = -\frac{b}{2a} = -\frac{120}{2(-2)} = 30\text{ metros}$. Consequentemente, a dimensão paralela ao rio é $y = 120 - 2(30) = 60\text{ metros}$. A área máxima alcançada é $A_{max} = 30\text{ m} \times 60\text{ m} = 1800\text{ m}^2$.
 

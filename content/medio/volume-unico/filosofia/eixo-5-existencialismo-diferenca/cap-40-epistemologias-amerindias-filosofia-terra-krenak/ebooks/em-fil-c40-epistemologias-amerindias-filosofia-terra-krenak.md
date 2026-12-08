@@ -52,7 +52,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 40: Epistemologias Ameríndias e Filosofias da Terra
+# Epistemologias Ameríndias e Filosofias da Terra
 
 Durante séculos, a Modernidade ocidental estruturou seu modelo civilizatório e suas certezas científicas em torno de uma cisão ontológica radical formulada no século XVII por René Descartes e francis Bacon: a separação irreconciliável entre a humanidade consciente (*res cogitans*) e a natureza material inerte (*res extensa*). Sob esse paradigma antropocêntrico, os seres humanos foram proclamados "senhores e possuidores da natureza", enquanto a Terra, as florestas, as montanhas, os rios e os animais não-humanos foram rebaixados à condição de meros "recursos naturais", estoques de matéria-prima desprovidos de alma, dignidade ética ou subjetividade, postos à disposição da exploração técnico-econômica ilimitada pelo capital global.
 

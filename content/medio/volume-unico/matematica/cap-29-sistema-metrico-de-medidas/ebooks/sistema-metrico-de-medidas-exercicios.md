@@ -527,7 +527,7 @@ e) $60^\circ\alpha$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** D
 **Resolução:**
 1. Conversão do tempo operacional de horas para segundos:
 $\Delta t = 8\text{ h} \times 3.600\text{ s/h} = 28.800\text{ segundos}$.
@@ -768,7 +768,7 @@ Sendo $1\text{ macrogota} = 3\text{ microgotas}$ (ou $1\text{ mL} = 60\text{ mic
 $\text{Microgotas/min} = 25 \times 3 = 75\text{ microgotas por minuto}$.
 
 **Questão 40**
-**Gabarito:** c
+**Gabarito:** D
 **Resolução:**
 1. Montagem da relação de interpolação linear entre as escalas Celsius ($^\circ\text{C}$) e Alpha ($^\circ\alpha$):
 $\frac{T_\alpha - T_{\text{fusão},\alpha}}{T_{\text{ebulição},\alpha} - T_{\text{fusão},\alpha}} = \frac{T_C - T_{\text{fusão},C}}{T_{\text{ebulição},C} - T_{\text{fusão},C}}$
@@ -1065,7 +1065,7 @@ e) Saldo líquido de $9,6 \times 10^7 \text{ m}^3$; há transbordamento severo c
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** D
 - **Etapa 1:** Determinação das equações dimensionais de base: A partir da gravitação de Newton, $[F] = \text{M} \text{L} \text{T}^{-2} = [G] \frac{\text{M}^2}{\text{L}^2} \implies [G] = \text{M}^{-1} \text{L}^3 \text{T}^{-2}$. Para as demais constantes: $[c] = \text{L} \text{T}^{-1}$ e $[\hbar] = \text{M} \text{L}^2 \text{T}^{-1}$.
 - **Etapa 2:** Montagem do sistema dimensional para $\ell_P = G^\alpha c^\beta \hbar^\gamma$: $\text{L}^1 = (\text{M}^{-1} \text{L}^3 \text{T}^{-2})^\alpha (\text{L} \text{T}^{-1})^\beta (\text{M} \text{L}^2 \text{T}^{-1})^\gamma = \text{M}^{-\alpha + \gamma} \text{L}^{3\alpha + \beta + 2\gamma} \text{T}^{-2\alpha - \beta - \gamma}$. Igualando os expoentes: para $\text{M} \implies -\alpha + \gamma = 0 \therefore \gamma = \alpha$; para $\text{T} \implies -2\alpha - \beta - \gamma = 0 \therefore \beta = -3\alpha$; para $\text{L} \implies 3\alpha + (-3\alpha) + 2\alpha = 1 \therefore 2\alpha = 1 \implies \alpha = 1/2$. Logo, $\gamma = 1/2$ e $\beta = -3/2$. A soma resulta em $\alpha + \beta + \gamma = 1/2 - 3/2 + 1/2 = -1/2$.
 
@@ -1160,7 +1160,7 @@ e) Saldo líquido de $9,6 \times 10^7 \text{ m}^3$; há transbordamento severo c
 - **Etapa 2:** Identificação da correspondência física com o momento angular: O momento angular mecânico de um corpo pontual em órbita é definido por $\vec{L} = \vec{r} \times \vec{p}$, cuja fórmula dimensional é $[L] = [r] \cdot [p] = \text{L} \cdot (\text{M} \text{L} \text{T}^{-1}) = \text{M} \text{L}^2 \text{T}^{-1}$. Constata-se que a constante de Planck possui estruturalmente a mesma dimensão física de momento angular (ou ação).
 
 **Questão 60**
-**Gabarito:** A
+**Gabarito:** D
 - **Etapa 1:** Modelagem do balanço hídrico na represa: A chuva acumulada é de $h = 120 \text{ mm} = 0,12 \text{ m}$ em $t = 20 \text{ h} = 72.000 \text{ s}$. O volume afluente direto pelo espelho d'água ($80 \text{ km}^2$) é $V_1 = 80 \times 10^6 \times 0,12 = 9,6 \times 10^6 \text{ m}^3$. Da bacia terrestre restante ($1120 \text{ km}^2$), com $50\%$ de escoamento, o volume afluente é $V_2 = 1120 \times 10^6 \times 0,12 \times 0,50 = 67,2 \times 10^6 \text{ m}^3$. O total afluente é $V_{\text{afl}} = 9,6 \times 10^6 + 67,2 \times 10^6 = 76,8 \times 10^6 \text{ m}^3$.
 - **Etapa 2:** Dedução do volume turbinado e análise de segurança operacional: A vazão de turbinamento de $400 \text{ m}^3/\text{s}$ descarrega no período $V_{\text{turb}} = 400 \times 72.000 = 28,8 \times 10^6 \text{ m}^3$. O saldo líquido acumulado é $\Delta V = 76,8 \times 10^6 - 28,8 \times 10^6 = 48,0 \times 10^6 \text{ m}^3 = 4,8 \times 10^7 \text{ m}^3$. Como o volume de espera disponível para segurança é de $7,2 \times 10^7 \text{ m}^3$ e $4,8 \times 10^7 < 7,2 \times 10^7$, o reservatório absorve o evento sem risco de transbordamento.
 

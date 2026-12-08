@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 14: Pedologia: Formação dos Solos, Horizontes e Tipos de Solo no Brasil
+# Pedologia: Formação dos Solos, Horizontes e Tipos de Solo no Brasil
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

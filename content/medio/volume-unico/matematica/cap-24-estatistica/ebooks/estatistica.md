@@ -12,7 +12,7 @@ palavras_chave: ["Estatística", "Frequência", "Histograma", "Boxplot", "Variâ
 fonte_bibliografica: "BNCC; DANTE; IEZZI; TRIOLA; BUSSAB"
 ---
 
-# Capítulo 24: Estatística
+# Estatística
 
 ## Conceitos
 

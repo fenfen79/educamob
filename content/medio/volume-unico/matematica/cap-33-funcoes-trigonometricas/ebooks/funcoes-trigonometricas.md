@@ -12,6 +12,8 @@ palavras_chave: ["Função Seno", "Função Cosseno", "Função Tangente", "Per�
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Iezzi, G. Fundamentos de Matemática Elementar; Dante, L. R. Matemática; Guidorizzi, H. L. Um Curso de Cálculo; Lima, E. L. A Matemática do Ensino Médio."
 ---
 
+# As funções trigonométricas e seus gráficos
+
 ## Conceitos
 
 A trigonometria, em sua formulação analítica avançada, transcende o estudo clássico das proporções métricas em triângulos retângulos para se consolidar como o estudo sistemático das funções circulares. O arcabouço teórico que fundamenta as funções trigonométricas repousa sobre a construção geométrica do ciclo trigonométrico. Define-se o ciclo trigonométrico como uma circunferência de raio unitário ($r = 1$), rigorosamente centrada na origem do sistema de coordenadas cartesianas ortogonais planas ($O(0, 0)$). Neste espaço, a posição de qualquer ponto $P(x, y)$ sobre a circunferência é unicamente determinada pelo arco orientado cujo comprimento é dado por um número real $\alpha$, correspondendo à medida do ângulo central em radianos.

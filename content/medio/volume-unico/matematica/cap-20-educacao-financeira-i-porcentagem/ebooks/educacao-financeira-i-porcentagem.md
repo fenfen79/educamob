@@ -12,6 +12,8 @@ palavras_chave: ["Porcentagem", "Desconto", "Aumento", "ICMS", "Matemática Fina
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC)"
 ---
 
+# Educação Financeira I - Porcentagem
+
 ## Conceitos
 
 A compreensão do conceito de porcentagem é, indubitavelmente, um dos pilares mais fundamentais e ubíquos da matemática elementar e da educação financeira contemporânea. A palavra "porcentagem" deriva do latim *per centum*, que significa literalmente "por um cento" ou "a cada centena". Este conceito matemático essencial atua como uma ferramenta padronizada e universal para expressar razões, proporções e frações em relação a uma base fixa e imutável de 100 unidades. Ao padronizar a base de comparação para o número 100, a porcentagem simplifica extraordinariamente a avaliação e a justaposição de quantidades díspares, facilitando a tomada de decisões tanto no cotidiano civil quanto nas complexas esferas da economia macro e microeconômica.

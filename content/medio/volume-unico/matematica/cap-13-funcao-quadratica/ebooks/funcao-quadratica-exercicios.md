@@ -218,7 +218,7 @@ e) $-9 < x < 9$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** D
 **Resolução:** A definição estrita de função quadrática exige $f(x) = ax^2 + bx + c$ com $a \neq 0$. Se $a = 0$, o termo de segundo grau $ax^2$ anula-se, e a expressão reduz-se a uma função afim ou constante ($f(x) = bx + c$). Os coeficientes $b$ e $c$ podem ser nulos, e o discriminante pode assumir qualquer valor real.
 
 **Questão 2**
@@ -500,7 +500,7 @@ e) $20$ metros e $15$ metros, com área máxima de $300\text{ m}^2$.
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** B
 **Resolução:** A função de lucro mensal é uma parábola com concavidade voltada para baixo, pois o coeficiente quadrático é negativo ($a = -1 < 0$). O ponto de lucro máximo é obtido nas coordenadas do vértice $V(q_v, L_v)$. A quantidade $q_v$ que maximiza o lucro é dada pela abscissa do vértice:
 $q_v = -\frac{b}{2a} = -\frac{60}{2(-1)} = \frac{-60}{-2} = 30\text{ unidades}$.
 Substituindo $q_v = 30$ na lei de formação do lucro para encontrar o lucro máximo:
@@ -924,7 +924,7 @@ e) $a < \frac{5}{4}$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** B
 - **Etapa 1:** Identificação do discriminante e das condições para raízes reais positivas. O discriminante é $\Delta = [-2(m-1)]^2 - 4(1)(m^2 - 2m - 3) = 4(m^2 - 2m + 1) - 4(m^2 - 2m - 3) = 16 > 0$, logo a função possui duas raízes reais e distintas para qualquer valor de $m$.
 - **Etapa 2:** Determinação explícita das raízes e imposição de positividade estrita. Pela fórmula resolutiva, $x = \frac{2(m-1) \pm 4}{2} = m - 1 \pm 2$. As raízes são $x_1 = m - 3$ e $x_2 = m + 1$. Impondo que ambas sejam estritamente positivas: $m - 3 > 0 \implies m > 3$ e $m + 1 > 0 \implies m > -1$. A interseção dessas condições resulta em $m > 3$, ou seja, $m \in (3, +\infty)$.
 

@@ -12,7 +12,7 @@ palavras_chave: ["Lógica", "Tabela-Verdade", "Conectivos", "Proposições", "Ra
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); DANTE, Luiz Roberto; IEZZI, Gelson"
 ---
 
-# Capítulo 2: Lógica Proposicional
+# Lógica Proposicional
 
 ## Conceitos
 

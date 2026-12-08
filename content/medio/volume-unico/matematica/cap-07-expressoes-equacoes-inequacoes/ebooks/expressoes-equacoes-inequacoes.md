@@ -12,6 +12,8 @@ palavras_chave: ["Expressões Algébricas", "Equações Lineares", "Inequações
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Fundamentos de Matemática Elementar; Matemática: Ciência e Aplicações; Matemática Ensino Médio; Matemática Paiva"
 ---
 
+# Expressões, Equações e Inequações Lineares
+
 ## Conceitos
 
 A Álgebra representa um dos pilares mais fundamentais e abstratos da Matemática, funcionando como uma ponte entre a aritmética básica e a modelagem matemática avançada. O domínio desta área é imprescindível para a compreensão de fenômenos complexos, permitindo que quantidades desconhecidas sejam manipuladas com o mesmo rigor estrutural aplicado aos números conhecidos. O escopo deste documento abordará as fundações teóricas das expressões algébricas, passando para as sentenças matemáticas fechadas sob a forma de equações lineares e inequações, culminando na tradução geométrica destas estruturas por meio do plano cartesiano. O tratamento será exaustivo, priorizando a dedução lógica e a análise estrutural em detrimento da mera memorização mecânica.

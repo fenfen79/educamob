@@ -12,6 +12,8 @@ palavras_chave: ["Números Complexos", "Unidade Imaginária", "Plano de Argand-G
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Iezzi, G. Fundamentos de Matemática Elementar; Lima, E. L. A Matemática do Ensino Médio."
 ---
 
+# Números Complexos
+
 ## Conceitos
 
 O conjunto dos números complexos, universalmente denotado pelo símbolo matemático $\mathbb{C}$, representa uma das construções teóricas mais profundas, elegantes e estruturalmente formidáveis em toda a história da matemática pura. Historicamente, a imperiosa necessidade de transpor as limitações e fronteiras estritas impostas pelo conjunto dos números reais ($\mathbb{R}$) não se originou, como é frequentemente ensinado de maneira anacrônica nos ciclos básicos da educação, da tentativa de solucionar equações quadráticas com discriminantes negativos (como o clássico e singelo exemplo da equação $x^2 + 1 = 0$). O verdadeiro motor intelectual que forçou a aceitação formal e sistemática das chamadas quantidades "imaginárias" derivou do estudo obstinado, minucioso e exaustivo voltado à resolução de equações polinomiais de terceiro grau, as célebres equações cúbicas. 

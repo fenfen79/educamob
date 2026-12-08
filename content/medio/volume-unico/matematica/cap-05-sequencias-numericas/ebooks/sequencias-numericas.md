@@ -11,7 +11,7 @@ status_de_revisao: "Produzido"
 palavras_chave: ["Progressão Aritmética", "Progressão Geométrica", "Sequência", "Termo Geral", "Soma de Termos", "Interpolação", "Padrões Matemáticos"]
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Fundamentos de Matemática Elementar (Iezzi); Matemática: Contexto & Aplicações (Dante)"
 ---
-<Sequências Numéricas>
+# Sequências Numéricas
 ## Conceitos
 
 O estudo das sequências numéricas constitui um dos pilares da Matemática no Ensino Médio, estabelecendo uma ponte essencial entre a aritmética elementar e a análise matemática superior. A compreensão formal de padrões, ritmos de crescimento, decaimento e comportamentos assintóticos requer um nível de abstração que transcende a mera manipulação algébrica, exigindo do estudante a capacidade de modelar fenômenos e inferir propriedades de longo prazo.

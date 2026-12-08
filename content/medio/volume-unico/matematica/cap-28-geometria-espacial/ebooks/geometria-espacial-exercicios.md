@@ -198,7 +198,7 @@ e) 12
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** e
+**Gabarito:** D
 **Resolução:** Retas que não pertencem ao mesmo plano (retas não coplanares) e que não possuem ponto de interseção são classificadas como retas reversas.
 
 **Questão 2**
@@ -293,7 +293,7 @@ $D = \sqrt{a^2 + b^2 + c^2} = \sqrt{2^2 + 3^2 + 6^2} = \sqrt{4 + 9 + 36} = \sqrt
 2) Volume do cubo: $V = a^3 = 5^3 = 125\text{ cm}^3$.
 
 **Questão 20**
-**Gabarito:** d
+**Gabarito:** B
 **Resolução:**
 1) Sendo um octaedro, $F = 8$. Como cada face é triangular, o número de arestas é $2A = 8 \cdot 3 = 24 \implies A = 12$.
 2) Pela Relação de Euler: $V - A + F = 2 \implies V - 12 + 8 = 2 \implies V = 6$ vértices.
@@ -501,7 +501,7 @@ e) $24\pi\text{ dm}^3$ e $24\pi\text{ dm}^2$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:**
 1. A área da base triangular regular (triângulo equilátero) de lado $a = 6\text{ cm}$ é calculada por:
 $$A_b = \frac{a^2\sqrt{3}}{4} = \frac{6^2\sqrt{3}}{4} = \frac{36\sqrt{3}}{4} = 9\sqrt{3}\text{ cm}^2$$

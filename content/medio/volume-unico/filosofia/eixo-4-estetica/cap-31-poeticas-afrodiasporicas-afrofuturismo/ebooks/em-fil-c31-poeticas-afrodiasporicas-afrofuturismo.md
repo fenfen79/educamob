@@ -52,7 +52,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 31: Poéticas Afrodiaspóricas e Afrofuturismo
+# Poéticas Afrodiaspóricas e Afrofuturismo
 
 Durante séculos, a modernidade colonial ocidental confinou o povo negro a um passado petrificado de subalternidade e escravidão. Na literatura, nas artes plásticas e nos museus etnográficos hegemônicos, o negro quase sempre figurava ou como a vítima acorrentada na senzala colonial, ou como uma curiosidade folclórica exótica do passado distante. Quando a literatura e o cinema ocidentais projetavam o futuro da humanidade através da ficção científica — mundos intergalácticos hipertecnológicos, naves espaciais e cidades futuristas reluzentes —, o corpo negro e a cultura africana eram sumariamente apagados, como se a modernidade tecnológica fosse uma prerrogativa exclusiva e eterna do homem branco.
 

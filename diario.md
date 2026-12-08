@@ -9491,3 +9491,180 @@ A partir da auditoria das sessões reais das últimas 36 horas realizada pelo Se
   - **38 sessões ativas | 814 mensagens (407 da IA).**
   - **Conformidade Geral:** **98.53%** (Intervalo de Wilson 95%: `[96.82% — 99.32%]`), superando a meta mandatória da plataforma (98.0%).
   - **Falhas de Roteamento P0 no backend novo:** **ZERO**. O `MENU_EM_LOOP` foi 100% erradicado.
+
+
+---
+
+### Sprint 189: Blindagem Estrutural de Escala em 8 Pilares — Matcher v2, Autoridade do Catálogo, ContentRepository Cloud-Native, Estado em Supabase e Saneamento de Gabaritos ✅ Concluído e Homologado em Produção
+- **Data de Execução:** 02 de Dezembro de 2026.
+- **Branch Git de Trabalho:** `feature/novo-menu-microaprendizagem` (isolada da `master`).
+- **Governança (Protocolo de Dupla Trava):**
+  - **Trava 1 (Aprovação do Desenho Técnico):** Aprovada pelo usuário (`"aprovo"`).
+  - **Trava 2 (Deploy em Produção):** **HOMOLOGADO EM PRODUÇÃO** sob a autorização expressa `"AUTORIZO O DEPLOY EM PRODUÇÃO"`.
+    - Backup pré-deploy salvo em `/home/ubuntu/backup_pre_sprint189/`.
+    - Pacote `scratch/deploy_sprint189_8_pillars.tar.gz` (859 KB: 8 arquivos backend + 34 arquivos `-exercicios.md` reparados) transferido via SCP e injetado atomicamente no container `mobme-api` na VPS Oracle Cloud ARM64 (`137.131.163.113`).
+    - Container `mobme-api` reiniciado com sucesso (`Uvicorn running on http://0.0.0.0:8080`, 11 disciplinas carregadas dinamicamente).
+    - Smoke tests ao vivo no container (5 gabaritos críticos + Matcher v2) e via HTTPS público (`GET /` 200 OK; `POST /api/admin/reload-catalog` → `1008 capítulos` 200 OK) **100% APROVADOS**.
+    - **Ativação Cloud-Native 100% Concluída no Supabase (com RLS ativado):**
+      - Migração `20261202_scale_architecture_8_pillars.sql` aplicada com sucesso no Supabase (`chat_sessions.state` JSONB, `public.feedback_reports`, `public.curriculum_chapters` com RLS ativo e acesso `service_role`).
+      - **990 capítulos únicos** (e-books + exercícios pré-parseados e validados, descartados 18 arquivos meta) sincronizados em `public.curriculum_chapters` via `sync_catalog_to_supabase.py`.
+      - **9 relatos de feedback** resgatados do container (`/app/data/feedback_reports.json`) migrados para `public.feedback_reports`.
+      - `POST https://api.educamob.com.br/api/admin/reload-catalog` validado ao vivo (`source: "supabase (990 capítulos)"`) + carga automática do Supabase configurada no `lifespan` de boot da `mobme-api` (container 100% stateless).
+- **Auditoria Forense Consolidada (25/11 → 01/12):**
+  - **129 sessões ativas | 3.560 mensagens** auditadas integralmente + **841 arquivos `-exercicios.md` (50.459 questões)** auditados no acervo.
+  - Descobertas críticas corrigidas na raiz:
+    1. **Bug de regex no parser de gabaritos (`main.py` L2229):** `\*\*Gabarito:\*\*\s*([A-Ea-e])` sem `\b` capturava a letra `'A'` da palavra `'Alternativa'` em **144 capítulos (8.640 questões)** e retornava vazio em **45 capítulos** (casos reais: Murilo em *Ligações Químicas* e Letícia em *Substantivos*).
+    2. **Corrupção de fronteira em 44 arquivos `SEP_SEC` (Matemática EM + Física 1ª série):** bug histórico de `sanitize_and_rebalance_mat_em.py` corrompia pares `(q01/q20, q21/q40, q41/q60)` (casos reais: Júlia em *Função Quadrática* e *Função Afim*, Murilo em *Logaritmos* e *Função Afim*, Bruna em *Função Quadrática*).
+    3. **Contaminação cruzada de RAG (Matemática→História, Química→Física, Geografia→Sociologia):** falta de persistência de `chapter_id`, `if theo_docs:` fail-open e ausência de `biologia/filosofia/sociologia` em `extract_doc_discipline`.
+    4. **Falsos matches no `curriculum_matcher.py`:** dígitos no índice invertido, substring cega, ausência de IDF/cobertura mínima, falta de hard-filter de disciplina e ausência de fuzzy para typos.
+    5. **Colisão de `"1. Tirar Dúvidas"` na desambiguação**, ausência de `public.feedback_reports` no Supabase, reescrita síncrona do `session_states.json` de 2 MB e vazamento de `R$` / `\(...\)` quebrando KaTeX.
+- **Implementações Técnicas (8 Pilares):**
+  1. **Pilar 1 (`services/mobme-api/curriculum_matcher.py`):** Índice invertido limpo (zero dígitos/ruído), extrator universal de disciplina em qualquer posição (sem depender de `:`), hard-filter rígido por disciplina, ponderação IDF + taxa mínima de cobertura (`coverage_ratio`), resolução fuzzy ($\ge 0.82$), fronteira de palavra `\b` e detecção de conflito entre todos os ordinais (`1`, `2`, `3`).
+  2. **Pilar 2 (`services/mobme-api/main.py`):** Autoridade determinística do catálogo (promove `disambiguation_entries` diretamente em 0ms sem chamar DeepSeek), invariante de coerência (nenhuma opção oferecida pela Mob.me dispara `fora_do_escopo`), prioridade de botões de trilha sobre parser `1..5`, seleção holística ampliada (`"1,2 e 3"`, `"as 3 leis"`) com aviso monotemático, e regra taxonômica BNCC + tolerância a typos no prompt do DeepSeek.
+  3. **Pilar 3 (`services/mobme-api/content_repo.py` + `sync_catalog_to_supabase.py` + `/api/admin/reload-catalog`):** Repositório desacoplado Cloud-Native (`curriculum_chapters` no Supabase + cache LRU em RAM `< 1ms` + fallback local `/app/content`) com caminho primário por `chapter_id` e fallback vetorial estritamente **fail-closed** por disciplina (`RAG_CACHE` isolado por disciplina + série).
+  4. **Pilar 4 (`services/mobme-api/memory.py` + `main.py`):** Persistência assíncrona em `chat_sessions.state` (`JSONB` no Supabase) hidratada no `SELECT *` existente (zero query extra), cache LRU limitado a 2.000 sessões em RAM (eliminando a reescrita síncrona do `session_states.json` de 2 MB) e ponteiro exato `praticar_round.current_index`.
+  5. **Pilar 5 (`main.py`):** Detecção híbrida (Camada 1 estrutural para questões abertas/expressões algébricas + Camada 2 semântica `TEMA | QUESTAO_PARA_RESOLVER | META_PERGUNTA`).
+  6. **Pilar 6 (`main.py`):** Sanitizador determinístico `sanitize_katex_text` com buffer seguro no streaming SSE (`R$ X` → `X reais`, `\(...\)` → `$...$`, `\[...\]` → `$$...$$`).
+  7. **Pilar 7 (`services/mobme-api/migrations/20261202_scale_architecture_8_pillars.sql`):** Migração SQL aditiva criando `chat_sessions.state`, `public.feedback_reports` e `public.curriculum_chapters`.
+  8. **Pilar 8 (`content_repo.py`, `validador_educamob.py`, `prompts/modes/modo_aprender.md`, `scripts/auditar_gabaritos_acervo.py`, `scripts/reparar_gabaritos_sep_sec.py`):** Parser universal de gabaritos (183 capítulos destravados na hora), regra de auto-verificação matemática em `modo_aprender.md`, trava anti-conflito no `validador_educamob.py`, e **34 arquivos `SEP_SEC` reparados cirurgicamente via `validador_educamob.py`** (incluindo *Função Afim*, *Função Quadrática*, *Função Logarítmica*, *Educação Financeira I/II*, *Sequências Numéricas* e *Trigonometria*). Restam 6 capítulos de Matemática EM mapeados em `scratch/reparo_gabaritos_sep_sec_report.json` para saneamento complementar de balanceamento/revisão.
+- **Homologação Local:**
+  - `python -m py_compile` (5 módulos backend): `EXIT=0`.
+  - `services/mobme-api/test_8_pillars_regression.py`: **46/46 (100% APROVADO)**.
+  - `services/mobme-api/test_curriculum_matcher.py`: **7/7 (100% APROVADO)**.
+  - `services/mobme-api/test_integration_flow.py`: **7/7 (100% APROVADO)**.
+  - `services/mobme-api/sync_catalog_to_supabase.py --dry-run`: **100% APROVADO**.
+
+
+---
+
+## Caderno Interativo de Exercícios — Geografia 1ª Série EM (70 Questões do Acervo Mob.me) ✅ Publicado em Produção
+
+- **Data de Execução:** 02 de Dezembro de 2026.
+- **URL Pública para Estudantes:** `https://recuperacao.educamob.com.br/geografia-1em/`
+- **Arquivo Local Versionado:** `apps/listas/geografia-1-serie-em/index.html` (branch `feature/novo-menu-microaprendizagem`, zero push em `master`).
+- **Diretório na VPS Oracle Cloud (`137.131.163.113`):** `/var/www/recuperacao/geografia-1em/index.html` (servido diretamente pelo bloco `recuperacao.educamob.com.br` do Caddy com HTTPS/HTTP3 e compressão gzip/zstd, sem alteração no `Caddyfile` nem impacto na página raiz).
+- **Autorização de Governança:** Chave explícita validada pelo usuário: `"AUTORIZO O DEPLOY EM PRODUÇÃO"`.
+- **Composição Pedagógica (Acervo Oficial Mob.me — 7 Assuntos × 10 Questões = 70 Questões):**
+  1. *Fusos Horários* (`C02`: 5 fáceis + 5 médias)
+  2. *Cartografia* (`C02`, `C03`, `C04`: 5 fáceis + 5 médias)
+  3. *Geologia da Terra* (`C09`, `C11`: 5 fáceis + 5 médias)
+  4. *Agentes do Relevo e Processos Geomorfológicos* (`C10`, `C12`, `C13`: 5 fáceis + 5 médias)
+  5. *A Dinâmica Climática* (`C15`, `C16`, `C17`: 5 fáceis + 5 médias)
+  6. *Fitogeografia* (`C20`: 5 fáceis + 5 médias)
+  7. *Fontes de Energia* (`C26`, `C27`: 5 fáceis + 5 médias)
+- **Recursos Implementados:** Modo Prática (feedback imediato + resolução comentada), Modo Simulado (correção ao final), filtros por assunto/nível/status, painel de desempenho por tema, persistência automática em `localStorage`, alternância Claro/Escuro, versão imprimível/PDF com gabarito e favicon SVG embutido.
+- **Validação E2E em Produção (Puppeteer):** HTTP `200 OK`, 7 seções temáticas, 70 questões (35 fáceis + 35 médias), zero erros de console/404, interações de resposta e simulado 100% aprovadas.
+
+---
+
+### Sprint 190: Polimento Pós-8-Pilares — Desambiguação Sem Loop (Front+Back), Segmento Canônico no Turno 1, Higiene Editorial H1 (74 E-books) e Subfoco no Menu ⏳ Aguardando Trava 2 (Implementado e Validado Localmente)
+- **Data:** 03 de Dezembro de 2026
+- **Branch Git de Trabalho:** `feature/novo-menu-microaprendizagem` (isolada da `master`).
+- **Governança (Protocolo de Dupla Trava):**
+  - **Auditoria Sentinela 1 (02/12 13:11 BRT → 03/12 11:23 BRT):** 30 sessões ativas, 382 mensagens (191 turnos IA), **96,86%** conformidade (Wilson 95% `[93,32% – 98,55%]`), **0 P0**, **0 OOS falsos**, **0 vazamentos RAG**, **0 bugs KaTeX**, **0 gabaritos errados**, **30/30 `chat_sessions.state` persistidas**, **0 relatos de bug** em `public.feedback_reports` (apenas 1 sugestão de produto: pastas e exclusão de chats). Todos os 6 desvios automáticos foram `DUP_AI`.
+  - **Trava 1 (Aprovação do Desenho Técnico):** Aprovada pelo usuário (Tópico 1 + Tópico 2 Opção B completa).
+  - **Trava 2 (Deploy em Produção):** 🔒 **Aguardando autorização expressa `"AUTORIZO O DEPLOY EM PRODUÇÃO"`** (zero alterações enviadas à VPS ou Supabase de produção).
+- **Implementações Técnicas:**
+  1. **Frontend (`apps/mobme-source/app/page.tsx` L1741–1768) + Backend (`services/mobme-api/main.py`):**
+     - Corrigido o handler `<p onClick>` que convertia cliques no texto de linhas `1️⃣..6️⃣` de desambiguação em `"1. Tirar Dúvidas (texto/imagem) 💬"` (causa-raiz dos loops de Letícia `fbd59589` 3x e Miguel `63913515` 2x). Agora valida `isTrackMenuLine` igual ao `<button>` e envia estritamente o número (`"1"`, `"2"`, `"3"`) em telas de desambiguação.
+     - No backend (`main.py`), quando `pending_track` estiver preenchido na tela de desambiguação, exibe aviso explícito no topo (*"Anotado! Assim que você escolher o foco abaixo..."*), eliminando qualquer `DUP_AI` silencioso.
+  2. **Alinhamento Canônico por Segmento e Série já no Turno 1 (`curriculum_matcher.py`, `build_catalog.py`, `main.py`):**
+     - Corrigida ordem invertida em `main.py`: `user_grade` é passado **para dentro** de `resolve_active_mode_and_topic` e `analyze_topic_curricular_rules` antes de qualquer consulta no catálogo ou DeepSeek.
+     - Criadas funções canônicas `extract_path_segment_and_grade(ebook_path, chapter_id)` (derivando `segment` ∈ `{fundamental-1, fundamental-2, medio, superior}` e `grade_slug` diretamente da árvore oficial do repositório) e `parse_user_grade(user_grade)` (mapeando 1:1 o `users.grade_level` legível sem perder a granularidade usada nos relatórios WhatsApp e no prompt).
+     - Aplicado alinhamento multiplicativo em 2 níveis (`×1.35` no segmento coincidente + `×1.12` no `grade_slug` exato; `×0.65` em segmento divergente e `×0.45` entre EM e EF1), mantendo fallback aberto caso o tema só exista em outro segmento. Corrige 100% os casos de Ana Carolina (`2º grau` EM), Pedro Magalhães (`Ligações químicas` 1ª série EM) e Maria Luiza (`Cartografia` EM).
+  3. **Título Editorial `h1_title` Sempre na UI + Higiene de 74 E-books Legados (`validador_educamob.py`, `build_catalog.py`, `sync_catalog_to_supabase.py`, `curriculum_matcher.py`):**
+     - `validador_educamob.py` endurecido com regra 0 obrigatória para e-books teóricos: exige `# Título` H1 limpo e bloqueia prefixos `"Capítulo N:"` / `"Módulo N:"` / `"Unidade N:"`.
+     - **74 de 74 e-books EF/EM fora de padrão higienizados via `temp_draft.md` + `validador_educamob.py` (Exit Code 0):** 8 e-books do 5º ano (Sprint 12, `<Título>` → `# Título`), 19 e-books de Matemática EM (H1 ausente inserido) e 47 e-books (28 Filosofia EM + 15 Geografia EM + 4 Matemática EM, prefixo `"Capítulo N:"` removido). Os 2 arquivos universitários de Cálculo I foram mantidos intactos (template superior próprio) e são normalizados automaticamente na ingestão por `clean_display_title`.
+     - `curriculum_matcher.py` exibe sempre `display_title` (título editorial H1 limpo) nos menus e desambiguações, mantendo o `canonical_topic` completo indexado para busca (corrige o textão de 529 chars no caso Júlia `de993ed3`).
+  4. **Subfoco no `modo_menu`, Preposição Órfã e Auto-Consistência (`main.py`, `curriculum_matcher.py`, `modo_aprender.md`):**
+     - `modo_menu` agora reconhece refinamentos (`"quero apenas fuso horário"`, `"só sobre..."`, `"foco em..."`), grava `state["sub_focus"]`, responde confirmando o recorte antes das 6 trilhas (zero `DUP_AI`) e injeta o subfoco no `state_context`.
+     - `extract_discipline_and_clean_query` remove preposições órfãs iniciais (`de/da/do/das/dos/em/sobre`) após extrair a disciplina (`"quimica do carbono"` → `"carbono"`, eliminando `"Do carbono"`).
+     - `prompts/modes/modo_aprender.md` reforçado para jamais abrir com *"Exato!"* / *"Correto!"* quando a letra escolhida divergir do gabarito final.
+- **Homologação Local:**
+  - `python services/mobme-api/build_catalog.py`: **990 capítulos únicos** (0 arquivos meta).
+  - `python services/mobme-api/sync_catalog_to_supabase.py --dry-run`: **990 e-books | 969 listas de exercícios (15 itens)**.
+  - `python -m py_compile` (5 módulos): `EXIT=0`.
+  - `services/mobme-api/test_8_pillars_regression.py`: **56/56 (100% APROVADO — inclui 10 novos testes da Sprint 190)**.
+  - `services/mobme-api/test_curriculum_matcher.py`: **7/7 (100% APROVADO)**.
+  - `services/mobme-api/test_integration_flow.py`: **7/7 (100% APROVADO)**.
+  - `apps/mobme-source` (`npm run build`): **EXIT=0 (`✓ Compiled successfully`, TypeScript OK, páginas estáticas geradas)**.
+
+
+---
+
+## Lista Resolvida Interativa — Introdução à Trigonometria (10 Exercícios + KaTeX + 9 Diagramas SVG) ✅ Publicado em Produção
+
+- **Data de Execução:** 03 de Dezembro de 2026.
+- **URL Pública para Estudantes:** `https://recuperacao.educamob.com.br/trigonometria/`
+- **Arquivo Local Versionado:** `apps/listas/introducao-a-trigonometria/index.html` (branch `feature/novo-menu-microaprendizagem`, zero push em `master`).
+- **Diretório na VPS Oracle Cloud (`137.131.163.113`):** `/var/www/recuperacao/trigonometria/index.html` (servido diretamente pelo Caddy com HTTPS/HTTP3 e compressão gzip/zstd, sem alteração no `Caddyfile` e sem impacto nas rotas `/` e `/geografia-1em/`).
+- **Autorização de Governança:** Chave explícita validada pelo usuário: `"AUTORIZO O DEPLOY EM PRODUÇÃO"`.
+- **Escopo Pedagógico e Design (v2):**
+  - Todos os 10 exercícios da lista de *Introdução à Trigonometria* (Q1–Q10: tabela de ângulos notáveis, triângulo retângulo, circunferência e tangente, UFRJ, Pitágoras, Vunesp, PUC-Camp ×2, Unirio e UFRS), 100% conferidos matematicamente contra o gabarito oficial.
+  - **106 fórmulas renderizadas via KaTeX** (zero erros, uma equação por linha com etiquetas laterais explicativas em `.eq-stack`), cards de resumo de fórmulas sem quebras, 9 diagramas vetoriais SVG em grade blueprint com halo de contraste, alternativas alinhadas em 5 colunas, barra fixa de atalho `Q1`–`Q10`, Modo Estudo / Modo Prática (com ocultação de resoluções e células interativas na Q1), Modo Escuro e impressão/PDF.
+- **Validação E2E em Produção (Puppeteer):** HTTP `200 OK`, 10 questões, 9 SVGs, 106/106 fórmulas KaTeX (`katexErrors: 0`), `overflowX: false`, zero erros de console/404 e interações 100% aprovadas.
+
+
+---
+
+## Lista Resolvida Interativa — Função Afim e Função Quadrática (27 Exercícios + KaTeX + 8 Gráficos SVG) ✅ Publicado em Produção
+
+- **Data de Execução:** 03 de Dezembro de 2026.
+- **URL Pública para Estudantes:** `https://recuperacao.educamob.com.br/funcoes/`
+- **Arquivo Local Versionado:** `apps/listas/funcoes-1-e-2-grau/index.html` (branch `feature/novo-menu-microaprendizagem`, zero push em `master`).
+- **Diretório na VPS Oracle Cloud (`137.131.163.113`):** `/var/www/recuperacao/funcoes/index.html` (servido diretamente pelo Caddy com HTTPS/HTTP3 e compressão gzip/zstd, sem alteração no `Caddyfile` e sem impacto nas rotas `/`, `/geografia-1em/` e `/trigonometria/`).
+- **Autorização de Governança:** Chave explícita validada pelo usuário: `"AUTORIZO O DEPLOY EM PRODUÇÃO"`.
+- **Escopo Pedagógico e Design (Padrão v2):**
+  - 27 questões completas de ENEM e vestibulares divididas em **Função Afim (Q1–Q16)** e **Função Quadrática (Q17–Q27)**, 100% auditadas matematicamente (incluindo confirmação do Gabarito Oficial UPF **b)** na Q4 e resoluções simplificadas na Q14, Q20 e Q25).
+  - **278 fórmulas renderizadas via KaTeX** (zero erros, uma equação por linha com etiquetas laterais explicativas), 8 gráficos/diagramas vetoriais SVG em grade blueprint, 3 tabelas estruturadas, filtro rápido por assunto, barra fixa `Q1`–`Q27`, contador de acertos, Modo Estudo / Modo Prática, Modo Escuro e impressão/PDF.
+- **Validação E2E em Produção (Puppeteer):** HTTP `200 OK`, 27 questões (16 Afim + 11 Quadrática), 8 SVGs, 3 tabelas, 278/278 KaTeX (`katexErrors: 0`), `overflowX: false`, zero erros de console/404 e interações 100% aprovadas.
+
+
+---
+
+## Lista Resolvida Interativa — Balanceamento de Equações Químicas (15 Exercícios do Acervo Mob.me + KaTeX + Método MACHO) ✅ Publicado em Produção
+
+- **Data de Execução:** 04 de Dezembro de 2026.
+- **URL Pública para Estudantes:** `https://recuperacao.educamob.com.br/balanceamento-quimico/`
+- **Arquivo Local Versionado:** `apps/listas/balanceamento-quimico/index.html` (branch `feature/novo-menu-microaprendizagem`, zero push em `master`).
+- **Diretório na VPS Oracle Cloud (`137.131.163.113`):** `/var/www/recuperacao/balanceamento-quimico/index.html` (servido diretamente pelo Caddy com HTTPS e compressão gzip/zstd, sem alteração no `Caddyfile` e sem impacto nas rotas `/`, `/geografia-1em/`, `/trigonometria/` e `/funcoes/`).
+- **Autorização de Governança:** Chave explícita validada pelo usuário: `"AUTORIZO O DEPLOY EM PRODUÇÃO"`.
+- **Escopo Pedagógico e Design (Padrão v2):**
+  - **15 exercícios puros de balanceamento de equações químicas** extraídos integralmente do acervo oficial da Mob.me (`EF09CI01`, `EM-QUI-C14`, `EM-QUI2-C03`), distribuídos rigorosamente em **5 Fácil (Q01–Q05)**, **5 Médio (Q06–Q10)** e **5 Difícil (Q11–Q15)**, todos verificados programaticamente quanto à conservação de átomos e menores inteiros ($\text{MDC} = 1$).
+  - Cartão-guia do **Método MACHO**, **148 expressões renderizadas via KaTeX** (zero erros e uma equação por linha com notas laterais explicativas em `.eq-stack`), **15 tabelas de conservação de átomos** (reagentes vs. produtos por elemento), filtro por nível de dificuldade, Modo Estudo / Modo Prática, placar automático, tema escuro e impressão/PDF.
+- **Validação E2E em Produção (Puppeteer):** HTTP `200 OK`, 15 questões (5 Fácil / 5 Médio / 5 Difícil), 15 tabelas de conservação de átomos, 148/148 KaTeX (`katexErrors: 0`), `overflowX: false`, zero erros de console/404 e interações 100% aprovadas.
+
+
+---
+
+## Lista Resolvida Interativa — Estequiometria (15 Exercícios do Acervo Mob.me + KaTeX + Balanceamento Obrigatório nas Difíceis) ✅ Publicado em Produção
+
+- **Data de Execução:** 04 de Dezembro de 2026.
+- **URL Pública para Estudantes:** `https://recuperacao.educamob.com.br/estequiometria/`
+- **Arquivo Local Versionado:** `apps/listas/estequiometria/index.html` (branch `feature/novo-menu-microaprendizagem`, zero push em `master`).
+- **Diretório na VPS Oracle Cloud (`137.131.163.113`):** `/var/www/recuperacao/estequiometria/index.html` (servido diretamente pelo Caddy com HTTPS e compressão gzip/zstd, sem alteração no `Caddyfile` e sem impacto nas rotas `/`, `/geografia-1em/`, `/trigonometria/`, `/funcoes/` e `/balanceamento-quimico/`).
+- **Autorização de Governança:** Chave explícita validada pelo usuário: `"AUTORIZO O DEPLOY EM PRODUÇÃO"`.
+- **Escopo Pedagógico e Design (Padrão v2):**
+  - **15 exercícios oficiais de Cálculo Estequiométrico** extraídos integralmente do acervo oficial Mob.me (`medio/1-serie/quimica/cap-18-calculo-estequiometrico`, sem repetição de reação), organizados em **5 Fácil (Q01–Q05)**, **5 Médio (Q06–Q10)** e **5 Difícil (Q11–Q15)**, todos auditados matematicamente em Python.
+  - **Progressão pedagógica solicitada pelo usuário:** questões **Fáceis e Médias (Q01–Q10)** apresentam equações **já balanceadas** (`✓ Equação já balanceada`); questões **Difíceis (Q11–Q15)** apresentam equações **não balanceadas** no enunciado (`⚠️ Equação NÃO balanceada — balanceie antes de calcular`), trazendo o balanceamento completo pelo método MACHO + tabela de conferência atômica no **Passo 1** antes do cálculo estequiométrico (pureza, rendimento, limitante/excesso e volume total nas CNTP).
+  - Roteiro visual em 4 passos, **265 expressões KaTeX** (0 erros, 1 equação por linha), 5 tabelas de conferência atômica, filtro por dificuldade, Modo Estudo / Modo Prática, placar automático, tema escuro e PDF.
+- **Validação E2E em Produção (Puppeteer):** HTTP `200 OK`, 15 questões (5/5/5), 10 banners balanceados + 5 banners não balanceados, 5 tabelas atômicas, 265/265 KaTeX (`katexErrors: 0`), `overflowX: false`, zero erros de console/404 e interações 100% aprovadas.
+
+
+---
+
+## Lista Resolvida Interativa — Matemática 1ª Série EM · Recuperação REC1 (20 Exercícios + KaTeX + 13 Diagramas SVG) ✅ Publicado em Produção
+
+- **Data de Execução:** 07 de Dezembro de 2026.
+- **URL Pública para Estudantes:** `https://recuperacao.educamob.com.br/matematica-1em/`
+- **Arquivo Local Versionado:** `apps/listas/recuperacao-mat-1em/index.html` (branch `feature/novo-menu-microaprendizagem`, zero push em `master`).
+- **Diretório na VPS Oracle Cloud (`137.131.163.113`):** `/var/www/recuperacao/matematica-1em/index.html` (servido diretamente pelo Caddy com HTTPS e compressão gzip/zstd, sem alteração no `Caddyfile` e sem impacto nas rotas `/`, `/geografia-1em/`, `/trigonometria/`, `/funcoes/`, `/balanceamento-quimico/` e `/estequiometria/`).
+- **Autorização de Governança:** Chave explícita validada pelo usuário: `"AUTORIZO O DEPLOY EM PRODUÇÃO"`.
+- **Escopo Pedagógico e Design (Padrão v2):**
+  - Todas as **20 questões oficiais da prova REC1/MAT/MED1** transcritas a partir dos recortes ampliados em alta resolução (duplicatas do PDF removidas) e auditadas programaticamente em Python contra os 20 gabaritos oficiais:
+    - **Função Afim (Q01–Q05)**
+    - **Função Quadrática (Q06–Q10)**
+    - **Trigonometria no Triângulo Retângulo (Q11–Q15)**
+    - **Geometria Plana & Teorema de Pitágoras (Q16–Q20)**
+  - **13 diagramas vetoriais SVG** redesenhados com precisão matemática e suporte ao tema escuro, **215 fórmulas renderizadas via KaTeX** (0 erros, 1 equação por linha com notas laterais explicativas), resumo das fórmulas essenciais no topo, filtro por bloco, Modo Estudo / Modo Prática, placar `0/20`, tema escuro e layout de impressão/PDF.
+- **Validação E2E em Produção (Puppeteer):** HTTP `200 OK`, 20 questões (5/5/5/5), 13 SVGs, 215/215 KaTeX (`katexErrors: 0`), `overflowX: false`, zero erros de console/404 e interações 100% aprovadas.

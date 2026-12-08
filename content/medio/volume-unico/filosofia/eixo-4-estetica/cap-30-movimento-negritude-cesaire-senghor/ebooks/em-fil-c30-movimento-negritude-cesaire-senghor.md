@@ -52,7 +52,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 30: O Movimento da Negritude: Césaire e Senghor
+# O Movimento da Negritude: Césaire e Senghor
 
 Durante séculos de dominação imperialista, a Europa impôs ao mundo colonizado uma ideologia estética e ontológica devastadora: o homem branco europeu foi alçado à condição exclusiva de padrão universal de Beleza, Razão, Civilização e Humanidade plena. Por outro lado, o homem negro, espoliado de suas terras ancestrais e aprisionado nas engrenagens da escravidão e da dominação colonial, era retratado pelas academias científicas e pela literatura hegemônica como feio, selvagem, destituído de história e biologicamente incapaz de produzir alta cultura poética ou filosófica.
 

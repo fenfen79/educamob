@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 26: A Estética Moderna: Kant e Hegel
+# A Estética Moderna: Kant e Hegel
 
 Durante a Antiguidade e a Idade Média, o Belo esteve quase invariavelmente subordinado a outras instâncias normativas: ao Bem moral, à Verdade metafísica inteligível ou à perfeição da Criação divina. Foi somente na virada do século XVIII para o século XIX, no seio da filosofia alemã do Iluminismo e do Idealismo, que a reflexão sobre a arte conquistou sua plena **autonomia epistemológica e valorativa**.
 

@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 17: A Política na Antiguidade: Platão e Aristóteles
+# A Política na Antiguidade: Platão e Aristóteles
 
 A política, tal como a compreendemos no vocabulário conceitual do Ocidente, não nasceu como uma técnica burocrática neutra de administração de coisas, nem como um mero mecanismo coercitivo de dominação militar. Ela emergiu na Grécia clássica dos séculos VI a IV a.C. como a invenção extraordinária de um espaço público deliberativo: a **pólis** (cidade-Estado). Pela primeira vez na história, as decisões coletivas fundamentais que regiam a vida comum deixaram de ser ditadas pelos oráculos sagrados de uma teocracia divina ou pelas ordens arbitrárias de um tirano dinástico, passando a ser debatidas e votadas por cidadãos livres no centro geométrico da praça pública (a *ágora*).
 

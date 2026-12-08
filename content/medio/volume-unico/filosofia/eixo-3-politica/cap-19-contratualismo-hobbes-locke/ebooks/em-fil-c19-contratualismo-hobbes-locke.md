@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 19: O Contratualismo Moderno: Hobbes e Locke
+# O Contratualismo Moderno: Hobbes e Locke
 
 Como se legitima o poder do Estado sobre os indivíduos? Por que devemos obedecer às leis civis e nos submeter a uma autoridade comum? Ao longo da Antiguidade e da Idade Média, duas respostas hegemônicas prevaleceram para essas indagações: a resposta naturalista de Aristóteles — que afirmava que a vida na pólis era um destino biológico natural inscrito na própria essência do homem como *animal político* — e a resposta teológica cristã — que afirmava que todo o poder provém de Deus (*Omnis potestas a Deo*), cabendo aos súditos a obediência pia aos monarcas investidos pelo direito divino.
 

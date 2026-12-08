@@ -220,7 +220,7 @@ e) $8\sqrt{3}\text{ m}$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** e
+**Gabarito:** A
 **Resolução:** No triângulo retângulo, calcula-se primeiro a hipotenusa $AB$ pelo relação métrica fundamental dos triângulos retângulos: $AB^2 = AC^2 + BC^2 \implies AB^2 = 12^2 + 9^2 = 144 + 81 = 225 \implies AB = 15\text{ cm}$. O seno do ângulo $\alpha$ no vértice $A$ é definido pela razão entre o cateto oposto a $\alpha$ ($BC$) e a hipotenusa ($AB$): $\operatorname{sen} \alpha = \frac{BC}{AB} = \frac{9}{15} = \frac{3}{5}$.
 
 **Questão 2**
@@ -296,7 +296,7 @@ e) $8\sqrt{3}\text{ m}$
 **Resolução:** A hipotenusa $a$ é obtida pelo relação métrica fundamental dos triângulos retângulos: $a^2 = 5^2 + 12^2 = 25 + 144 = 169 \implies a = 13\text{ cm}$. O seno de $\beta$ é a razão entre o cateto oposto a $\beta$ ($12\text{ cm}$) e a hipotenusa ($13\text{ cm}$): $\operatorname{sen} \beta = \frac{12}{13}$.
 
 **Questão 20**
-**Gabarito:** B
+**Gabarito:** A
 **Resolução:** A altura máxima $h$ corresponde ao cateto oposto ao ângulo de inclinação de $30^\circ$. Pela razão seno: $\operatorname{sen}(30^\circ) = \frac{h}{\text{hipotenusa}} \implies \frac{1}{2} = \frac{h}{8} \implies h = \frac{8}{2} = 4,0\text{ metros}$.
 
 ## Nível Intermediário<!-- id: q21 | tipo: multipla-escolha | habilidade: EM13MAT307 | dificuldade: intermediario | objeto: trigonometria-nos-triangulos -->
@@ -503,7 +503,7 @@ e) $100\text{ metros}$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** e
+**Gabarito:** A
 **Resolução:** 
 A configuração do triângulo $ABC$ fornece os comprimentos de dois lados ($AB = 8\text{ m}$ e $AC = 10\text{ m}$) e a medida do ângulo formado entre eles ($\widehat{A} = 60^\circ$).
 Aplica-se a Lei dos Cossenos para determinar o lado oposto $BC$:
@@ -780,7 +780,7 @@ $S = \frac{1}{2} \cdot b \cdot c \cdot \sin(\widehat{A})$
 $S = \frac{1}{2} \cdot 5 \cdot 7 \cdot \frac{4\sqrt{3}}{7} = \frac{5 \cdot 4\sqrt{3}}{2} = 10\sqrt{3}\text{ km}^2$.
 
 **Questão 40**
-**Gabarito:** d
+**Gabarito:** A
 **Resolução:** 
 Seja $h$ a altitude vertical do drone em relação ao ponto $H$ no solo.
 No triângulo retângulo formado pela projeção $H$, pelo observador $P$ e pelo drone:
@@ -986,7 +986,7 @@ e) $\frac{97}{65}$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** c
+**Gabarito:** C
 - **Etapa 1:** Identificação da configuração trigonométrica e formulação do caso ambíguo da Lei dos Senos. No triângulo $ABC$, temos o ângulo agudo $\angle A = 30^\circ$, o lado adjacente $b = AC = 12\text{ km}$ e o lado oposto $a = BC$. A altura perpendicular baixada de $C$ em direção à semirreta de visada $AB$ é dada por $h = b \cdot \operatorname{sen} A = 12 \cdot \operatorname{sen}(30^\circ) = 12 \cdot \frac{1}{2} = 6\text{ km}$.
 - **Etapa 2:** Resolução algébrica e determinação geométrica das condições de ambiguidade. Se a distância $a$ for estritamente menor que $h$ ($a < 6$), a circunferência de raio $a$ centrada em $C$ não atinge a linha de visada, gerando zero triângulos. Se $a = 6$, há tangência e existe uma única solução (triângulo retângulo). Se $a \ge b = 12\text{ km}$, a circunferência intercepta a semirreta em apenas um ponto à frente de $A$. Portanto, para que ocorra o caso ambíguo, admitindo exatamente duas posições distintas para a embarcação $B$, é indispensável que a medida $a$ seja estritamente intermediária entre a altura e o lado adjacente: $h < a < b$, isto é, $6\text{ km} < a < 12\text{ km}$.
 
@@ -1153,7 +1153,7 @@ $$ 16 = a^2 + 36 - 9a \implies a^2 - 9a + 20 = 0 $$
 Fatorando a equação: $(a - 4)(a - 5) = 0$, que fornece as raízes $a = 4$ ou $a = 5$. Se $a = 4$, como $c = 4$, o triângulo seria isósceles com $\widehat{A} = \widehat{C}$, o que implicaria $B + 2C = 180^\circ \implies 4C = 180^\circ \implies C = 45^\circ$, mas $\cos(45^\circ) = \frac{\sqrt{2}}{2} \neq \frac{3}{4}$. Logo, a única solução compatível é $a = 5\text{ cm}$, com $\cos(\widehat{C}) = \frac{3}{4}$.
 
 **Questão 60**
-**Gabarito:** e
+**Gabarito:** E
 - **Etapa 1:** Determinação da área e dos raios $r$ e $R\,$ pelas fórmulas de Heron. Para o triângulo com lados $a = 13$, $b = 14$ e $c = 15$, o semiperímetro é $p = 21\text{ cm}$. Pela Fórmula de Heron, a área é:
 $$ S = \sqrt{21(21-13)(21-14)(21-15)} = \sqrt{21 \cdot 8 \cdot 7 \cdot 6} = \sqrt{7056} = 84\text{ cm}^2 $$
 O raio da circunferência inscrita é $r = \frac{S}{p} = \frac{84}{21} = 4\text{ cm}$. O raio da circunferência circunscrita é $R = \frac{abc}{4S} = \frac{13 \cdot 14 \cdot 15}{4 \cdot 84} = \frac{2730}{336} = \frac{65}{8}\text{ cm}$.

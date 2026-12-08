@@ -218,7 +218,7 @@ e) $2$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** e
+**Gabarito:** A
 **Resolução:** Como $-14 < 0$, a definição formal de valor absoluto estabelece que $|x| = -x$. Substituindo $x = -14$, obtemos $-(-14) = 14$. O módulo extrai a magnitude não negativa do número através da inversão de sinal da quantidade estritamente negativa.
 
 **Questão 2**
@@ -319,7 +319,7 @@ Isolando a incógnita: $3x = 12 \implies x = \frac{12}{3} = 4$.
 O único valor real que satisfaz a equação é $x = 4$.
 
 **Questão 20**
-**Gabarito:** c
+**Gabarito:** C
 **Resolução:** Substitui-se $x = -1$ na lei da função $f(x) = |x - 3| + 2$:
 $f(-1) = |(-1) - 3| + 2 = |-4| + 2$.
 Como $|-4| = 4$, temos:
@@ -508,7 +508,7 @@ e) Custo mínimo de $6\text{ km}$, atingido para qualquer posição $x \in [1, 5
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** D
 **Resolução:**
 Para resolver a equação $|2T - 8| = T + 1$, impõe-se primeiramente a condição de existência do segundo membro: $T + 1 \ge 0 \implies T \ge -1$.
 Desdobrando a equação modular em duas ramificações:
@@ -738,7 +738,7 @@ $4{,}20 - 0{,}05 < |x| < 4{,}20 + 0{,}05 \implies 4{,}15 < |x| < 4{,}25$.
 Portanto, a magnitude $|x|$ está contida no intervalo aberto $(4{,}15; 4{,}25)$.
 
 **Questão 40**
-**Gabarito:** E
+**Gabarito:** D
 **Resolução:**
 A função de custo é $C(x) = |x - 1| + |x - 5|$.
 Analisando a lei da função por partes na reta real:
@@ -935,7 +935,7 @@ e) $5/8$ ($62.5\%$)
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** A
 - **Etapa 1:** Identificação dos pontos críticos de troca de sinal dos módulos: $x = -3$ e $x = 2$. Eles particionam a reta real em três intervalos disjuntos: $(-\infty, -3)$, $[-3, 2]$ e $(2, +\infty)$.
 - **Etapa 2:** Resolução da equação $|x - 2| + |x + 3| = 7$ em cada intervalo:
   1. Para $x < -3$: os dois argumentos são negativos, logo $-(x - 2) - (x + 3) = 7 \Rightarrow -2x - 1 = 7 \Rightarrow -2x = 8 \Rightarrow x = -4$. Como $-4 < -3$, $x = -4$ é uma solução válida.
@@ -1117,7 +1117,7 @@ e) $5/8$ ($62.5\%$)
   As abscissas válidas são $x = 1$ e $x = 1 + \sqrt{6}$. A soma de todas as soluções válidas é $1 + (1 + \sqrt{6}) = 2 + \sqrt{6}$.
 
 **Questão 60**
-**Gabarito:** d
+**Gabarito:** D
 - **Etapa 1:** Determinação das áreas geométricas das regiões $A$ e $B$ definidas pelas inequações modulares. A região segura $A$ delimitada por $|x| + |y| \le 4$ é um losango com vértices em $(\pm 4, 0)$ e $(0, \pm 4)$, de diagonais $D = 8$ e $d = 8$. Sua área total é $\text{Área}(A) = \frac{8 \cdot 8}{2} = 32$.
 - **Etapa 2:** A sub-região $B$ dada por $|x - 1| + |y| \le 2$ é um losango centrado em $(1, 0)$ com vértices em $(3, 0)$, $(-1, 0)$, $(1, 2)$ e $(1, -2)$. As diagonais medem $D_b = 3 - (-1) = 4$ e $d_b = 2 - (-2) = 4$. Sua área é $\text{Área}(B) = \frac{4 \cdot 4}{2} = 8$. Todos os vértices de $B$ pertencem a $A$ (pois $|3|+0 \le 4$, $|-1|+0 \le 4$, $|1|+|\pm 2| = 3 \le 4$), logo $B \subset A$. A probabilidade de pouso em $B$ sob distribuição uniforme em $A$ é a razão das áreas: $P = \frac{\text{Área}(B)}{\text{Área}(A)} = \frac{8}{32} = \frac{1}{4} = 25\%$.
 

@@ -102,9 +102,18 @@ def validar_arquivo(caminho_temporario, caminho_destino):
         if "**Etapa 1:**" not in conteudo:
             erros.append("Resolução detalhada com marcações '**Etapa 1:**', '**Etapa 2:**' ausente nas questões difíceis.")
             
-        # 6. Auditoria Universal de Balanceamento de Gabaritos (A-E)
-        gabs = [g.upper() for g in re.findall(r'\*\*Gabarito:\*\*\s*(?:Alternativa\s*)?\(?([A-Ea-e])\)?', conteudo)]
+        # 6. Auditoria Universal de Balanceamento e Coerência de Gabaritos (A-E)
+        gabs = [g.upper() for g in re.findall(r'\*\*Gabarito:\*\*\s*(?:(?:Alternativa|Letra|Op[cç][aã]o)\s*)?[\(\[\*]*([A-Ea-e])[\)\]\*]*(?=\b|[\s\.\)\],;:\-]|$)', conteudo, re.IGNORECASE)]
+        if len(gabs) != 60:
+            erros.append(f"Falha ao extrair 60 gabaritos válidos (A-E). Extraídos: {len(gabs)} de 60.")
         if len(gabs) == 60:
+            # 6b. Bloqueia conflito explícito entre letra de **Gabarito:** e letra citada como correta na **Resolução:**
+            for gm_blk in re.finditer(r'\*\*Gabarito:\*\*\s*(?:(?:Alternativa|Letra|Op[cç][aã]o)\s*)?[\(\[\*]*([A-Ea-e])[\)\]\*]*([^\n]*(?:\n\*\*Resolu[cç][aã]o[^\n]*)?)', conteudo, re.IGNORECASE):
+                g_ltr = gm_blk.group(1).upper()
+                tail_res = gm_blk.group(2) or ""
+                m_cfl = re.search(r'(?:alternativa\s+correta\s*(?:e|é|:)|resposta\s+correta\s*(?:e|é|:))\s*(?:a\s+)?(?:letra\s+)?[\(\*]*([A-E])[\)\*]*\b', tail_res, re.IGNORECASE)
+                if m_cfl and m_cfl.group(1).upper() != g_ltr:
+                    erros.append(f"Conflito Gabarito vs Resolução: Gabarito declara ({g_ltr}), mas resolução indica ({m_cfl.group(1).upper()}).")
             contagem_gabs = Counter(gabs)
             # Verifica equilíbrio em torno de 12 (tolerância: entre 9 e 15 por letra)
             for letra in ['A', 'B', 'C', 'D', 'E']:
@@ -403,6 +412,15 @@ def validar_arquivo(caminho_temporario, caminho_destino):
             
     else:
         # É um E-book Teórico
+        # 0. Título Editorial H1 obrigatório e limpo (sem prefixo 'Capítulo N:' / 'Módulo N:')
+        h1_match = re.search(r'^#\s+(.+)$', texto_limpo, re.MULTILINE)
+        if not h1_match:
+            erros.append("Título H1 Ausente: O E-book teórico deve iniciar o corpo com um título principal em Markdown ('# Título do Capítulo').")
+        else:
+            h1_val = h1_match.group(1).strip()
+            if re.match(r'^(?:Cap[ií]tulo|M[oó]dulo|Unidade)\s+\d+\s*[:\-–—]', h1_val, re.IGNORECASE):
+                erros.append(f"Prefixo Proibido no H1: Remova 'Capítulo N:' / 'Módulo N:' do título principal ('{h1_val}'). Use apenas o título conceitual limpo.")
+
         # 1. Seções obrigatórias
         secoes_obrig = ["## Conceitos", "## Exemplos (Na Prática)", "## Erros Comuns", "## Conexões Interdisciplinares", "## Resumo para Revisão"]
         for secao in secoes_obrig:

@@ -204,7 +204,7 @@ e) os elementos do domínio pertencem simultaneamente ao contradomínio em qualq
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** d
+**Gabarito:** C
 **Resolução:** Para que uma relação de $A$ em $B$ seja uma função, cada elemento do domínio $A = \{1, 2, 3\}$ deve aparecer exatamente uma vez como primeira coordenada em um par ordenado $(x, y)$, com $y \in B$. Em $R_3 = \{(1, 4), (2, 6), (3, 2)\}$, os elementos $1$, $2$ e $3$ estão associados cada um a um único valor de $B$, satisfazendo perfeitamente a definição formal. Em $R_1$, falta o elemento $3$; em $R_2$ e $R_4$, o mesmo elemento do domínio possui duas imagens distintas; e em $R_5$, há elementos que não pertencem a $A$.
 
 **Questão 2**
@@ -281,7 +281,7 @@ $5x - 15 = 0 \Rightarrow 5x = 15 \Rightarrow x = \frac{15}{5} = 3$.
 **Resolução:** Encontrar a pré-imagem de 25 consiste em resolver a equação $f(x) = 25$. Substituindo a lei da função: $4x + 9 = 25 \Rightarrow 4x = 25 - 9 \Rightarrow 4x = 16 \Rightarrow x = 4$.
 
 **Questão 20**
-**Gabarito:** d
+**Gabarito:** B
 **Resolução:** O conjunto imagem $\text{Im}(f)$ é o conjunto de todos os elementos do contradomínio $CD(f)$ que efetivamente recebem associação de algum elemento do domínio. Por definição, todo elemento da imagem pertence ao contradomínio, de modo que $\text{Im}(f) \subseteq CD(f)$. Em casos particulares (funções sobrejetoras), a imagem coincide com o contradomínio.
 
 ## Nível Intermediário<!-- id: q21 | tipo: multipla-escolha | habilidade: EM13MAT101 | dificuldade: intermediario | objeto: o-conceito-de-funcao -->
@@ -493,7 +493,7 @@ e) $(-\infty, 2) \cup (9, +\infty)$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:** 
 Para determinar o domínio máximo de $f(x) = \frac{\sqrt{x - 2}}{x^2 - 16}$ em $\mathbb{R}$, aplicam-se simultaneamente duas condições de existência:
 1. O radicando no numerador deve ser não negativo: $x - 2 \ge 0 \implies x \ge 2$.
@@ -715,7 +715,7 @@ O valor máximo absoluto atingido pela função no intervalo é $\max(6, 7) = 7$
 Como a função modular é contínua em todo o intervalo, a imagem preenche todos os pontos entre o mínimo e o máximo: $Im(f) = [3, 7]$.
 
 **Questão 40**
-**Gabarito:** a
+**Gabarito:** A
 **Resolução:** 
 O lucro operacional $L(q)$ é dado pela diferença entre a receita e o custo:
 $L(q) = R(q) - C(q) = (-q^2 + 15q) - (4q + 18) = -q^2 + 11q - 18$.
@@ -915,7 +915,7 @@ e) $C(x) = 40x + \frac{144.000}{x}$ e o custo mínimo é 4.800 reais.
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** c
+**Gabarito:** D
 - **Etapa 1:** Identificação da equação funcional exponencial e determinação da base. A equação $f(a + b) = f(a) \cdot f(b)$ para todo $a, b \in \mathbb{R}$, sendo $f$ contínua e não nula, caracteriza a família de funções exponenciais $f(x) = c^x$, com $c > 0$. Com efeito, $f(0 + 0) = [f(0)]^2 \implies f(0) = 1$ (pois $f$ não é identicamente nula). Como $f(2) = f(1 + 1) = [f(1)]^2 = 9$ e $f(x) = [f(x/2)]^2 \ge 0$, temos $f(1) = 3$. Logo, para todo número racional ou real, $f(x) = 3^x$.
 - **Etapa 2:** Avaliação dos termos e simplificação algébrica. Calculando os valores funcionais:
   - $f(5) = 3^5 = 243$

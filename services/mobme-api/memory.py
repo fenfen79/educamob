@@ -75,11 +75,25 @@ async def get_or_create_user(supabase: AsyncClient, user_id: str, name: str = "A
     return user_data
 
 
+_STATE_COLUMN_AVAILABLE = None
+
+
 async def get_or_create_session(supabase: AsyncClient, user_id: str, session_id: str | None = None):
+    sess_id, _ = await get_or_create_session_with_state(supabase, user_id, session_id)
+    return sess_id
+
+
+async def get_or_create_session_with_state(supabase: AsyncClient, user_id: str, session_id: str | None = None):
+    """
+    Recupera ou cria a sessão em `chat_sessions` retornando `(session_id, persisted_state)`.
+    Aproveita o mesmo `SELECT *` existente — custo ZERO de query extra ao banco (Pilar 4).
+    """
     if session_id:
         response = await supabase.table("chat_sessions").select("*").eq("id", session_id).execute()
         if response.data:
-            return response.data[0]["id"]
+            row = response.data[0]
+            persisted_state = row.get("state") if isinstance(row.get("state"), dict) else None
+            return row["id"], persisted_state
     
     # Create new session
     new_session_id = str(uuid.uuid4())
@@ -88,7 +102,40 @@ async def get_or_create_session(supabase: AsyncClient, user_id: str, session_id:
         "user_id": user_id,
         "title": "Nova Conversa"
     }).execute()
-    return new_session_id
+    return new_session_id, None
+
+
+async def save_session_state_db(supabase: AsyncClient, session_id: str, state: dict):
+    """
+    Persiste o estado estruturado da sessão em `chat_sessions.state` (JSONB) de forma
+    assíncrona em background. Degrada graciosamente caso a migração SQL ainda não tenha sido aplicada.
+    """
+    global _STATE_COLUMN_AVAILABLE
+    if not supabase or not session_id or _STATE_COLUMN_AVAILABLE is False:
+        return
+    try:
+        # Compacta `praticar_round` para metadados + ponteiro exato (~500 bytes/sessão)
+        compact = {
+            k: v for k, v in state.items()
+            if k not in {"praticar_round", "just_selected_track", "resuming_track", "from_image_interruption"}
+        }
+        pr = state.get("praticar_round")
+        if isinstance(pr, dict):
+            compact["praticar_round_meta"] = {
+                "topic": pr.get("topic"),
+                "chapter_id": pr.get("chapter_id"),
+                "source": pr.get("source"),
+                "file_path": pr.get("file_path"),
+                "current_index": pr.get("current_index", 0),
+            }
+        await supabase.table("chat_sessions").update({"state": compact}).eq("id", session_id).execute()
+        _STATE_COLUMN_AVAILABLE = True
+    except Exception as e:
+        err_s = str(e).lower()
+        if "column" in err_s and "state" in err_s and ("does not exist" in err_s or "pgrst204" in err_s):
+            _STATE_COLUMN_AVAILABLE = False
+        else:
+            print(f"Aviso ao persistir state em chat_sessions ({session_id[:8]}): {e}")
 
 
 import collections

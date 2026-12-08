@@ -51,7 +51,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 22: Frantz Fanon e a Filosofia da Descolonização
+# Frantz Fanon e a Filosofia da Descolonização
 
 A filosofia política ocidental hegemônica desenvolveu seus conceitos mais celebrados — o contrato social, o Estado de Direito, os direitos universais do homem e a soberania popular — em um período histórico que coincidiu rigorosamente com a colonização predatória das Américas, o tráfico transatlântico de dezenas de milhões de africanos escravizados e a partilha imperialista da África e da Ásia. Essa extraordinária contradição histórica gerou uma cegueira estrutural: as democracias liberais europeias ergueram sua riqueza material e suas instituições cívicas metropolitanas sobre a exploração desumanizadora e o genocídio contínuo dos povos colonizados.
 

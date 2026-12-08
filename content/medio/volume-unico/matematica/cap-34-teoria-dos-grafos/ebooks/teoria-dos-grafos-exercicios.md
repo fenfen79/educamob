@@ -218,7 +218,7 @@ e) 15 conexões
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** c
+**Gabarito:** B
 **Resolução:** A cardinalidade de um conjunto corresponde ao número de elementos que ele contém. O conjunto de vértices é $V = \{A, B, C, D, E\}$, que possui 5 elementos, logo $|V| = 5$. O conjunto de arestas é $E = \{\{A, B\}, \{A, C\}, \{B, C\}, \{C, D\}, \{D, E\}\}$, que possui 5 pares de conexões não ordenadas, logo $|E| = 5$. Portanto, $|V| = 5$ e $|E| = 5$.
 
 **Questão 2**
@@ -534,7 +534,7 @@ e) $(M, P)$, $(P, O)$, $(O, N)$ e $(N, Q)$; custo total de 540 mil reais.
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** a
+**Gabarito:** B
 **Resolução:** Pelo Teorema de Euler, um grafo conexo admite uma trilha euleriana aberta (que percorre todas as arestas exatamente uma vez) se, e somente se, possuir exatamente dois vértices de grau ímpar. No grafo da subestação, há 6 vértices com grau 4 (par) e 2 vértices com grau 3 (ímpar). Portanto, a trilha euleriana aberta é perfeitamente viável, mas deve obrigatoriamente começar em um dos vértices de grau 3 e finalizar no outro vértice de grau 3. Como há vértices ímpares, é impossível formar um circuito euleriano fechado com retorno ao ponto de origem sem repetir arestas.
 
 **Questão 22**
@@ -704,7 +704,7 @@ $|E_\beta| = \frac{6 \times 4}{2} = \frac{24}{2} = 12$ conexões.
 4. Tendo sido rompidos $k = 3$ canais de transmissão, a malha de dados universitária fragmentou-se em $1 + 3 = 4$ componentes conexas isoladas.
 
 **Questão 40**
-**Gabarito:** c
+**Gabarito:** C
 **Resolução:** 
 1. O Algoritmo de Prim constrói a Árvore Geradora Mínima expandindo uma fronteira contígua a partir de um vértice semente (neste caso, $M$). Em cada iteração, incorpora-se a aresta de menor peso incidente entre a árvore em formação e os vértices ainda não alcançados.
 2. Execução detalhada a partir de $M$:
@@ -910,7 +910,7 @@ e) Investimento de 2.500.000 reais e aresta $(V_5, V_6)$.
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** d
+**Gabarito:** B
 - **Etapa 1:** Identificação do modelo de grafos e formulação pelo Algoritmo de Kruskal. Em um grafo conexo com $V = 6$ vértices, a Árvore Geradora Mínima (MST) é composta por exatamente $V - 1 = 5$ arestas acíclicas que minimizam o somatório dos pesos. O algoritmo de Kruskal ordena todas as arestas em ordem crescente de peso e as incorpora sucessivamente, descartando aquelas cujos extremos já pertençam à mesma componente conexa (evitando a criação de ciclos).
 - **Etapa 2:** Execução sistemática da ordenação e seleção das conexões:
   1. Aresta $(D, E)$ de peso 6: aceita. Componente: $\{D, E\}$.
@@ -1131,7 +1131,7 @@ e) Investimento de 2.500.000 reais e aresta $(V_5, V_6)$.
   Distância mínima total no Plano II: $1000 + 250 = 1250\text{ metros}$.
 
 **Questão 60**
-**Gabarito:** B
+**Gabarito:** A
 - **Etapa 1:** Execução do Algoritmo de Kruskal para determinação da Árvore Geradora Mínima.
   Ordenando as conexões em ordem crescente de extensão:
   1. $(V_4, V_6) = 6\text{ km}$: aceita. Componente: $\{V_4, V_6\}$.

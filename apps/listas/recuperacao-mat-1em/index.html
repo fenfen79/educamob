@@ -1,0 +1,1415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Matemática 1ª Série EM (REC1) — 20 Exercícios Resolvidos | Educamob · Mob.me</title>
+  <meta name="description" content="Lista completa com as 20 questões de Matemática da 1ª Série EM (Função Afim, Função Quadrática, Trigonometria e Geometria Plana) resolvidas passo a passo com KaTeX e diagramas SVG.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Matemática 1ª Série EM — 20 Exercícios Resolvidos | Mob.me">
+  <meta property="og:description" content="Função Afim, Função Quadrática, Trigonometria e Geometria Plana — 20 questões resolvidas de forma simples e detalhada.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6b00'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='34'%3EM%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
+
+  <style>
+    :root {
+      --primary: #ff6b00;
+      --primary-soft: rgba(255, 107, 0, 0.09);
+      --primary-border: rgba(255, 107, 0, 0.30);
+
+      --accent-blue: #2563eb;
+      --accent-blue-soft: rgba(37, 99, 235, 0.09);
+
+      --afim-bg: #ecfdf5; --afim-text: #047857; --afim-border: #a7f3d0;
+      --quad-bg: #eff6ff; --quad-text: #1d4ed8; --quad-border: #bfdbfe;
+      --trig-bg: #fffbeb; --trig-text: #b45309; --trig-border: #fde68a;
+      --geom-bg: #f5f3ff; --geom-text: #6d28d9; --geom-border: #ddd6fe;
+
+      --bg: #f4f6fa;
+      --bg-card: #ffffff;
+      --bg-elevated: #f8fafc;
+      --bg-math: #ffffff;
+      --bg-header: rgba(255, 255, 255, 0.93);
+      --svg-grid: #e2e8f0;
+
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --ok-bg: #ecfdf5; --ok-border: #10b981; --ok-text: #065f46;
+      --err-bg: #fef2f2; --err-border: #ef4444; --err-text: #991b1b;
+
+      --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.07);
+      --radius-md: 16px;
+      --radius-lg: 22px;
+
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #090d16;
+      --bg-card: #111827;
+      --bg-elevated: #172033;
+      --bg-math: #0d1320;
+      --bg-header: rgba(9, 13, 22, 0.93);
+      --svg-grid: rgba(255, 255, 255, 0.08);
+
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+
+      --afim-bg: rgba(16, 185, 129, 0.14); --afim-text: #34d399; --afim-border: rgba(52, 211, 153, 0.35);
+      --quad-bg: rgba(59, 130, 246, 0.14); --quad-text: #60a5fa; --quad-border: rgba(96, 165, 250, 0.35);
+      --trig-bg: rgba(245, 158, 11, 0.14); --trig-text: #fbbf24; --trig-border: rgba(251, 191, 36, 0.35);
+      --geom-bg: rgba(139, 92, 246, 0.16); --geom-text: #c4b5fd; --geom-border: rgba(196, 181, 253, 0.35);
+
+      --ok-bg: rgba(16, 185, 129, 0.14); --ok-border: #10b981; --ok-text: #6ee7b7;
+      --err-bg: rgba(239, 68, 68, 0.14); --err-border: #ef4444; --err-text: #fca5a5;
+      --accent-blue: #60a5fa; --accent-blue-soft: rgba(96, 165, 250, 0.13);
+
+      --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
+      --shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; font-size: 16px; }
+    body {
+      font-family: var(--font-body); background: var(--bg); color: var(--text);
+      line-height: 1.65; min-height: 100vh; -webkit-font-smoothing: antialiased;
+    }
+    .container { width: 100%; max-width: 940px; margin: 0 auto; padding: 0 1.25rem; }
+
+    /* Topbar & Subbar */
+    .topbar {
+      position: sticky; top: 0; z-index: 100; background: var(--bg-header);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; padding: 0.7rem 0; flex-wrap: wrap;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 0.65rem; text-decoration: none; color: var(--text); }
+    .brand-mark {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, #ff6b00 0%, #ff9233 100%);
+      color: #fff; display: grid; place-items: center;
+      font-family: var(--font-display); font-weight: 800; font-size: 1.05rem;
+      box-shadow: 0 4px 12px rgba(255, 107, 0, 0.28); flex-shrink: 0;
+    }
+    .brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+    .brand-name { font-family: var(--font-display); font-weight: 800; font-size: 1rem; letter-spacing: -0.02em; }
+    .brand-name span { color: var(--primary); }
+    .brand-sub { font-size: 0.74rem; color: var(--text-muted); font-weight: 500; }
+
+    .topbar-actions { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .stat-pill {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      height: 34px; padding: 0 0.75rem; border-radius: 999px;
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      font-size: 0.78rem; font-weight: 600; color: var(--text-secondary);
+    }
+    .stat-pill strong { color: var(--primary); }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: 0.35rem;
+      height: 34px; padding: 0 0.72rem; border-radius: 9px;
+      border: 1px solid var(--border); background: var(--bg-card);
+      color: var(--text-secondary); font-family: inherit; font-size: 0.8rem;
+      font-weight: 600; cursor: pointer; transition: all 0.18s ease; text-decoration: none;
+    }
+    .btn-ghost:hover { border-color: var(--primary); color: var(--primary); }
+
+    .subbar { border-top: 1px solid var(--border); background: var(--bg-elevated); padding: 0.42rem 0; }
+    .q-nav { display: flex; align-items: center; gap: 0.3rem; overflow-x: auto; scrollbar-width: none; }
+    .q-nav::-webkit-scrollbar { display: none; }
+    .q-nav-label {
+      font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--text-muted); margin-right: 0.25rem; white-space: nowrap;
+    }
+    .q-jump {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-width: 34px; height: 27px; padding: 0 0.42rem; border-radius: 7px;
+      border: 1px solid var(--border); background: var(--bg-card);
+      color: var(--text-secondary); font-family: var(--font-display);
+      font-size: 0.75rem; font-weight: 700; text-decoration: none;
+      transition: all 0.15s ease; flex-shrink: 0;
+    }
+    .q-jump:hover { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
+
+    /* Hero + Cheat Sheet */
+    .hero { padding: 2rem 0 1.4rem; }
+    .hero-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-md);
+      position: relative; overflow: hidden;
+    }
+    .hero-card::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+      background: linear-gradient(90deg, #ff6b00 0%, #ff9233 55%, #f59e0b 100%);
+    }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 0.85rem; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 0.3rem;
+      padding: 0.26rem 0.7rem; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
+    }
+    .badge-primary { background: var(--primary-soft); color: var(--primary); border: 1px solid var(--primary-border); }
+    .badge-neutral { background: var(--bg-elevated); color: var(--text-secondary); border: 1px solid var(--border); }
+
+    .hero h1 {
+      font-family: var(--font-display); font-size: clamp(1.55rem, 3.2vw, 2.15rem);
+      font-weight: 800; line-height: 1.18; letter-spacing: -0.025em; margin-bottom: 0.6rem;
+    }
+    .hero p { color: var(--text-muted); font-size: 0.96rem; max-width: 74ch; margin-bottom: 1.35rem; }
+
+    .guide-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.65rem; margin-bottom: 1.4rem;
+    }
+    .guide-card {
+      background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 13px;
+      padding: 0.85rem 0.75rem; display: flex; flex-direction: column; gap: 0.38rem;
+    }
+    .guide-step {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      font-family: var(--font-display); font-weight: 800; font-size: 0.8rem; color: var(--text);
+    }
+    .guide-num {
+      width: 22px; height: 22px; border-radius: 7px; background: var(--primary); color: #fff;
+      display: grid; place-items: center; font-size: 0.74rem; flex-shrink: 0;
+    }
+    .guide-formula { font-size: 0.84rem; color: var(--primary); font-weight: 600; overflow-x: auto; }
+    .guide-desc { font-size: 0.73rem; color: var(--text-muted); line-height: 1.35; }
+
+    .controls-bar {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.85rem; flex-wrap: wrap; padding-top: 1.1rem; border-top: 1px solid var(--border);
+    }
+    .segmented {
+      display: inline-flex; background: var(--bg-elevated); padding: 4px;
+      border-radius: 12px; border: 1px solid var(--border); gap: 4px; flex-wrap: wrap;
+    }
+    .seg-btn {
+      border: none; background: transparent; color: var(--text-muted);
+      font-family: inherit; font-size: 0.79rem; font-weight: 600;
+      padding: 0.42rem 0.75rem; border-radius: 8px; cursor: pointer; transition: all 0.18s ease;
+    }
+    .seg-btn.active { background: var(--bg-card); color: var(--primary); box-shadow: var(--shadow-sm); }
+    .seg-btn:hover:not(.active) { color: var(--text); }
+
+    /* Question Cards */
+    .q-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.8rem; margin-bottom: 1.45rem;
+      box-shadow: var(--shadow-sm); scroll-margin-top: 112px;
+    }
+    .q-card.hidden { display: none; }
+    .q-head {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.6rem; flex-wrap: wrap; margin-bottom: 0.7rem;
+    }
+    .q-head-left { display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap; }
+    .q-num {
+      font-family: var(--font-display); font-weight: 800; font-size: 0.85rem;
+      color: #fff; background: linear-gradient(135deg, #ff6b00 0%, #f97316 100%);
+      padding: 0.26rem 0.74rem; border-radius: 8px;
+    }
+    .q-tag {
+      font-size: 0.73rem; font-weight: 700; padding: 0.22rem 0.64rem;
+      border-radius: 999px; border: 1px solid var(--border);
+    }
+    .blk-afim { background: var(--afim-bg); color: var(--afim-text); border-color: var(--afim-border); }
+    .blk-quadratica { background: var(--quad-bg); color: var(--quad-text); border-color: var(--quad-border); }
+    .blk-trigonometria { background: var(--trig-bg); color: var(--trig-text); border-color: var(--trig-border); }
+    .blk-geometria { background: var(--geom-bg); color: var(--geom-text); border-color: var(--geom-border); }
+    .q-source { font-size: 0.72rem; font-weight: 600; color: var(--text-muted); }
+
+    .q-title {
+      font-family: var(--font-display); font-size: 1.08rem; font-weight: 800;
+      color: var(--text); margin-bottom: 0.55rem; letter-spacing: -0.015em;
+    }
+    .q-stem { font-size: 0.99rem; font-weight: 500; color: var(--text); margin-bottom: 0.9rem; line-height: 1.7; }
+    .q-stem p + p { margin-top: 0.55rem; }
+    .stem-list { margin: 0.55rem 0 0.6rem 1.3rem; display: grid; gap: 0.25rem; font-size: 0.95rem; }
+
+    /* SVG Blueprint Diagrams */
+    .diagram-wrap {
+      margin: 0.75rem auto 1.15rem; padding: 0.85rem; max-width: 460px;
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-radius: var(--radius-md); display: flex; justify-content: center;
+    }
+    .diagram-svg { width: 100%; height: auto; max-height: 245px; color: var(--text-secondary); }
+    .svg-lbl-b { font-family: var(--font-display); font-size: 12px; font-weight: 800; fill: var(--text); }
+    .svg-lbl-p { font-family: var(--font-display); font-size: 12px; font-weight: 800; fill: var(--primary); }
+    .svg-lbl-blue { font-family: var(--font-display); font-size: 12px; font-weight: 800; fill: var(--accent-blue); }
+    .svg-lbl-m { font-family: var(--font-body); font-size: 11px; font-weight: 600; fill: var(--text-muted); }
+
+    /* Options */
+    .options-grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.55rem; margin-bottom: 0.8rem; }
+    .options-grid-1 { display: grid; grid-template-columns: 1fr; gap: 0.5rem; margin-bottom: 0.8rem; }
+
+    .opt-btn {
+      display: flex; align-items: center; gap: 0.6rem; width: 100%; text-align: left;
+      padding: 0.72rem 0.82rem; border-radius: 12px; border: 1.5px solid var(--border);
+      background: var(--bg-elevated); color: var(--text); font-family: inherit;
+      font-size: 0.92rem; font-weight: 500; line-height: 1.4; cursor: pointer;
+      transition: all 0.16s ease; overflow-x: auto;
+    }
+    .opt-btn:hover { border-color: var(--primary); background: var(--primary-soft); transform: translateY(-1px); }
+    .opt-letter {
+      width: 25px; height: 25px; border-radius: 7px; background: var(--bg-card);
+      border: 1px solid var(--border-strong); color: var(--text-secondary);
+      font-family: var(--font-display); font-weight: 800; font-size: 0.78rem;
+      display: grid; place-items: center; flex-shrink: 0;
+    }
+    .opt-btn.is-correct { border-color: var(--ok-border); background: var(--ok-bg); color: var(--ok-text); }
+    .opt-btn.is-correct .opt-letter { background: var(--ok-border); border-color: var(--ok-border); color: #fff; }
+    .opt-btn.is-wrong { border-color: var(--err-border); background: var(--err-bg); color: var(--err-text); }
+    .opt-btn.is-wrong .opt-letter { background: var(--err-border); border-color: var(--err-border); color: #fff; }
+
+    .opt-feedback { font-size: 0.87rem; font-weight: 700; margin-bottom: 0.4rem; }
+    .opt-feedback.ok { color: var(--ok-text); }
+    .opt-feedback.err { color: var(--err-text); }
+
+    .res-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-top: 0.4rem; }
+    .res-toggle {
+      display: inline-flex; align-items: center; gap: 0.4rem;
+      background: var(--primary-soft); border: 1px solid var(--primary-border);
+      color: var(--primary); font-family: inherit; font-size: 0.82rem; font-weight: 700;
+      padding: 0.44rem 0.92rem; border-radius: 9px; cursor: pointer; transition: all 0.18s ease;
+    }
+    .res-toggle:hover { background: var(--primary); color: #fff; }
+
+    .res-box {
+      margin-top: 1rem; padding: 1.35rem 1.45rem; border-radius: var(--radius-md);
+      background: var(--bg-elevated); border: 1px solid var(--border);
+      border-left: 5px solid var(--primary); display: none;
+    }
+    .res-box.open { display: block; animation: fadeSlide 0.2s ease; }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: translateY(0); } }
+
+    .res-header {
+      font-family: var(--font-display); font-size: 0.8rem; font-weight: 800;
+      text-transform: uppercase; letter-spacing: 0.06em; color: var(--primary); margin-bottom: 0.9rem;
+    }
+
+    .step-list { list-style: none; display: grid; gap: 0.95rem; }
+    .step-item { display: flex; align-items: flex-start; gap: 0.78rem; font-size: 0.94rem; color: var(--text-secondary); }
+    .step-badge {
+      width: 25px; height: 25px; border-radius: 50%; background: var(--primary); color: #fff;
+      font-family: var(--font-display); font-weight: 800; font-size: 0.76rem;
+      display: grid; place-items: center; flex-shrink: 0; margin-top: 1px;
+    }
+    .step-body { flex: 1; min-width: 0; }
+    .step-body strong { color: var(--text); }
+
+    .eq-stack {
+      margin-top: 0.55rem; padding: 0.8rem 1rem; background: var(--bg-math);
+      border: 1px solid var(--border); border-radius: 12px;
+      display: flex; flex-direction: column; gap: 0.6rem; overflow-x: auto;
+    }
+    .eq-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.85rem; flex-wrap: wrap; padding-bottom: 0.5rem; border-bottom: 1px dashed var(--border);
+    }
+    .eq-row:last-child { padding-bottom: 0; border-bottom: none; }
+    .eq-math { font-size: 0.99rem; color: var(--text); white-space: nowrap; }
+    .eq-note {
+      font-size: 0.76rem; font-weight: 600; color: var(--text-muted);
+      background: var(--bg-elevated); padding: 0.18rem 0.58rem; border-radius: 999px;
+      border: 1px solid var(--border); white-space: nowrap;
+    }
+
+    .tip-note {
+      margin-top: 0.85rem; padding: 0.78rem 1rem; border-radius: 11px;
+      background: var(--accent-blue-soft); border-left: 3.5px solid var(--accent-blue);
+      font-size: 0.87rem; color: var(--text-secondary);
+    }
+    .tip-note strong { color: var(--accent-blue); }
+
+    .final-ans {
+      margin-top: 1rem; padding: 0.8rem 1.05rem; border-radius: 12px;
+      background: var(--ok-bg); border: 1.5px solid var(--ok-border); color: var(--ok-text);
+      font-family: var(--font-display); font-weight: 800; font-size: 0.95rem;
+      display: flex; align-items: center; gap: 0.45rem; flex-wrap: wrap;
+    }
+
+    .gabarito-card {
+      background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: var(--radius-lg); padding: 1.7rem; margin: 2rem 0 2.5rem;
+      box-shadow: var(--shadow-md); scroll-margin-top: 112px;
+    }
+    .gabarito-card h2 { font-family: var(--font-display); font-size: 1.24rem; font-weight: 800; margin-bottom: 1rem; }
+    .gabarito-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 0.55rem; }
+    .gab-item {
+      background: var(--bg-elevated); border: 1px solid var(--border); border-radius: 10px;
+      padding: 0.6rem 0.8rem; font-size: 0.88rem; font-weight: 600;
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .gab-item strong { color: var(--primary); font-family: var(--font-display); }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 1.6rem 0 2.5rem;
+      text-align: center; font-size: 0.84rem; color: var(--text-muted);
+    }
+    footer strong { color: var(--text); }
+
+    .katex { font-size: 1.03em; }
+
+    @media (max-width: 820px) {
+      .guide-grid { grid-template-columns: repeat(2, 1fr); }
+      .options-grid-5 { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 560px) {
+      .hero-card, .q-card { padding: 1.2rem; }
+      .guide-grid { grid-template-columns: 1fr; }
+      .options-grid-5 { grid-template-columns: 1fr; }
+      .res-box { padding: 1.05rem; }
+    }
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .topbar, .controls-bar, .res-toggle { display: none !important; }
+      .q-card, .hero-card, .gabarito-card { box-shadow: none !important; border: 1px solid #cbd5e1 !important; break-inside: avoid; }
+      .q-card.hidden { display: block !important; }
+      .res-box { display: block !important; background: #f8fafc !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <a href="#topo" class="brand" aria-label="Educamob Mob.me">
+          <div class="brand-mark">M</div>
+          <div class="brand-text">
+            <span class="brand-name">educa<span>mob</span> · mob.me</span>
+            <span class="brand-sub">Matemática · 1ª Série EM · Recuperação (REC1)</span>
+          </div>
+        </a>
+        <div class="topbar-actions">
+          <div class="stat-pill">Acertos: <strong id="stat-score">0/20</strong></div>
+          <a href="#gabarito" class="btn-ghost">📋 Gabarito</a>
+          <button type="button" class="btn-ghost" id="btn-print" title="Imprimir ou salvar em PDF">🖨️ PDF</button>
+          <button type="button" class="btn-ghost" id="btn-theme" title="Alternar modo claro/escuro">🌙 Escuro</button>
+        </div>
+      </div>
+    </div>
+    <div class="subbar">
+      <div class="container">
+        <nav class="q-nav" aria-label="Navegação rápida entre as 20 questões">
+          <span class="q-nav-label">Ir para:</span>
+          <a class="q-jump" href="#q1">Q1</a><a class="q-jump" href="#q2">Q2</a><a class="q-jump" href="#q3">Q3</a><a class="q-jump" href="#q4">Q4</a><a class="q-jump" href="#q5">Q5</a><a class="q-jump" href="#q6">Q6</a><a class="q-jump" href="#q7">Q7</a><a class="q-jump" href="#q8">Q8</a><a class="q-jump" href="#q9">Q9</a><a class="q-jump" href="#q10">Q10</a><a class="q-jump" href="#q11">Q11</a><a class="q-jump" href="#q12">Q12</a><a class="q-jump" href="#q13">Q13</a><a class="q-jump" href="#q14">Q14</a><a class="q-jump" href="#q15">Q15</a><a class="q-jump" href="#q16">Q16</a><a class="q-jump" href="#q17">Q17</a><a class="q-jump" href="#q18">Q18</a><a class="q-jump" href="#q19">Q19</a><a class="q-jump" href="#q20">Q20</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="topo">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-badges">
+          <span class="badge badge-primary">📐 Matemática · 1ª Série EM</span>
+          <span class="badge badge-neutral">20 Exercícios Completos (REC1)</span>
+          <span class="badge badge-neutral">13 Diagramas Vetoriais SVG</span>
+        </div>
+        <h1>Revisão Completa de Matemática — 20 Questões Resolvidas</h1>
+        <p>
+          Resolução simples e detalhada das 20 questões da avaliação de Matemática (<strong>REC1/MAT/MED1</strong>), organizadas em quatro blocos: <strong>Função Afim (Q01–Q05)</strong>, <strong>Função Quadrática (Q06–Q10)</strong>, <strong>Trigonometria (Q11–Q15)</strong> e <strong>Geometria &amp; Pitágoras (Q16–Q20)</strong>.
+        </p>
+
+        <div class="guide-grid" aria-label="Resumo de fórmulas essenciais">
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">1</span> Função Afim</div>
+            <div class="guide-formula" data-tex="y = ax + b \;\;|\;\; a = \frac{\Delta y}{\Delta x}"></div>
+            <div class="guide-desc">Taxa constante (a) e valor inicial no eixo y (b).</div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">2</span> Quadrática</div>
+            <div class="guide-formula" data-tex="x_v = -\frac{b}{2a} \;\;|\;\; y_v = f(x_v)"></div>
+            <div class="guide-desc">Máximo (a &lt; 0) ou mínimo (a &gt; 0) no vértice da parábola.</div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">3</span> Trigonometria</div>
+            <div class="guide-formula" data-tex="\operatorname{sen} = \frac{\text{CO}}{\text{H}} \;\;|\;\; \operatorname{tg} = \frac{\text{CO}}{\text{CA}}"></div>
+            <div class="guide-desc">Ângulos notáveis: 30°, 45° e 60° no triângulo retângulo.</div>
+          </div>
+          <div class="guide-card">
+            <div class="guide-step"><span class="guide-num">4</span> Geometria</div>
+            <div class="guide-formula" data-tex="a^2 = b^2 + c^2 \;\;|\;\; A = \pi R^2"></div>
+            <div class="guide-desc">Pitágoras, triângulos 3-4-5 / 5-12-13 e área do círculo.</div>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="segmented" role="tablist" aria-label="Modo de exibição das resoluções">
+            <button type="button" class="seg-btn active" id="mode-estudo" role="tab" aria-selected="true">📖 Ver resoluções</button>
+            <button type="button" class="seg-btn" id="mode-pratica" role="tab" aria-selected="false">🎯 Modo Prática</button>
+          </div>
+          <div class="segmented" role="tablist" aria-label="Filtro por assunto">
+            <button type="button" class="seg-btn active" data-filter="todos">Todas (20)</button>
+            <button type="button" class="seg-btn" data-filter="afim">Afim (5)</button>
+            <button type="button" class="seg-btn" data-filter="quadratica">Quadrática (5)</button>
+            <button type="button" class="seg-btn" data-filter="trigonometria">Trig. (5)</button>
+            <button type="button" class="seg-btn" data-filter="geometria">Geom. (5)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="questions-root">
+      <article class="q-card" id="q1" data-block="afim" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 01</span>
+            <span class="q-tag blk-afim">Função Afim</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Rendimento Mensal de uma Aplicação</h2>
+        <div class="q-stem"><p>A função linear <span data-tex="R(t) = at + b"></span> expressa o rendimento <span data-tex="R"></span>, em milhares de reais, de certa aplicação. O tempo <span data-tex="t"></span> é contado em meses, <span data-tex="R(1) = -1"></span> e <span data-tex="R(2) = 1"></span>. Nessas condições, o rendimento obtido nessa aplicação, em quatro meses, é:</p></div>
+        
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">3.500,00 reais</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">4.500,00 reais</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">5.000,00 reais</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">5.500,00 reais</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">6.000,00 reais</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-1" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-1">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-1">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Calcule a taxa de variação (coeficiente angular a)</strong><br>Temos dois pontos da reta: (1, −1) e (2, 1):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="a = \frac{R(2) - R(1)}{2 - 1} = \frac{1 - (-1)}{1} = \mathbf{2}"></div><span class="eq-note">Aumenta 2 mil reais por mês</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Encontre o coeficiente linear b substituindo R(2) = 1</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="R(t) = 2t + b"></div><span class="eq-note">Lei da função com a = 2</span></div><div class="eq-row"><div class="eq-math" data-tex="1 = 2(2) + b \implies b = 1 - 4 = \mathbf{-3}"></div><span class="eq-note">Logo R(t) = 2t − 3</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Calcule R(4) e converta de milhares para reais</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="R(4) = 2(4) - 3 = 8 - 3 = \mathbf{5}"></div><span class="eq-note">5 milhares de reais</span></div><div class="eq-row"><div class="eq-math" data-tex="5 \times 1\,000 = \mathbf{5.000{,}00\text{ reais}}"></div><span class="eq-note">Rendimento no 4º mês</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) 5.000,00 reais.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q2" data-block="afim" data-answer="E">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 02</span>
+            <span class="q-tag blk-afim">Função Afim</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Preço em Função das Unidades Vendidas</h2>
+        <div class="q-stem"><p>No gráfico abaixo, está representada a relação que estabelece qual deve ser o preço <span data-tex="y"></span>, em reais, para que sejam vendidas <span data-tex="x"></span> unidades de determinado produto por dia.</p><p>Qual deve ser o preço, em reais, para que sejam vendidas <span data-tex="28"></span> unidades por dia?</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 360 220" class="diagram-svg" role="img" aria-label="Gráfico linear de preço y por unidades vendidas x">
+  <defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="currentColor"/></marker></defs>
+  <g stroke="var(--svg-grid)" stroke-width="1">
+    <line x1="60" y1="35" x2="320" y2="35"/><line x1="60" y1="80" x2="320" y2="80"/>
+    <line x1="60" y1="125" x2="320" y2="125"/><line x1="60" y1="170" x2="320" y2="170"/>
+    <line x1="120" y1="25" x2="120" y2="180"/><line x1="180" y1="25" x2="180" y2="180"/>
+    <line x1="240" y1="25" x2="240" y2="180"/><line x1="300" y1="25" x2="300" y2="180"/>
+  </g>
+  <line x1="50" y1="180" x2="335" y2="180" stroke="var(--text-secondary)" stroke-width="2" marker-end="url(#arr2)"/>
+  <line x1="60" y1="192" x2="60" y2="18" stroke="var(--text-secondary)" stroke-width="2" marker-end="url(#arr2)"/>
+  <line x1="60" y1="40" x2="305" y2="180" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="256" y1="152" x2="256" y2="180" stroke="var(--accent-blue)" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="60" y1="152" x2="256" y2="152" stroke="var(--accent-blue)" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <circle cx="60" cy="40" r="4.5" fill="var(--primary)"/>
+  <circle cx="305" cy="180" r="4.5" fill="var(--primary)"/>
+  <circle cx="256" cy="152" r="4.5" fill="var(--accent-blue)"/>
+  <text x="47" y="25" class="svg-lbl-b">y</text>
+  <text x="336" y="196" class="svg-lbl-b">x</text>
+  <text x="42" y="45" class="svg-lbl-p">7</text>
+  <text x="298" y="198" class="svg-lbl-p">35</text>
+  <text x="247" y="198" class="svg-lbl-blue">28</text>
+  <text x="36" y="156" class="svg-lbl-blue">y?</text>
+  <text x="45" y="196" class="svg-lbl-m">0</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">2,40</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">2,00</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">1,80</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">1,60</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">1,40</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-2" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-2">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-2">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Extraia os dois pontos dos eixos do gráfico</strong><br>A reta corta o eixo vertical em <strong>(0, 7)</strong> — portanto <strong>b = 7</strong> — e o eixo horizontal em <strong>(35, 0)</strong>.<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="a = \frac{0 - 7}{35 - 0} = -\frac{7}{35} = -\frac{1}{5} = \mathbf{-0{,}2}"></div><span class="eq-note">Função decrescente</span></div><div class="eq-row"><div class="eq-math" data-tex="y = -0{,}2x + 7"></div><span class="eq-note">Lei de formação da reta</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Substitua x = 28 unidades na equação</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="y = -0{,}2 \cdot 28 + 7"></div><span class="eq-note">Substituindo x = 28</span></div><div class="eq-row"><div class="eq-math" data-tex="y = -5{,}6 + 7 = \mathbf{1{,}40}"></div><span class="eq-note">Preço em reais</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa e) 1,40.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q3" data-block="afim" data-answer="D">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 03</span>
+            <span class="q-tag blk-afim">Função Afim</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Valor da Bandeirada do Táxi</h2>
+        <div class="q-stem"><p>Em uma corrida de táxi, é cobrado um valor inicial fixo, chamado de bandeirada, mais uma quantia proporcional aos quilômetros percorridos. Se por uma corrida de <span data-tex="8\text{ km}"></span> paga-se 28,50 reais e por uma corrida de <span data-tex="5\text{ km}"></span> paga-se 19,50 reais, então o valor da bandeirada é:</p></div>
+        
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">7,50 reais</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">6,50 reais</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">5,50 reais</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">4,50 reais</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">3,50 reais</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-3" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-3">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-3">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Descubra o preço cobrado por quilômetro (coeficiente a)</strong><br>A função do valor da corrida é P(x) = ax + b, onde <strong>a</strong> é o valor por km e <strong>b</strong> é a bandeirada:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="a = \frac{28{,}50 - 19{,}50}{8 - 5} = \frac{9{,}00}{3} = \mathbf{3{,}00\text{ reais/km}}"></div><span class="eq-note">Cada km custa 3,00 reais</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Substitua a corrida de 5 km para isolar a bandeirada (b)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="19{,}50 = 3{,}00 \cdot 5 + b"></div><span class="eq-note">P(5) = 19,50</span></div><div class="eq-row"><div class="eq-math" data-tex="19{,}50 = 15{,}00 + b \implies b = 19{,}50 - 15{,}00 = \mathbf{4{,}50\text{ reais}}"></div><span class="eq-note">Valor fixo da bandeirada</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa d) 4,50 reais.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q4" data-block="afim" data-answer="E">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 04</span>
+            <span class="q-tag blk-afim">Função Afim</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Massa Hepática e Volume Cardíaco</h2>
+        <div class="q-stem"><p>O treinamento físico, na dependência da qualidade e da quantidade de esforço realizado, provoca, ao longo do tempo, aumento do peso do fígado e do volume do coração. De acordo com dados experimentais realizados por Thörner e Dümmler (1996), existe uma relação linear expressa por <span data-tex="y = ax + b"></span>, onde <span data-tex="y"></span> representa o volume cardíaco em mililitros (ml) e <span data-tex="x"></span> representa a massa do fígado em gramas (g). A partir da leitura do gráfico abaixo, afirma-se que a lei de formação linear que descreve essa relação é:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 380 230" class="diagram-svg" role="img" aria-label="Gráfico volume cardíaco por massa do fígado">
+  <defs><marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="currentColor"/></marker></defs>
+  <line x1="68" y1="185" x2="352" y2="185" stroke="var(--text-secondary)" stroke-width="2" marker-end="url(#arr4)"/>
+  <line x1="78" y1="196" x2="78" y2="20" stroke="var(--text-secondary)" stroke-width="2" marker-end="url(#arr4)"/>
+  <line x1="120" y1="150" x2="328" y2="42" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="150" y1="134" x2="150" y2="185" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="78" y1="134" x2="150" y2="134" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="295" y1="59" x2="295" y2="185" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="78" y1="59" x2="295" y2="59" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <circle cx="150" cy="134" r="4.5" fill="var(--primary)"/>
+  <circle cx="295" cy="59" r="4.5" fill="var(--primary)"/>
+  <text x="86" y="24" class="svg-lbl-b">Volume cardíaco (ml)</text>
+  <text x="242" y="218" class="svg-lbl-b">Massa do fígado (g)</text>
+  <text x="36" y="63" class="svg-lbl-p">1315</text>
+  <text x="44" y="138" class="svg-lbl-p">745</text>
+  <text x="133" y="201" class="svg-lbl-p">1400</text>
+  <text x="278" y="201" class="svg-lbl-p">2000</text>
+</svg></div>
+
+        <div class="options-grid-1">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="y = 0{,}91x - 585"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="y = 0{,}92x + 585"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="y = -0{,}93x - 585"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="y = -0{,}94x + 585"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="y = 0{,}95x - 585"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-4" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-4">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-4">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Leia os dois pontos indicados no gráfico e calcule a inclinação a</strong><br>Os pontos destacados na reta são <strong>(1400, 745)</strong> e <strong>(2000, 1315)</strong>. Como a reta sobe, já sabemos que <strong>a &gt; 0</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="a = \frac{1315 - 745}{2000 - 1400} = \frac{570}{600} = \frac{57}{60} = \frac{19}{20} = \mathbf{0{,}95}"></div><span class="eq-note">Coeficiente angular positivo</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Encontre o coeficiente linear b usando o ponto (2000, 1315)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="1315 = 0{,}95 \cdot 2000 + b"></div><span class="eq-note">Substituindo x = 2000 e y = 1315</span></div><div class="eq-row"><div class="eq-math" data-tex="1315 = 1900 + b \implies b = 1315 - 1900 = \mathbf{-585}"></div><span class="eq-note">Coeficiente linear</span></div><div class="eq-row"><div class="eq-math" data-tex="y = \mathbf{0{,}95x - 585}"></div><span class="eq-note">Lei de formação</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa e) <span data-tex="y = 0{,}95x - 585"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q5" data-block="afim" data-answer="D">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 05</span>
+            <span class="q-tag blk-afim">Função Afim</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Redução Linear do Fêmur no Espaço</h2>
+        <div class="q-stem"><p>No espaço, a falta de gravidade faz com que os ossos diminuam de tamanho. O gráfico apresenta a evolução linear do tamanho do fêmur, ao longo de três meses, em um astronauta que, antes de ir para o espaço, tinha um fêmur de <span data-tex="50\text{ cm}"></span>. Considerando que essa tendência linear mantenha-se a mesma, o tamanho, em centímetro, do fêmur desse astronauta ao completar quatro meses no espaço será:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 390 230" class="diagram-svg" role="img" aria-label="Evolução linear do tamanho do fêmur do astronauta">
+  <g stroke="var(--svg-grid)" stroke-width="1">
+    <line x1="65" y1="30" x2="345" y2="30"/><line x1="65" y1="50" x2="345" y2="50"/>
+    <line x1="65" y1="70" x2="345" y2="70"/><line x1="65" y1="90" x2="345" y2="90"/>
+    <line x1="65" y1="110" x2="345" y2="110"/><line x1="65" y1="130" x2="345" y2="130"/>
+    <line x1="65" y1="150" x2="345" y2="150"/><line x1="65" y1="170" x2="345" y2="170"/>
+    <line x1="65" y1="190" x2="345" y2="190"/>
+    <line x1="121" y1="30" x2="121" y2="190"/><line x1="177" y1="30" x2="177" y2="190"/>
+    <line x1="233" y1="30" x2="233" y2="190"/><line x1="289" y1="30" x2="289" y2="190"/>
+    <line x1="345" y1="30" x2="345" y2="190"/>
+  </g>
+  <line x1="65" y1="190" x2="350" y2="190" stroke="var(--text-secondary)" stroke-width="2"/>
+  <line x1="65" y1="25" x2="65" y2="190" stroke="var(--text-secondary)" stroke-width="2"/>
+  <line x1="65" y1="30" x2="233" y2="120" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="233" y1="120" x2="289" y2="150" stroke="var(--accent-blue)" stroke-width="2.5" stroke-dasharray="5 4"/>
+  <circle cx="65" cy="30" r="4" fill="var(--primary)"/>
+  <circle cx="121" cy="60" r="4" fill="var(--primary)"/>
+  <circle cx="177" cy="90" r="4" fill="var(--primary)"/>
+  <circle cx="233" cy="120" r="4" fill="var(--primary)"/>
+  <circle cx="289" cy="150" r="4.5" fill="var(--accent-blue)"/>
+  <text x="38" y="34" class="svg-lbl-m">50</text>
+  <text x="31" y="74" class="svg-lbl-m">49</text>
+  <text x="27" y="94" class="svg-lbl-p">48,5</text>
+  <text x="38" y="114" class="svg-lbl-m">48</text>
+  <text x="31" y="154" class="svg-lbl-blue">47,0</text>
+  <text x="38" y="194" class="svg-lbl-m">46</text>
+  <text x="61" y="206" class="svg-lbl-m">0</text>
+  <text x="117" y="206" class="svg-lbl-m">1</text>
+  <text x="173" y="206" class="svg-lbl-p">2</text>
+  <text x="229" y="206" class="svg-lbl-m">3</text>
+  <text x="285" y="206" class="svg-lbl-blue">4</text>
+  <text x="341" y="206" class="svg-lbl-m">5</text>
+  <text x="170" y="224" class="svg-lbl-b">Tempo (mês)</text>
+  <text x="12" y="120" transform="rotate(-90 12 120)" class="svg-lbl-b">Tamanho (cm)</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">44,8</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">46,0</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">46,8</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">47,0</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">47,8</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-5" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-5">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-5">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Leia dois pontos exatos na grade do gráfico</strong><br>No tempo <strong>t = 0</strong>, o fêmur mede <strong>50 cm</strong>. No tempo <strong>t = 2 meses</strong>, a linha cruza exatamente o encontro da grade em <strong>48,5 cm</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{Redução em 2 meses} = 50 - 48{,}5 = \mathbf{1{,}5\text{ cm}}"></div><span class="eq-note">Perde 1,5 cm a cada 2 meses</span></div><div class="eq-row"><div class="eq-math" data-tex="a = \frac{-1{,}5}{2} = \mathbf{-0{,}75\text{ cm/mês}}"></div><span class="eq-note">Taxa mensal constante</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule o tamanho ao completar 4 meses</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="L(t) = 50 - 0{,}75t"></div><span class="eq-note">Função afim do comprimento</span></div><div class="eq-row"><div class="eq-math" data-tex="L(4) = 50 - 0{,}75 \cdot 4 = 50 - 3{,}0 = \mathbf{47{,}0\text{ cm}}"></div><span class="eq-note">Ou simplesmente 48,5 − 1,5 = 47,0 cm</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa d) 47,0.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q6" data-block="quadratica" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 06</span>
+            <span class="q-tag blk-quadratica">Função Quadrática</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Vértice de Função Quadrática Composta</h2>
+        <div class="q-stem"><p>A função quadrática <span data-tex="f(x)"></span> satisfaz a igualdade <span data-tex="f(2x + 1) = 4x^2 + 10x + 9"></span>, para todo <span data-tex="x \in \mathbb{R}"></span>. Assinale a alternativa que corresponde ao vértice da parábola dada pelo gráfico de <span data-tex="f(x)"></span>.</p></div>
+        
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="\left(\frac{3}{2},\,\frac{11}{4}\right)"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="\left(\frac{3}{2},\,-\frac{11}{4}\right)"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="\left(-\frac{3}{2},\,\frac{11}{4}\right)"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="\left(\frac{5}{4},\,\frac{11}{4}\right)"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="\left(-\frac{5}{4},\,\frac{11}{4}\right)"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-6" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-6">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-6">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Encontre a lei explícita de f(u) fazendo u = 2x + 1</strong><br>Isolando x em função de u, obtemos:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="u = 2x + 1 \implies x = \frac{u - 1}{2}"></div><span class="eq-note">Substituição de variável</span></div><div class="eq-row"><div class="eq-math" data-tex="f(u) = 4\left(\frac{u - 1}{2}\right)^2 + 10\left(\frac{u - 1}{2}\right) + 9"></div><span class="eq-note">Substituindo na expressão</span></div><div class="eq-row"><div class="eq-math" data-tex="f(u) = (u^2 - 2u + 1) + 5(u - 1) + 9 = \mathbf{u^2 + 3u + 5}"></div><span class="eq-note">Logo f(x) = x² + 3x + 5</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule as coordenadas do vértice (xᵥ, yᵥ) de f(x) = x² + 3x + 5</strong><br>Com a = 1, b = 3 e c = 5:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="x_v = -\frac{b}{2a} = -\frac{3}{2 \cdot 1} = \mathbf{-\frac{3}{2}}"></div><span class="eq-note">Abscissa do vértice</span></div><div class="eq-row"><div class="eq-math" data-tex="y_v = f\!\left(-\frac{3}{2}\right) = \frac{9}{4} - \frac{9}{2} + 5 = \frac{9 - 18 + 20}{4} = \mathbf{\frac{11}{4}}"></div><span class="eq-note">Ordenada do vértice</span></div></div></div></li></ol>
+          <div class="tip-note"><strong>💡 Dica de ouro:</strong> Atalho rápido: o mínimo de g(x) = 4x² + 10x + 9 ocorre em x = −10/8 = −5/4. Como u = 2x + 1, o xᵥ de f é 2(−5/4) + 1 = −3/2, com o mesmo valor mínimo yᵥ = 11/4!</div>
+          <div class="final-ans">✅ Alternativa c) <span data-tex="\left(-\frac{3}{2},\,\frac{11}{4}\right)"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q7" data-block="quadratica" data-answer="E">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 07</span>
+            <span class="q-tag blk-quadratica">Função Quadrática</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Ponto de Mínimo da Parábola</h2>
+        <div class="q-stem"><p>O gráfico da função <span data-tex="f(x) = x^2 + 2x - 3"></span> apresenta um ponto de mínimo. As coordenadas desse ponto são:</p></div>
+        
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">(1, −4)</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">(−1, −3)</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">(1, 4)</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">(0, 3)</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">(−1, −4)</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-7" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-7">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-7">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Identifique os coeficientes e calcule xᵥ</strong><br>Na função f(x) = x² + 2x − 3, temos <strong>a = 1</strong>, <strong>b = 2</strong> e <strong>c = −3</strong> (como a &gt; 0, o vértice é ponto de mínimo):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="x_v = -\frac{b}{2a} = -\frac{2}{2 \cdot 1} = \mathbf{-1}"></div><span class="eq-note">Cuidado com o sinal negativo!</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Substitua xᵥ = −1 na função para achar yᵥ</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="y_v = (-1)^2 + 2(-1) - 3 = 1 - 2 - 3 = \mathbf{-4}"></div><span class="eq-note">Ordenada do ponto de mínimo</span></div><div class="eq-row"><div class="eq-math" data-tex="V = \mathbf{(-1,\,-4)}"></div><span class="eq-note">Coordenadas do vértice</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa e) (−1, −4).</div>
+        </div>
+      </article>
+      <article class="q-card" id="q8" data-block="quadratica" data-answer="D">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 08</span>
+            <span class="q-tag blk-quadratica">Função Quadrática</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Interseção entre Reta e Parábola</h2>
+        <div class="q-stem"><p>Seja <span data-tex="f:\mathbb{R}\to\mathbb{R}"></span> dada por <span data-tex="f(x) = x - 1"></span> e <span data-tex="g:\mathbb{R}\to\mathbb{R}"></span> dada por <span data-tex="g(x) = x^2 - 5x + 4"></span>. A soma das abscissas dos pontos de interseção dos gráficos de <span data-tex="f"></span> e <span data-tex="g"></span> é:</p></div>
+        
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">1</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">4</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">5</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">6</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">10</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-8" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-8">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-8">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Iguale f(x) = g(x) para encontrar os pontos em comum</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="x^2 - 5x + 4 = x - 1"></div><span class="eq-note">Condição de interseção</span></div><div class="eq-row"><div class="eq-math" data-tex="x^2 - 6x + 5 = 0"></div><span class="eq-note">Equação do 2º grau resultante</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Verifique que há 2 raízes reais e some as abscissas</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\Delta = (-6)^2 - 4(1)(5) = 36 - 20 = 16 &gt; 0"></div><span class="eq-note">Garante 2 interseções reais (x = 1 e x = 5)</span></div><div class="eq-row"><div class="eq-math" data-tex="x_1 + x_2 = -\frac{b}{a} = -\frac{-6}{1} = \mathbf{6}"></div><span class="eq-note">Soma das raízes (Girard)</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa d) 6.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q9" data-block="quadratica" data-answer="A">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 09</span>
+            <span class="q-tag blk-quadratica">Função Quadrática</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Lucro Máximo de uma Gráfica</h2>
+        <div class="q-stem"><p>O lucro de uma gráfica ao imprimir folhetos é calculado pela função do 2º grau <span data-tex="L(x) = -x^2 + 6x - 2"></span>, em que <span data-tex="L(x)"></span> é o lucro em milhares de reais e <span data-tex="x"></span> é a quantidade, em milhares, de folhetos impressos. Nessas condições, o lucro máximo obtido e a quantidade de folhetos impressos, para que esse lucro máximo ocorra, são, respectivamente:</p></div>
+        
+
+        <div class="options-grid-1">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">7.000,00 reais e 3 000 folhetos.</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">5.000,00 reais e 7 000 folhetos.</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">3.000,00 reais e 3 000 folhetos.</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">7.000,00 reais e 7 000 folhetos.</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">8.000,00 reais e 7 000 folhetos.</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-9" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-9">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-9">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Ache a quantidade de folhetos (xᵥ) que maximiza o lucro</strong><br>Com a = −1, b = 6 e c = −2:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="x_v = -\frac{b}{2a} = -\frac{6}{2(-1)} = \mathbf{3}"></div><span class="eq-note">3 milhares = 3 000 folhetos</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Substitua x = 3 na função para obter o lucro máximo (yᵥ)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="L_{\text{máx}} = L(3) = -(3)^2 + 6(3) - 2"></div><span class="eq-note">Atenção: −(3²) = −9</span></div><div class="eq-row"><div class="eq-math" data-tex="L_{\text{máx}} = -9 + 18 - 2 = \mathbf{7}"></div><span class="eq-note">7 milhares = 7.000,00 reais</span></div></div></div></li></ol>
+          <div class="tip-note"><strong>💡 Dica de ouro:</strong> Fique atento à ordem pedida pelo enunciado ('respectivamente'): primeiro o lucro máximo (7.000,00 reais) e depois a quantidade (3 000 folhetos)!</div>
+          <div class="final-ans">✅ Alternativa a) 7.000,00 reais e 3 000 folhetos.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q10" data-block="quadratica" data-answer="D">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 10</span>
+            <span class="q-tag blk-quadratica">Função Quadrática</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Fretamento de Ônibus — Arrecadação Máxima</h2>
+        <div class="q-stem"><p>Uma empresa trabalha com fretamento de ônibus para o litoral. O valor cobrado por passageiro, no caso dos <span data-tex="50"></span> lugares disponíveis serem todos ocupados, é de 40,00 reais. No caso de não ocorrer a lotação máxima, cada passageiro deverá pagar 2,00 reais a mais por assento vazio. O valor máximo arrecadado por essa empresa, numa dessas viagens, é:</p></div>
+        
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">2.000,00 reais</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">2.200,00 reais</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">2.350,00 reais</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">2.450,00 reais</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">2.540,00 reais</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-10" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-10">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-10">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Monte a função da arrecadação R(x) usando x = nº de assentos vazios</strong><br>Com <strong>x</strong> assentos vazios, viajam <strong>(50 − x)</strong> passageiros e cada um paga <strong>(40 + 2x)</strong> reais:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="R(x) = (50 - x)(40 + 2x)"></div><span class="eq-note">Passageiros × Preço unitário</span></div><div class="eq-row"><div class="eq-math" data-tex="R(x) = 2000 + 100x - 40x - 2x^2 = \mathbf{-2x^2 + 60x + 2000}"></div><span class="eq-note">Função quadrática com a = −2 < 0</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Encontre xᵥ e calcule a arrecadação máxima</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="x_v = -\frac{b}{2a} = -\frac{60}{2(-2)} = \mathbf{15\text{ assentos vazios}}"></div><span class="eq-note">Viajam 50 − 15 = 35 passageiros</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Preço por passageiro} = 40 + 2(15) = \mathbf{70{,}00\text{ reais}}"></div><span class="eq-note">Acréscimo de 30,00 reais</span></div><div class="eq-row"><div class="eq-math" data-tex="R_{\text{máx}} = 35 \times 70 = \mathbf{2.450{,}00\text{ reais}}"></div><span class="eq-note">Arrecadação máxima</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa d) 2.450,00 reais.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q11" data-block="trigonometria" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 11</span>
+            <span class="q-tag blk-trigonometria">Trigonometria</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Cabos de Sustentação do Mastro da Bandeira</h2>
+        <div class="q-stem"><p>O mastro de uma bandeira foi instalado perpendicularmente ao solo em uma região plana. Três cabos de aço de mesmo comprimento serão presos num ponto <span data-tex="P"></span> do mastro, a uma altura <span data-tex="h"></span> do solo, formando um ângulo <span data-tex="\alpha"></span> com o chão. Há três opções de instalação:</p><ul class="stem-list"><li><strong>Opção I:</strong> <span data-tex="h = 11\text{ m}"></span> e <span data-tex="\alpha = 30\,{}^\circ"></span></li><li><strong>Opção II:</strong> <span data-tex="h = 12\text{ m}"></span> e <span data-tex="\alpha = 45\,{}^\circ"></span></li><li><strong>Opção III:</strong> <span data-tex="h = 18\text{ m}"></span> e <span data-tex="\alpha = 60\,{}^\circ"></span></li></ul><p>A opção escolhida é aquela em que a medida dos cabos seja a <strong>menor possível</strong>. Qual será a medida, em metro, de cada cabo?</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 360 220" class="diagram-svg" role="img" aria-label="Mastro da bandeira sustentado por cabos de aço formando ângulo alfa com o solo">
+  <polygon points="35,190 95,140 325,140 265,190" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.5"/>
+  <line x1="175" y1="165" x2="175" y2="25" stroke="var(--text)" stroke-width="3.2"/>
+  <polygon points="175,26 222,33 222,58 175,52" fill="#f59e0b" stroke="#b45309" stroke-width="1.3"/>
+  <line x1="175" y1="72" x2="88" y2="174" stroke="var(--text-muted)" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="175" y1="72" x2="210" y2="180" stroke="var(--text-muted)" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="175" y1="72" x2="275" y2="165" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="175" y1="165" x2="275" y2="165" stroke="var(--accent-blue)" stroke-width="2" stroke-dasharray="4 3"/>
+  <rect x="175" y="153" width="12" height="12" fill="none" stroke="var(--text-secondary)" stroke-width="1.5"/>
+  <path d="M 248,165 A 27,27 0 0 1 255,147" fill="none" stroke="var(--primary)" stroke-width="2"/>
+  <circle cx="175" cy="72" r="4" fill="var(--primary)"/>
+  <text x="160" y="74" class="svg-lbl-b">P</text>
+  <text x="155" y="126" class="svg-lbl-b">h</text>
+  <text x="234" y="112" class="svg-lbl-p">cabo (c)</text>
+  <text x="236" y="159" class="svg-lbl-p">α</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="\frac{22\sqrt{3}}{3}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="11\sqrt{2}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="12\sqrt{2}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="12\sqrt{3}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="22"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-11" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-11">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-11">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Relacione a altura h (cateto oposto) e o cabo c (hipotenusa) pelo seno</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\operatorname{sen}\alpha = \frac{h}{c} \implies c = \frac{h}{\operatorname{sen}\alpha}"></div><span class="eq-note">Fórmula do comprimento do cabo</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule e compare as três opções</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\text{Opção I: } c_1 = \frac{11}{\operatorname{sen} 30\,{}^\circ} = \frac{11}{1/2} = \mathbf{22\text{ m}}"></div><span class="eq-note">Maior cabo</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Opção II: } c_2 = \frac{12}{\operatorname{sen} 45\,{}^\circ} = \frac{12}{\sqrt{2}/2} = \frac{24}{\sqrt{2}} = \mathbf{12\sqrt{2}} \approx 16{,}97\text{ m}"></div><span class="eq-note">Menor cabo!</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Opção III: } c_3 = \frac{18}{\operatorname{sen} 60\,{}^\circ} = \frac{18}{\sqrt{3}/2} = \frac{36}{\sqrt{3}} = \mathbf{12\sqrt{3}} \approx 20{,}78\text{ m}"></div><span class="eq-note">Intermediário</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa c) <span data-tex="12\sqrt{2}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q12" data-block="trigonometria" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 12</span>
+            <span class="q-tag blk-trigonometria">Trigonometria</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Distância Mínima do Barco até a Praia</h2>
+        <div class="q-stem"><p>Para determinar a distância de um barco até a praia, um navegante mediu, a partir de um ponto <span data-tex="A"></span>, o ângulo visual <span data-tex="\alpha = 30\,{}^\circ"></span> mirando um ponto fixo <span data-tex="P"></span> da praia. Seguindo em linha reta por <span data-tex="AB = 2000\text{ m}"></span> até o ponto <span data-tex="B"></span>, passou a ver <span data-tex="P"></span> sob um ângulo visual <span data-tex="2\alpha = 60\,{}^\circ"></span>. Mantendo a mesma trajetória, a menor distância do barco até o ponto fixo <span data-tex="P"></span> será:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 400 205" class="diagram-svg" role="img" aria-label="Trajetória do barco nos pontos A e B mirando o ponto fixo P">
+  <defs><marker id="arr12" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="currentColor"/></marker></defs>
+  <line x1="35" y1="162" x2="195" y2="162" stroke="var(--text)" stroke-width="2.4"/>
+  <line x1="195" y1="162" x2="365" y2="162" stroke="var(--text-secondary)" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr12)"/>
+  <line x1="35" y1="162" x2="275" y2="42" stroke="var(--primary)" stroke-width="2.5"/>
+  <line x1="195" y1="162" x2="275" y2="42" stroke="var(--primary)" stroke-width="2.5"/>
+  <line x1="275" y1="42" x2="275" y2="162" stroke="var(--accent-blue)" stroke-width="2.2" stroke-dasharray="5 3"/>
+  <rect x="263" y="150" width="12" height="12" fill="none" stroke="var(--accent-blue)" stroke-width="1.6"/>
+  <path d="M 78,162 A 43,43 0 0 0 73,143" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+  <path d="M 228,162 A 33,33 0 0 0 213,134" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+  <circle cx="35" cy="162" r="3.5" fill="var(--text)"/>
+  <circle cx="195" cy="162" r="3.5" fill="var(--text)"/>
+  <circle cx="275" cy="42" r="4" fill="var(--primary)"/>
+  <text x="27" y="182" class="svg-lbl-b">A</text>
+  <text x="190" y="182" class="svg-lbl-b">B</text>
+  <text x="270" y="182" class="svg-lbl-blue">H</text>
+  <text x="282" y="39" class="svg-lbl-b">P</text>
+  <text x="86" y="155" class="svg-lbl-p">α = 30°</text>
+  <text x="223" y="138" class="svg-lbl-p">2α = 60°</text>
+  <text x="90" y="180" class="svg-lbl-m">AB = 2000 m</text>
+  <text x="282" y="110" class="svg-lbl-blue">d (mínima)</text>
+  <text x="282" y="196" class="svg-lbl-m">Trajetória do barco</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="1000\text{ m}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="1000\sqrt{3}\text{ m}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="2000\frac{\sqrt{3}}{3}\text{ m}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="2000\text{ m}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="2000\sqrt{3}\text{ m}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-12" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-12">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-12">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Use o Teorema do Ângulo Externo no triângulo ABP</strong><br>O ângulo externo em B (2α) é igual à soma dos dois ângulos internos não adjacentes (em A e em P):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\angle APB + \alpha = 2\alpha \implies \angle APB = \alpha = \mathbf{30\,{}^\circ}"></div><span class="eq-note">Dois ângulos iguais a 30°!</span></div><div class="eq-row"><div class="eq-math" data-tex="\triangle ABP \text{ é isósceles} \implies BP = AB = \mathbf{2000\text{ m}}"></div><span class="eq-note">Lados opostos a ângulos iguais</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule a menor distância d (perpendicular PH) no triângulo retângulo BHP</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\operatorname{sen} 60\,{}^\circ = \frac{d}{BP} \implies \frac{\sqrt{3}}{2} = \frac{d}{2000}"></div><span class="eq-note">Cateto oposto sobre hipotenusa</span></div><div class="eq-row"><div class="eq-math" data-tex="d = 2000 \cdot \frac{\sqrt{3}}{2} = \mathbf{1000\sqrt{3}\text{ m}}"></div><span class="eq-note">Menor distância até P</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) <span data-tex="1000\sqrt{3}\text{ m}"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q13" data-block="trigonometria" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 13</span>
+            <span class="q-tag blk-trigonometria">Trigonometria</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Área da Tampa do Reservatório (Tronco de Cone)</h2>
+        <div class="q-stem"><p>Uma empresa precisa comprar uma tampa para o seu reservatório, que tem a forma de um tronco de cone circular reto, conforme mostrado na figura. Considere que a base do reservatório tenha raio <span data-tex="r = 2\sqrt{3}\text{ m}"></span>, que sua lateral faça um ângulo de <span data-tex="60\,{}^\circ"></span> com o solo e que a altura seja <span data-tex="12\text{ m}"></span>. A tampa a ser comprada deverá cobrir uma área de:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 380 220" class="diagram-svg" role="img" aria-label="Reservatório em forma de tronco de cone circular reto com altura 12m e ângulo de 60 graus">
+  <ellipse cx="135" cy="44" rx="78" ry="18" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2.2"/>
+  <path d="M 92,182 A 43,12 0 0 0 178,182" fill="none" stroke="var(--text)" stroke-width="2"/>
+  <path d="M 92,182 A 43,12 0 0 1 178,182" fill="none" stroke="var(--text-muted)" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <line x1="57" y1="44" x2="92" y2="182" stroke="var(--text)" stroke-width="2.2"/>
+  <line x1="213" y1="44" x2="178" y2="182" stroke="var(--text)" stroke-width="2.2"/>
+  <line x1="178" y1="182" x2="245" y2="182" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <path d="M 205,182 A 27,27 0 0 0 185,157" fill="none" stroke="var(--primary)" stroke-width="1.8"/>
+  <text x="208" y="172" class="svg-lbl-p">60°</text>
+  <line x1="135" y1="44" x2="213" y2="44" stroke="var(--primary)" stroke-width="1.8" stroke-dasharray="4 2"/>
+  <text x="165" y="38" class="svg-lbl-p">R</text>
+  <line x1="135" y1="182" x2="178" y2="182" stroke="var(--accent-blue)" stroke-width="1.8"/>
+  <text x="137" y="205" class="svg-lbl-blue">r = 2√3 m</text>
+  <!-- Triângulo lateral auxiliar -->
+  <polygon points="278,182 342,182 342,54" fill="var(--accent-blue-soft)" stroke="var(--accent-blue)" stroke-width="2"/>
+  <rect x="330" y="170" width="12" height="12" fill="none" stroke="var(--accent-blue)" stroke-width="1.5"/>
+  <text x="292" y="174" class="svg-lbl-p">60°</text>
+  <text x="348" y="122" class="svg-lbl-blue">h = 12</text>
+  <text x="297" y="199" class="svg-lbl-blue">x = R − r</text>
+</svg></div>
+
+        <div class="options-grid-1">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="12\pi\text{ m}^2"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="108\pi\text{ m}^2"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="(12 + 2\sqrt{3})^2\pi\text{ m}^2"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="300\pi\text{ m}^2"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="(24 + 2\sqrt{3})^2\pi\text{ m}^2"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-13" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-13">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-13">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Encontre quanto o raio cresce (x = R − r) usando a tangente de 60°</strong><br>No triângulo retângulo lateral (altura h = 12 m oposta a 60° e base x = R − r adjacente a 60°):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\operatorname{tg} 60\,{}^\circ = \frac{h}{x} \implies \sqrt{3} = \frac{12}{x}"></div><span class="eq-note">Tangente = oposto / adjacente</span></div><div class="eq-row"><div class="eq-math" data-tex="x = \frac{12}{\sqrt{3}} \cdot \frac{\sqrt{3}}{\sqrt{3}} = \frac{12\sqrt{3}}{3} = \mathbf{4\sqrt{3}\text{ m}}"></div><span class="eq-note">Racionalizando</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Some com o raio da base inferior para achar o raio R da tampa</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="R = r + x = 2\sqrt{3} + 4\sqrt{3} = \mathbf{6\sqrt{3}\text{ m}}"></div><span class="eq-note">Raio superior (tampa)</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Calcule a área do círculo da tampa (A = πR²)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="A = \pi R^2 = \pi \cdot (6\sqrt{3})^2 = \pi \cdot (36 \cdot 3) = \mathbf{108\pi\text{ m}^2}"></div><span class="eq-note">Área da tampa</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) <span data-tex="108\pi\text{ m}^2"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q14" data-block="trigonometria" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 14</span>
+            <span class="q-tag blk-trigonometria">Trigonometria</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Altura do Avião na Decolagem</h2>
+        <div class="q-stem"><p>Um avião, em uma decolagem, imediatamente após sair do chão, desloca-se <span data-tex="1000\text{ m}"></span> em uma trajetória linear que forma <span data-tex="30\,{}^\circ"></span> com o plano horizontal. A quantos metros de altura, em relação à pista, o avião está após esse deslocamento?</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 360 190" class="diagram-svg" role="img" aria-label="Avião decolando a 30 graus percorrendo 1000 metros">
+  <polygon points="40,155 315,155 315,50" fill="var(--primary-soft)" stroke="var(--border-strong)" stroke-width="1.5"/>
+  <line x1="40" y1="155" x2="315" y2="155" stroke="var(--text)" stroke-width="2.2"/>
+  <line x1="40" y1="155" x2="315" y2="50" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="315" y1="50" x2="315" y2="155" stroke="var(--accent-blue)" stroke-width="2.4" stroke-dasharray="5 3"/>
+  <rect x="303" y="143" width="12" height="12" fill="none" stroke="var(--accent-blue)" stroke-width="1.6"/>
+  <path d="M 92,155 A 52,52 0 0 0 88,136" fill="none" stroke="var(--primary)" stroke-width="2"/>
+  <text x="98" y="147" class="svg-lbl-p">30°</text>
+  <text x="148" y="92" class="svg-lbl-p">1000 m</text>
+  <text x="322" y="108" class="svg-lbl-blue">h = ?</text>
+  <text x="142" y="175" class="svg-lbl-m">Pista (horizontal)</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">200 m</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">500 m</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">800 m</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">1000 m</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">1200 m</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-14" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-14">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-14">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Identifique os lados no triângulo retângulo</strong><br>A trajetória percorrida (<strong>1000 m</strong>) é a <strong>hipotenusa</strong>, e a altura <strong>h</strong> é o <strong>cateto oposto</strong> ao ângulo de 30°:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\operatorname{sen} 30\,{}^\circ = \frac{h}{1000}"></div><span class="eq-note">Seno = oposto / hipotenusa</span></div><div class="eq-row"><div class="eq-math" data-tex="\frac{1}{2} = \frac{h}{1000} \implies h = \frac{1000}{2} = \mathbf{500\text{ m}}"></div><span class="eq-note">Altura do avião</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) 500 m.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q15" data-block="trigonometria" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 15</span>
+            <span class="q-tag blk-trigonometria">Trigonometria</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Travessia do Barco pelo Rio</h2>
+        <div class="q-stem"><p>Um barco atravessa de uma margem para outra de um rio num trecho onde a largura é de <span data-tex="100\text{ metros}"></span>. Sabendo que esse barco seguiu uma direção que forma um ângulo de <span data-tex="30\,{}^\circ"></span> com uma das margens, qual foi a distância percorrida pelo barco?</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 370 195" class="diagram-svg" role="img" aria-label="Barco atravessando rio de 100m de largura a 30 graus com a margem">
+  <rect x="25" y="42" width="320" height="110" fill="var(--accent-blue-soft)" rx="6"/>
+  <line x1="25" y1="42" x2="345" y2="42" stroke="var(--accent-blue)" stroke-width="2.2"/>
+  <line x1="25" y1="152" x2="345" y2="152" stroke="var(--accent-blue)" stroke-width="2.2"/>
+  <line x1="70" y1="152" x2="275" y2="42" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="275" y1="42" x2="275" y2="152" stroke="var(--text)" stroke-width="2" stroke-dasharray="5 3"/>
+  <rect x="263" y="140" width="12" height="12" fill="none" stroke="var(--text)" stroke-width="1.5"/>
+  <path d="M 118,152 A 48,48 0 0 0 112,130" fill="none" stroke="var(--primary)" stroke-width="2"/>
+  <text x="122" y="144" class="svg-lbl-p">30°</text>
+  <text x="146" y="88" class="svg-lbl-p">d = ?</text>
+  <text x="283" y="102" class="svg-lbl-b">100 m</text>
+  <text x="32" y="34" class="svg-lbl-m">Margem oposta</text>
+  <text x="32" y="172" class="svg-lbl-m">Margem de partida</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">100 m</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">200 m</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">300 m</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">400 m</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">500 m</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-15" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-15">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-15">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Aplique o seno de 30° no triângulo retângulo da travessia</strong><br>A largura do rio (<strong>100 m</strong>) é o <strong>cateto oposto</strong> ao ângulo de 30°, e a distância percorrida <strong>d</strong> é a <strong>hipotenusa</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="\operatorname{sen} 30\,{}^\circ = \frac{100}{d}"></div><span class="eq-note">Cateto oposto sobre hipotenusa</span></div><div class="eq-row"><div class="eq-math" data-tex="\frac{1}{2} = \frac{100}{d} \implies d = 2 \times 100 = \mathbf{200\text{ m}}"></div><span class="eq-note">Distância percorrida</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) 200 m.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q16" data-block="geometria" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 16</span>
+            <span class="q-tag blk-geometria">Geometria & Pitágoras</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Navegação na Baía de Guanabara</h2>
+        <div class="q-stem"><p>Observe os pontos <span data-tex="A"></span>, em Magé; <span data-tex="B"></span>, na Ilha de Paquetá; e <span data-tex="C"></span>, na Ilha do Governador. Admita que uma embarcação navegue em linha reta de <span data-tex="A"></span> até <span data-tex="B"></span> percorrendo <span data-tex="6\text{ km}"></span>, em seguida de <span data-tex="B"></span> até <span data-tex="C"></span> por mais <span data-tex="5{,}3\text{ km}"></span> e retorne de <span data-tex="C"></span> até <span data-tex="A"></span>. Admitindo que o triângulo <span data-tex="ABC"></span> é retângulo em <span data-tex="B"></span>, a distância entre <span data-tex="C"></span> e <span data-tex="A"></span>, em quilômetros, é aproximadamente igual a:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 360 205" class="diagram-svg" role="img" aria-label="Triângulo retângulo ABC na Baía de Guanabara com AB=6km e BC=5,3km">
+  <rect x="20" y="16" width="320" height="172" rx="12" fill="var(--accent-blue-soft)" stroke="var(--border)"/>
+  <polygon points="105,152 245,100 185,42" fill="var(--bg-card)" fill-opacity="0.72" stroke="var(--primary)" stroke-width="2.5"/>
+  <!-- Ângulo reto em B (245,100) -->
+  <path d="M 233,104 L 225,96 L 236,91" fill="none" stroke="var(--text)" stroke-width="1.7"/>
+  <circle cx="185" cy="42" r="4.5" fill="var(--primary)"/>
+  <circle cx="245" cy="100" r="4.5" fill="var(--primary)"/>
+  <circle cx="105" cy="152" r="4.5" fill="var(--primary)"/>
+  <text x="193" y="38" class="svg-lbl-b">A (Magé)</text>
+  <text x="252" y="104" class="svg-lbl-b">B (Paquetá)</text>
+  <text x="32" y="169" class="svg-lbl-b">C (Ilha do Governador)</text>
+  <text x="223" y="67" class="svg-lbl-p">6 km</text>
+  <text x="176" y="142" class="svg-lbl-p">5,3 km</text>
+  <text x="116" y="92" class="svg-lbl-blue">CA = ?</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">7</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">8</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">9</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">10</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">11</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-16" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-16">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-16">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Aplique o Teorema de Pitágoras com hipotenusa CA</strong><br>Como o ângulo reto está em B, os catetos são <strong>AB = 6 km</strong> e <strong>BC = 5,3 km</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="CA^2 = AB^2 + BC^2 = 6^2 + (5{,}3)^2"></div><span class="eq-note">Teorema de Pitágoras</span></div><div class="eq-row"><div class="eq-math" data-tex="CA^2 = 36 + 28{,}09 = \mathbf{64{,}09}"></div><span class="eq-note">Quase exatamente 64!</span></div><div class="eq-row"><div class="eq-math" data-tex="CA = \sqrt{64{,}09} \approx \mathbf{8{,}006 \approx 8\text{ km}}"></div><span class="eq-note">Distância aproximada</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) 8.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q17" data-block="geometria" data-answer="D">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 17</span>
+            <span class="q-tag blk-geometria">Geometria & Pitágoras</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Semicircunferência Inscrita no Retângulo</h2>
+        <div class="q-stem"><p>Na figura, o ponto <span data-tex="P"></span> divide o lado <span data-tex="\overline{BC}"></span> do retângulo <span data-tex="ABCD"></span> em <span data-tex="BP = 9\text{ cm}"></span> e <span data-tex="PC = 4\text{ cm}"></span>. O retângulo possui uma semicircunferência de diâmetro <span data-tex="\overline{AD}"></span> inscrita a ele, e <span data-tex="Q"></span> é um ponto dessa semicircunferência tal que <span data-tex="\overline{QP}"></span> é perpendicular a <span data-tex="\overline{BC}"></span>. A medida de <span data-tex="\overline{QP}"></span>, em centímetros, é:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 380 215" class="diagram-svg" role="img" aria-label="Retângulo ABCD com semicircunferência inscrita de diâmetro AD, BP=9cm e PC=4cm">
+  <rect x="45" y="48" width="290" height="145" fill="var(--bg-elevated)" stroke="var(--text)" stroke-width="2"/>
+  <path d="M 45,193 A 145,145 0 0 1 335,193" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2.4"/>
+  <!-- P em 9/13 de 290 = 200.77 => x = 245.77; y_Q = 193 - sqrt(145^2 - 55.77^2) = 193 - 133.85 = 59.15 -->
+  <line x1="246" y1="48" x2="246" y2="59" stroke="#ef4444" stroke-width="3.2"/>
+  <line x1="246" y1="59" x2="246" y2="193" stroke="var(--accent-blue)" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="190" y1="193" x2="246" y2="59" stroke="var(--accent-blue)" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <circle cx="246" cy="48" r="3.5" fill="var(--text)"/>
+  <circle cx="246" cy="59" r="4" fill="#ef4444"/>
+  <circle cx="190" cy="193" r="3.5" fill="var(--accent-blue)"/>
+  <text x="32" y="198" class="svg-lbl-b">A</text>
+  <text x="32" y="52" class="svg-lbl-b">B</text>
+  <text x="342" y="52" class="svg-lbl-b">C</text>
+  <text x="342" y="198" class="svg-lbl-b">D</text>
+  <text x="242" y="40" class="svg-lbl-b">P</text>
+  <text x="253" y="68" class="svg-lbl-p">Q</text>
+  <text x="184" y="209" class="svg-lbl-blue">O</text>
+  <text x="135" y="35" class="svg-lbl-m">9 cm</text>
+  <text x="280" y="35" class="svg-lbl-m">4 cm</text>
+  <text x="252" y="132" class="svg-lbl-blue">y = 6</text>
+  <text x="195" y="122" class="svg-lbl-blue">R = 6,5</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">0,75</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">0,60</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">0,25</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">0,50</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">0,40</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-17" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-17">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-17">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Determine o diâmetro e o raio da semicircunferência (= altura do retângulo)</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="AD = BC = BP + PC = 9 + 4 = \mathbf{13\text{ cm}}"></div><span class="eq-note">Diâmetro da semicircunferência</span></div><div class="eq-row"><div class="eq-math" data-tex="R = AB = \frac{13}{2} = \mathbf{6{,}5\text{ cm}}"></div><span class="eq-note">Raio = altura do retângulo</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule a distância y do ponto Q até a base AD</strong><br>Pelo triângulo retângulo formado pelo centro O, o pé da perpendicular de Q em AD e o ponto Q (onde a distância horizontal de O até P é 9 − 6,5 = 2,5 cm):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="y^2 + (2{,}5)^2 = (6{,}5)^2"></div><span class="eq-note">Pitágoras com raio R = 6,5</span></div><div class="eq-row"><div class="eq-math" data-tex="y^2 = 42{,}25 - 6{,}25 = 36 \implies y = \mathbf{6\text{ cm}}"></div><span class="eq-note">Altura de Q acima da base AD</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Subtraia da altura total do retângulo para obter QP</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="QP = R - y = 6{,}5 - 6 = \mathbf{0{,}50\text{ cm}}"></div><span class="eq-note">Segmento superior QP</span></div></div></div></li></ol>
+          <div class="tip-note"><strong>💡 Dica de ouro:</strong> Caminho alternativo ainda mais rápido: qualquer ponto Q na semicircunferência forma um triângulo retângulo AQD, e pela relação métrica da altura h² = m · n temos y² = 9 × 4 = 36 ⇒ y = 6 cm!</div>
+          <div class="final-ans">✅ Alternativa d) 0,50.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q18" data-block="geometria" data-answer="B">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 18</span>
+            <span class="q-tag blk-geometria">Geometria & Pitágoras</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Círculo Tangente a um Lado do Quadrado</h2>
+        <div class="q-stem"><p>Na figura abaixo, <span data-tex="ABCD"></span> é um quadrado de área igual a <span data-tex="64"></span>. O círculo sombreado passa pelos vértices <span data-tex="A"></span> e <span data-tex="B"></span> do quadrado e é tangente ao lado <span data-tex="\overline{CD}"></span>. A área do círculo é:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 340 230" class="diagram-svg" role="img" aria-label="Quadrado ABCD de área 64 com círculo passando por A e B e tangente a CD">
+  <!-- Square side = 144 (18px per unit). Top CD at y=30, bottom AB at y=174, x from 98 to 242 -->
+  <!-- Circle center O at (170, 30 + 5*18 = 120), radius R = 5*18 = 90 -->
+  <circle cx="170" cy="120" r="90" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="2.5"/>
+  <rect x="98" y="30" width="144" height="144" fill="none" stroke="var(--text)" stroke-width="2.2"/>
+  <line x1="170" y1="30" x2="170" y2="174" stroke="var(--accent-blue)" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="170" y1="120" x2="242" y2="174" stroke="var(--accent-blue)" stroke-width="2.2"/>
+  <rect x="170" y="162" width="11" height="12" fill="none" stroke="var(--accent-blue)" stroke-width="1.4"/>
+  <circle cx="170" cy="120" r="4" fill="var(--accent-blue)"/>
+  <circle cx="98" cy="174" r="3.5" fill="var(--text)"/>
+  <circle cx="242" cy="174" r="3.5" fill="var(--text)"/>
+  <text x="84" y="28" class="svg-lbl-b">D</text>
+  <text x="246" y="28" class="svg-lbl-b">C</text>
+  <text x="82" y="182" class="svg-lbl-b">A</text>
+  <text x="247" y="182" class="svg-lbl-b">B</text>
+  <text x="155" y="124" class="svg-lbl-blue">O</text>
+  <text x="176" y="80" class="svg-lbl-p">R</text>
+  <text x="128" y="152" class="svg-lbl-blue">8 − R</text>
+  <text x="200" y="188" class="svg-lbl-b">4</text>
+  <text x="210" y="143" class="svg-lbl-blue">R</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="32\pi"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="25\pi"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="24\pi"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="20\pi"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="16\pi"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-18" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-18">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-18">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Calcule o lado do quadrado e monte o triângulo retângulo com o centro O</strong><br>Como a área do quadrado é 64, o lado mede <strong>L = √64 = 8</strong>. Como o círculo tangencia CD no ponto médio, o centro O está a uma distância <strong>R</strong> de CD e, portanto, a <strong>(8 − R)</strong> do lado oposto AB. A metade de AB vale <strong>4</strong>:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="R^2 = 4^2 + (8 - R)^2"></div><span class="eq-note">Pitágoras no triângulo retângulo O–M–B</span></div><div class="eq-row"><div class="eq-math" data-tex="R^2 = 16 + 64 - 16R + R^2"></div><span class="eq-note">R² cancela dos dois lados!</span></div><div class="eq-row"><div class="eq-math" data-tex="16R = 80 \implies R = \frac{80}{16} = \mathbf{5}"></div><span class="eq-note">Raio do círculo</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Calcule a área do círculo</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="A = \pi R^2 = \pi \cdot 5^2 = \mathbf{25\pi}"></div><span class="eq-note">Área sombreada</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa b) <span data-tex="25\pi"></span>.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q19" data-block="geometria" data-answer="E">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 19</span>
+            <span class="q-tag blk-geometria">Geometria & Pitágoras</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Perímetro do Triângulo ACE no Retângulo</h2>
+        <div class="q-stem"><p>Considere o retângulo <span data-tex="ABCD"></span>, com <span data-tex="AB = 12\text{ cm}"></span>, <span data-tex="AD = 9\text{ cm}"></span> e <span data-tex="EC = 13\text{ cm}"></span>, sendo <span data-tex="E"></span> um ponto sobre o lado <span data-tex="\overline{AD}"></span>, conforme mostra a figura. O perímetro do triângulo <span data-tex="ACE"></span>, destacado na figura, é igual a:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 360 215" class="diagram-svg" role="img" aria-label="Retângulo ABCD com AB=12cm, AD=9cm, EC=13cm e triângulo ACE destacado">
+  <!-- Scale 18px/cm: x from 70 to 286 (width 216), y from 28 to 190 (height 162). ED=5cm => y_E = 28 + 90 = 118 -->
+  <rect x="70" y="28" width="216" height="162" fill="var(--bg-elevated)" stroke="var(--text)" stroke-width="2"/>
+  <polygon points="70,190 70,118 286,28" fill="var(--accent-blue-soft)" stroke="var(--accent-blue)" stroke-width="2.6"/>
+  <text x="54" y="30" class="svg-lbl-b">D</text>
+  <text x="292" y="30" class="svg-lbl-b">C</text>
+  <text x="54" y="196" class="svg-lbl-b">A</text>
+  <text x="292" y="196" class="svg-lbl-b">B</text>
+  <text x="54" y="122" class="svg-lbl-blue">E</text>
+  <text x="150" y="65" class="svg-lbl-blue">EC = 13 cm</text>
+  <text x="160" y="207" class="svg-lbl-b">12 cm</text>
+  <text x="16" y="114" class="svg-lbl-m">9 cm</text>
+  <text x="76" y="78" class="svg-lbl-p">ED = 5</text>
+  <text x="76" y="156" class="svg-lbl-p">AE = 4</text>
+  <text x="188" y="132" class="svg-lbl-blue">AC = 15</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text">35 cm</span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text">28 cm</span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text">30 cm</span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text">25 cm</span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text">32 cm</span></button>
+        </div>
+        <div class="opt-feedback" id="fb-19" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-19">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-19">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Ache o segmento ED no triângulo retângulo EDC (e depois AE)</strong><br>Temos DC = AB = 12 cm e EC = 13 cm (triângulo pitagórico 5–12–13):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="ED^2 + 12^2 = 13^2 \implies ED^2 = 169 - 144 = 25 \implies ED = \mathbf{5\text{ cm}}"></div><span class="eq-note">Cateto superior</span></div><div class="eq-row"><div class="eq-math" data-tex="AE = AD - ED = 9 - 5 = \mathbf{4\text{ cm}}"></div><span class="eq-note">Primeiro lado de △ACE</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Ache a diagonal AC no triângulo retângulo ABC</strong><br>Com catetos 12 cm e 9 cm (triplo do triângulo 3–4–5):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="AC^2 = 12^2 + 9^2 = 144 + 81 = 225 \implies AC = \mathbf{15\text{ cm}}"></div><span class="eq-note">Terceiro lado de △ACE</span></div></div></div></li><li class="step-item"><span class="step-badge">3</span><div class="step-body"><strong>Some os três lados do triângulo ACE</strong><br><div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="2p = AE + EC + AC = 4 + 13 + 15 = \mathbf{32\text{ cm}}"></div><span class="eq-note">Perímetro do triângulo destacado</span></div></div></div></li></ol>
+          
+          <div class="final-ans">✅ Alternativa e) 32 cm.</div>
+        </div>
+      </article>
+      <article class="q-card" id="q20" data-block="geometria" data-answer="C">
+        <div class="q-head">
+          <div class="q-head-left">
+            <span class="q-num">Questão 20</span>
+            <span class="q-tag blk-geometria">Geometria & Pitágoras</span>
+          </div>
+          <span class="q-source">REC1 · Matemática · 1ª Série EM</span>
+        </div>
+
+        <h2 class="q-title">Taxa de Variação da Distância entre Duas Pessoas</h2>
+        <div class="q-stem"><p>Duas pessoas começam a andar a partir do mesmo ponto e no mesmo instante. Uma delas anda na direção leste a uma velocidade de <span data-tex="4\text{ km/h}"></span>, e a outra anda na direção nordeste a <span data-tex="4\sqrt{2}\text{ km/h}"></span>. A taxa de variação da distância entre as duas pessoas, após <span data-tex="15\text{ minutos}"></span>, será:</p></div>
+        <div class="diagram-wrap"><svg viewBox="0 0 350 210" class="diagram-svg" role="img" aria-label="Deslocamento das duas pessoas para Leste e Nordeste formando triângulo retângulo">
+  <defs><marker id="arr20" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,1 L9,5 L0,9 z" fill="currentColor"/></marker></defs>
+  <line x1="65" y1="170" x2="295" y2="170" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr20)"/>
+  <line x1="65" y1="170" x2="65" y2="20" stroke="var(--text-muted)" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arr20)"/>
+  <line x1="65" y1="170" x2="195" y2="170" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="65" y1="170" x2="195" y2="40" stroke="var(--primary)" stroke-width="3"/>
+  <line x1="195" y1="170" x2="195" y2="40" stroke="var(--accent-blue)" stroke-width="2.6" stroke-dasharray="5 3"/>
+  <rect x="183" y="158" width="12" height="12" fill="none" stroke="var(--accent-blue)" stroke-width="1.6"/>
+  <path d="M 105,170 A 40,40 0 0 0 93,142" fill="none" stroke="var(--primary)" stroke-width="2"/>
+  <circle cx="65" cy="170" r="4" fill="var(--text)"/>
+  <circle cx="195" cy="170" r="4.5" fill="var(--primary)"/>
+  <circle cx="195" cy="40" r="4.5" fill="var(--primary)"/>
+  <text x="58" y="18" class="svg-lbl-m">Norte</text>
+  <text x="298" y="174" class="svg-lbl-m">Leste</text>
+  <text x="108" y="158" class="svg-lbl-p">45°</text>
+  <text x="112" y="189" class="svg-lbl-p">4t (Leste)</text>
+  <text x="78" y="96" class="svg-lbl-p">4√2·t (NE)</text>
+  <text x="204" y="110" class="svg-lbl-blue">D(t) = 4t</text>
+</svg></div>
+
+        <div class="options-grid-5">
+          <button type="button" class="opt-btn" data-opt="A"><span class="opt-letter">a</span><span class="opt-text"><span data-tex="0\text{ km/h}"></span></span></button><button type="button" class="opt-btn" data-opt="B"><span class="opt-letter">b</span><span class="opt-text"><span data-tex="2\text{ km/h}"></span></span></button><button type="button" class="opt-btn" data-opt="C"><span class="opt-letter">c</span><span class="opt-text"><span data-tex="4\text{ km/h}"></span></span></button><button type="button" class="opt-btn" data-opt="D"><span class="opt-letter">d</span><span class="opt-text"><span data-tex="6\text{ km/h}"></span></span></button><button type="button" class="opt-btn" data-opt="E"><span class="opt-letter">e</span><span class="opt-text"><span data-tex="8\text{ km/h}"></span></span></button>
+        </div>
+        <div class="opt-feedback" id="fb-20" aria-live="polite"></div>
+
+        <div class="res-bar">
+          <button type="button" class="res-toggle" data-target="res-20">Ocultar resolução</button>
+        </div>
+
+        <div class="res-box open" id="res-20">
+          <div class="res-header">Resolução simples e detalhada</div>
+          <ol class="step-list"><li class="step-item"><span class="step-badge">1</span><div class="step-body"><strong>Decomponha o deslocamento da 2ª pessoa (Nordeste = 45° com o Leste)</strong><br>Após um tempo qualquer <strong>t</strong> (em horas), a 1ª pessoa está em <strong>(4t, 0)</strong>. Já a 2ª pessoa percorre <strong>4√2 · t</strong> a 45°:<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="x_2 = 4\sqrt{2}\,t \cdot \cos 45\,{}^\circ = 4\sqrt{2}\,t \cdot \frac{\sqrt{2}}{2} = \mathbf{4t}"></div><span class="eq-note">Mesma coordenada Leste da 1ª pessoa!</span></div><div class="eq-row"><div class="eq-math" data-tex="y_2 = 4\sqrt{2}\,t \cdot \operatorname{sen} 45\,{}^\circ = 4\sqrt{2}\,t \cdot \frac{\sqrt{2}}{2} = \mathbf{4t}"></div><span class="eq-note">Distância para o Norte</span></div></div></div></li><li class="step-item"><span class="step-badge">2</span><div class="step-body"><strong>Escreva a distância D(t) entre elas e leia a taxa de variação</strong><br>Como ambas têm a mesma coordenada horizontal (x₁ = x₂ = 4t), a distância entre elas é puramente vertical (ou equivalente pela Lei dos Cossenos):<div class="eq-stack"><div class="eq-row"><div class="eq-math" data-tex="D(t) = \sqrt{(4t - 4t)^2 + (4t - 0)^2} = \mathbf{4t}"></div><span class="eq-note">Função afim de taxa constante</span></div><div class="eq-row"><div class="eq-math" data-tex="\text{Taxa de variação} = \frac{\Delta D}{\Delta t} = \mathbf{4\text{ km/h}}"></div><span class="eq-note">Constante em qualquer instante (inclusive aos 15 min)</span></div></div></div></li></ol>
+          <div class="tip-note"><strong>💡 Dica de ouro:</strong> Como D(t) = 4t cresce linearmente, os '15 minutos' não mudam a resposta: a taxa de variação é constante e sempre igual a 4 km/h!</div>
+          <div class="final-ans">✅ Alternativa c) <span data-tex="4\text{ km/h}"></span>.</div>
+        </div>
+      </article>
+    </div>
+
+    <section class="gabarito-card" id="gabarito">
+      <h2>📋 Gabarito Oficial Consolidado (20 Questões)</h2>
+      <div class="gabarito-grid"><div class="gab-item"><strong>Q01</strong><span>Letra c</span></div><div class="gab-item"><strong>Q02</strong><span>Letra e</span></div><div class="gab-item"><strong>Q03</strong><span>Letra d</span></div><div class="gab-item"><strong>Q04</strong><span>Letra e</span></div><div class="gab-item"><strong>Q05</strong><span>Letra d</span></div><div class="gab-item"><strong>Q06</strong><span>Letra c</span></div><div class="gab-item"><strong>Q07</strong><span>Letra e</span></div><div class="gab-item"><strong>Q08</strong><span>Letra d</span></div><div class="gab-item"><strong>Q09</strong><span>Letra a</span></div><div class="gab-item"><strong>Q10</strong><span>Letra d</span></div><div class="gab-item"><strong>Q11</strong><span>Letra c</span></div><div class="gab-item"><strong>Q12</strong><span>Letra b</span></div><div class="gab-item"><strong>Q13</strong><span>Letra b</span></div><div class="gab-item"><strong>Q14</strong><span>Letra b</span></div><div class="gab-item"><strong>Q15</strong><span>Letra b</span></div><div class="gab-item"><strong>Q16</strong><span>Letra b</span></div><div class="gab-item"><strong>Q17</strong><span>Letra d</span></div><div class="gab-item"><strong>Q18</strong><span>Letra b</span></div><div class="gab-item"><strong>Q19</strong><span>Letra e</span></div><div class="gab-item"><strong>Q20</strong><span>Letra c</span></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Educamob Escola Digital · Mob.me</strong> — Matemática 1ª Série EM (REC1).<br>
+      20 questões resolvidas passo a passo com fórmulas em KaTeX e 13 diagramas vetoriais SVG.
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const THEME_KEY = 'educamob_theme_v1';
+      const userAnswers = {};
+
+      function renderAllMath() {
+        if (!window.katex) return;
+        document.querySelectorAll('[data-tex]').forEach(el => {
+          const tex = el.getAttribute('data-tex');
+          if (!tex) return;
+          try {
+            window.katex.render(tex, el, { throwOnError: false, displayMode: false });
+          } catch (_) {
+            el.textContent = tex;
+          }
+        });
+      }
+      if (document.readyState === 'complete') renderAllMath();
+      else window.addEventListener('load', renderAllMath);
+
+      if (localStorage.getItem(THEME_KEY) === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+      function syncThemeBtn() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.getElementById('btn-theme').textContent = dark ? '☀️ Claro' : '🌙 Escuro';
+      }
+      document.getElementById('btn-theme').addEventListener('click', () => {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (dark) { document.documentElement.removeAttribute('data-theme'); localStorage.setItem(THEME_KEY, 'light'); }
+        else { document.documentElement.setAttribute('data-theme', 'dark'); localStorage.setItem(THEME_KEY, 'dark'); }
+        syncThemeBtn();
+      });
+      document.getElementById('btn-print').addEventListener('click', () => window.print());
+
+      function setAllResolutions(open) {
+        document.querySelectorAll('.res-box').forEach(b => b.classList.toggle('open', open));
+        document.querySelectorAll('.res-toggle').forEach(b => b.textContent = open ? 'Ocultar resolução' : 'Ver resolução passo a passo');
+        document.getElementById('mode-estudo').classList.toggle('active', open);
+        document.getElementById('mode-pratica').classList.toggle('active', !open);
+      }
+      document.getElementById('mode-estudo').addEventListener('click', () => setAllResolutions(true));
+      document.getElementById('mode-pratica').addEventListener('click', () => setAllResolutions(false));
+
+      document.querySelectorAll('.seg-btn[data-filter]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const f = btn.dataset.filter;
+          document.querySelectorAll('.seg-btn[data-filter]').forEach(b => b.classList.toggle('active', b === btn));
+          document.querySelectorAll('.q-card').forEach(card => {
+            card.classList.toggle('hidden', f !== 'todos' && card.dataset.block !== f);
+          });
+        });
+      });
+
+      document.querySelectorAll('.res-toggle').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = document.getElementById(btn.dataset.target);
+          const isOpen = target.classList.toggle('open');
+          btn.textContent = isOpen ? 'Ocultar resolução' : 'Ver resolução passo a passo';
+        });
+      });
+
+      function updateScore() {
+        const ok = Object.values(userAnswers).filter(Boolean).length;
+        document.getElementById('stat-score').textContent = `${ok}/20`;
+      }
+
+      document.querySelectorAll('.q-card[data-answer]').forEach(card => {
+        const correct = card.dataset.answer;
+        const qId = card.id.replace('q', '');
+        const fb = document.getElementById('fb-' + qId);
+        const buttons = card.querySelectorAll('.opt-btn');
+
+        buttons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const chosen = btn.dataset.opt;
+            userAnswers[qId] = (chosen === correct);
+            updateScore();
+            buttons.forEach(b => {
+              b.classList.remove('is-correct', 'is-wrong');
+              if (b.dataset.opt === correct) b.classList.add('is-correct');
+              else if (b.dataset.opt === chosen && chosen !== correct) b.classList.add('is-wrong');
+            });
+            if (chosen === correct) {
+              fb.className = 'opt-feedback ok';
+              fb.textContent = '✓ Resposta correta! Gabarito: alternativa ' + correct.toLowerCase() + ').';
+            } else {
+              fb.className = 'opt-feedback err';
+              fb.textContent = '✕ Você marcou ' + chosen.toLowerCase() + '). A correta é a alternativa ' + correct.toLowerCase() + ') — confira a resolução abaixo!';
+            }
+            const resBox = document.getElementById('res-' + qId);
+            if (resBox && !resBox.classList.contains('open')) {
+              resBox.classList.add('open');
+              const tog = card.querySelector('.res-toggle');
+              if (tog) tog.textContent = 'Ocultar resolução';
+            }
+          });
+        });
+      });
+
+      syncThemeBtn();
+    })();
+  </script>
+</body>
+</html>

@@ -535,7 +535,7 @@ e) 184 reais
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:** 
 A taxa média de variação da haste metálica corresponde ao coeficiente angular da reta que descreve a dilatação linear:
 $a = \frac{\Delta L}{\Delta t} = \frac{L(t_2) - L(t_1)}{t_2 - t_1} = \frac{123,2 - 120,8}{12 - 4} = \frac{2,4}{8} = 0,3\text{ mm/min}$.
@@ -790,7 +790,7 @@ $h \le \frac{5,2}{0,1} = 52\text{ metros}$.
 Portanto, a profundidade máxima permitida de submersão é de $52\text{ metros}$.
 
 **Questão 40**
-**Gabarito:** a
+**Gabarito:** C
 **Resolução:** 
 Seja $x$ o número de centos de panfletos impressos e $C(x) = ax + b$ a função afim do custo total em reais.
 Dispomos de dois pontos: $(4, 58)$ e $(9, 103)$.
@@ -998,7 +998,7 @@ e) 1.200 assinaturas.
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** C
 - **Etapa 1:** Identificação do feixe de retas concorrentes e determinação do centro fixo. Agrupando a equação $(2m + 1)x + (m - 1)y + (4 - 7m) = 0$ em potências do parâmetro real $m$:
 $$m(2x + y - 7) + (x - y + 4) = 0$$
 Para que a igualdade seja verdadeira para qualquer valor de $m \in \mathbb{R}$, ambos os binômios lineares devem anular-se simultaneamente:
@@ -1204,7 +1204,7 @@ $$95 + 7(V - 25) = 144 \implies 7(V - 25) = 144 - 95 = 49$$
 $$V - 25 = \frac{49}{7} = 7 \implies V = 25 + 7 = 32\text{ m}^3$$
 
 **Questão 60**
-**Gabarito:** C
+**Gabarito:** A
 - **Etapa 1:** Modelagem das funções afins de receita líquida e custo operacional total com incidência de tributação proporcional. Seja $x$ o número de assinaturas anuais comercializadas:
   - Receita bruta: $R_{\text{bruta}}(x) = 120x$ reais.
   - Tributação ($15\%$): $T(x) = 0,15 \times 120x = 18x$ reais.

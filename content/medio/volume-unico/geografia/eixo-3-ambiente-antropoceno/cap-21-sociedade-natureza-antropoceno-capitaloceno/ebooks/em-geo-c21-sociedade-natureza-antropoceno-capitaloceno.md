@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 21: A Relação Sociedade-Natureza e o Conceito de Antropoceno
+# A Relação Sociedade-Natureza e o Conceito de Antropoceno
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

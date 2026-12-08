@@ -198,7 +198,7 @@ e) $f(x) = \frac{x^2 + 3x - 1}{x - 2}$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** Em uma função polinomial na forma canônica, o grau corresponde ao maior expoente associado a um coeficiente não nulo; o coeficiente principal é o número que multiplica o termo de maior grau; e o termo independente é a constante desacompanhada da variável (termo de grau zero). No polinômio $P(x) = -4x^5 + 7x^3 - 2x + 9$, o maior expoente de $x$ é 5 (portanto, o grau é 5), o coeficiente que acompanha $x^5$ é $-4$ (coeficiente principal), e o termo constante isolado é $9$ (termo independente).
 
 **Questão 2**
@@ -337,7 +337,7 @@ $\left(\frac{1}{2}\right)^3 = \frac{1}{8}$ e $\left(\frac{1}{2}\right)^2 = \frac
 $h\left(\frac{1}{2}\right) = 4\left(\frac{1}{8}\right) - 2\left(\frac{1}{4}\right) + 3 - 1 = \frac{4}{8} - \frac{2}{4} + 2 = \frac{1}{2} - \frac{1}{2} + 2 = 2$.
 
 **Questão 20**
-**Gabarito:** b
+**Gabarito:** B
 **Resolução:** Na definição axiomática da álgebra, uma função polinomial em uma variável $x$ só admite termos na forma $a_k x^k$ em que cada expoente $k$ pertence ao conjunto dos números naturais ($\mathbb{N} = \{0, 1, 2, \dots\}$), sem variáveis no denominador, sob radicais ou como expoentes. Analisando as alternativas:
 - Na alternativa a, o termo $-\frac{2}{x^2} = -2x^{-2}$ possui expoente inteiro negativo ($-2 \notin \mathbb{N}$).
 - Na alternativa b, em $3x^4 - \sqrt{7}x^2 + \frac{5}{2}x - 9$, todos os expoentes de $x$ são inteiros não negativos (4, 2, 1 e 0) e todos os coeficientes ($3$, $-\sqrt{7}$, $\frac{5}{2}$, $-9$) são números reais válidos.
@@ -532,7 +532,7 @@ e) $15$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** D
 **Resolução:**
 A decomposição em frações parciais requer a igualdade algébrica para todo $x \notin \{1, 2\}$:
 $$
@@ -996,7 +996,7 @@ Assim, os valores das constantes são $a = -5$ e $b = 8$.
 Portanto, a alternativa correta é a letra B.
 
 **Questão 40**
-**Gabarito:** C
+**Gabarito:** D
 **Resolução:**
 Sejam $m = \operatorname{grau}(A)$ e $n = \operatorname{grau}(B)$, onde $m, n \in \mathbb{N}$ com $A(x), B(x) \ne 0$.
 Pelas propriedades operatórias de graus de polinômios:
@@ -1260,7 +1260,7 @@ e) $13$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** A
 - **Etapa 1:** Aplicação das Relações de Girard para três raízes em Progressão Aritmética. Sendo as raízes em P.A. expressas por $(a - r)$, $a$ e $(a + r)$, a soma das três raízes da equação $x^3 - 12x^2 + 44x - m = 0$ fornece:
   $$(a - r) + a + (a + r) = -\frac{-12}{1} \implies 3a = 12 \implies a = 4$$
 - **Etapa 2:** Obtenção do parâmetro $m$ e determinação das raízes. Como $a = 4$ é uma das raízes da equação, temos $P(4) = 0$:
@@ -1471,7 +1471,7 @@ e) $13$
   As raízes da equação são $-4, 3$ e $4$, logo $k = 48$ e $S = \{-4, 3, 4\}$.
 
 **Questão 60**
-**Gabarito:** b
+**Gabarito:** B
 - **Etapa 1:** Redução ao mesmo denominador e aplicação da identidade de polinômios. Multiplicando ambos os membros da igualdade pelo denominador comum $(x - 1)(x - 2)(x + 1)$:
   $$7x^2 - 11x + 6 = A(x - 2)(x + 1) + B(x - 1)(x + 1) + C(x - 1)(x - 2)$$
 - **Etapa 2:** Determinação de cada coeficiente substituindo as raízes dos denominadores.

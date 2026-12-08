@@ -218,7 +218,7 @@ e) $-\frac{7}{9}$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** A equação elementar $\operatorname{sen} x = \frac{1}{2}$ busca os ângulos no ciclo trigonométrico cuja ordenada vale $0,5$.
 No primeiro quadrante ($Q_1$), o arco notável cujo seno é $\frac{1}{2}$ é $x_1 = \frac{\pi}{6}$ radianos ($30^\circ$).
 Como a função seno é positiva também no segundo quadrante ($Q_2$), utiliza-se a simetria do suplemento:
@@ -382,7 +382,7 @@ Os limites divisores desses quadrantes são os polos sobre o eixo vertical, corr
 Como a desigualdade é estrita ($<$), os pontos em que o cosseno se anula não fazem parte da solução, definindo o intervalo aberto: $\left(\frac{\pi}{2}, \frac{3\pi}{2}\right)$.
 
 **Questão 20**
-**Gabarito:** a
+**Gabarito:** B
 **Resolução:** A identidade do arco duplo para o cosseno, derivada da substituição de $\cos^2 x = 1 - \operatorname{sen}^2 x$ na fórmula clássica $\cos(2x) = \cos^2 x - \operatorname{sen}^2 x$, é dada por:
 $\cos(2x) = 1 - 2\operatorname{sen}^2 x$.
 Substituindo o valor conhecido $\operatorname{sen} x = \frac{1}{3}$:
@@ -575,7 +575,7 @@ e) $\left(0, \frac{2\pi}{3}\right) \cup \left(\frac{4\pi}{3}, 2\pi\right)$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:** A equação $\operatorname{sen}\left(2x - \frac{\pi}{4}\right) = \frac{\sqrt{2}}{2}$ gera duas famílias de soluções no ciclo trigonométrico:
 1. $2x - \frac{\pi}{4} = \frac{\pi}{4} + 2k\pi \Rightarrow 2x = \frac{\pi}{4} + \frac{\pi}{4} + 2k\pi = \frac{\pi}{2} + 2k\pi \Rightarrow x = \frac{\pi}{4} + k\pi$.
 2. $2x - \frac{\pi}{4} = \left(\pi - \frac{\pi}{4}\right) + 2k\pi = \frac{3\pi}{4} + 2k\pi \Rightarrow 2x = \frac{3\pi}{4} + \frac{\pi}{4} + 2k\pi = \pi + 2k\pi \Rightarrow x = \frac{\pi}{2} + k\pi$.
@@ -781,7 +781,7 @@ A união completa das duas condições compõe a solução geral:
 $S = \left\{x \in \mathbb{R} \mid x = \frac{\pi}{2} + k\pi \text{ ou } x = \frac{\pi}{6} + 2k\pi \text{ ou } x = \frac{5\pi}{6} + 2k\pi, k \in \mathbb{Z}\right\}$.
 
 **Questão 40**
-**Gabarito:** c
+**Gabarito:** A
 **Resolução:** Fazendo a mudança de variável $u = \cos(x)$, obtemos a inequação quadrática:
 $2u^2 - u - 1 \le 0$.
 As raízes da equação correspondente são:
@@ -1007,7 +1007,7 @@ e) $\frac{\pi}{2}$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** B
 - **Etapa 1:** Modelagem pelo método do arco auxiliar: Dada a combinação linear $p(t) = 5\sqrt{3}\operatorname{sen}(100\pi t) + 5\cos(100\pi t)$, colocamos a amplitude $R = \sqrt{(5\sqrt{3})^2 + 5^2} = \sqrt{75 + 25} = 10$ em evidência: $p(t) = 10\left[\frac{\sqrt{3}}{2}\operatorname{sen}(100\pi t) + \frac{1}{2}\cos(100\pi t)\right]$. Como $\cos(\pi/6) = \frac{\sqrt{3}}{2}$ e $\operatorname{sen}(\pi/6) = \frac{1}{2}$, a expressão simplifica para $p(t) = 10\operatorname{sen}\left(100\pi t + \frac{\pi}{6}\right)$.
 - **Etapa 2:** Resolução algébrica e determinação do menor tempo positivo: Igualando a pressão ao limiar desejado, temos $10\operatorname{sen}\left(100\pi t + \frac{\pi}{6}\right) = 5\sqrt{2} \implies \operatorname{sen}\left(100\pi t + \frac{\pi}{6}\right) = \frac{\sqrt{2}}{2}$. O menor valor positivo para o argumento corresponde a $100\pi t + \frac{\pi}{6} = \frac{\pi}{4} \implies 100\pi t = \frac{\pi}{4} - \frac{\pi}{6} = \frac{3\pi - 2\pi}{12} = \frac{\pi}{12}$. Dividindo por $100\pi$, obtém-se $t = \frac{1}{1200}\text{ s}$.
 
@@ -1149,7 +1149,7 @@ e) $\frac{\pi}{2}$
   Portanto, $\operatorname{tg}\theta = \frac{\operatorname{sen}\theta}{\cos\theta} = \frac{\sqrt{2}/10}{7\sqrt{2}/10} = \frac{1}{7}$.
 
 **Questão 60**
-**Gabarito:** d
+**Gabarito:** D
 - **Etapa 1:** Linearização das potências cúbicas e dedução da identidade: Das fórmulas do arco triplo $\operatorname{sen}(3x) = 3\operatorname{sen} x - 4\operatorname{sen}^3 x$ e $\cos(3x) = 4\cos^3 x - 3\cos x$, isolamos as potências cúbicas: $\operatorname{sen}^3 x = \frac{3\operatorname{sen} x - \operatorname{sen}(3x)}{4}$ e $\cos^3 x = \frac{3\cos x + \cos(3x)}{4}$. Substituindo no membro esquerdo da equação:
   $E = \left[\frac{3\operatorname{sen} x - \operatorname{sen}(3x)}{4}\right]\cos(3x) + \left[\frac{3\cos x + \cos(3x)}{4}\right]\operatorname{sen}(3x)$
   $= \frac{1}{4}[3\operatorname{sen} x \cos(3x) - \operatorname{sen}(3x)\cos(3x) + 3\cos x \operatorname{sen}(3x) + \cos(3x)\operatorname{sen}(3x)]$.

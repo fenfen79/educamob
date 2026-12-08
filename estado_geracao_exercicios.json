@@ -1,0 +1,986 @@
+[
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-1\\5-ano\\matematica\\cap-08-problemas-contagem\\ebooks\\ef05ma09.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-1\\5-ano\\matematica\\cap-08-problemas-contagem\\ebooks\\ef05ma09-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-08-problemas-contagem",
+    "habilidade": "ef05ma09",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-04-fracoes-parte-todo\\ebooks\\ef06ma07.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-04-fracoes-parte-todo\\ebooks\\ef06ma07-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-04-fracoes-parte-todo",
+    "habilidade": "ef06ma07",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-13-poligonos-classificacoes\\ebooks\\ef06ma18.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-13-poligonos-classificacoes\\ebooks\\ef06ma18-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-13-poligonos-classificacoes",
+    "habilidade": "ef06ma18",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-14-figuras-semelhantes\\ebooks\\ef06ma21.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-14-figuras-semelhantes\\ebooks\\ef06ma21-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-14-figuras-semelhantes",
+    "habilidade": "ef06ma21",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-16-construcoes-deslocamentos\\ebooks\\ef06ma22.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-16-construcoes-deslocamentos\\ebooks\\ef06ma22-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-16-construcoes-deslocamentos",
+    "habilidade": "ef06ma22",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-16-construcoes-deslocamentos\\ebooks\\ef06ma23.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-16-construcoes-deslocamentos\\ebooks\\ef06ma23-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-16-construcoes-deslocamentos",
+    "habilidade": "ef06ma23",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-16-medidas-cotidiano\\ebooks\\ef06ma24.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-16-medidas-cotidiano\\ebooks\\ef06ma24-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-16-medidas-cotidiano",
+    "habilidade": "ef06ma24",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-17-mundo-dos-angulos\\ebooks\\ef06ma25-ef06ma26-ef06ma27.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-17-mundo-dos-angulos\\ebooks\\ef06ma25-ef06ma26-ef06ma27-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-17-mundo-dos-angulos",
+    "habilidade": "ef06ma25-ef06ma26-ef06ma27",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-mundo-angulos\\ebooks\\ef06ma25.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-mundo-angulos\\ebooks\\ef06ma25-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-18-mundo-angulos",
+    "habilidade": "ef06ma25",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-mundo-angulos\\ebooks\\ef06ma26.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-mundo-angulos\\ebooks\\ef06ma26-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-18-mundo-angulos",
+    "habilidade": "ef06ma26",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-mundo-angulos\\ebooks\\ef06ma27.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-mundo-angulos\\ebooks\\ef06ma27-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-18-mundo-angulos",
+    "habilidade": "ef06ma27",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-representacao-espacial\\ebooks\\ef06ma28.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-18-representacao-espacial\\ebooks\\ef06ma28-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-18-representacao-espacial",
+    "habilidade": "ef06ma28",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-19-perimetros-areas\\ebooks\\ef06ma29.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-19-perimetros-areas\\ebooks\\ef06ma29-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-19-perimetros-areas",
+    "habilidade": "ef06ma29",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-20-explorando-probabilidade\\ebooks\\ef06ma30.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-20-explorando-probabilidade\\ebooks\\ef06ma30-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-20-explorando-probabilidade",
+    "habilidade": "ef06ma30",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-21-tabelas-graficos\\ebooks\\ef06ma31-ma32.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-21-tabelas-graficos\\ebooks\\ef06ma31-ma32-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-21-tabelas-graficos",
+    "habilidade": "ef06ma31-ma32",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-22-pesquisas-coleta-dados\\ebooks\\ef06ma33.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-22-pesquisas-coleta-dados\\ebooks\\ef06ma33-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-22-pesquisas-coleta-dados",
+    "habilidade": "ef06ma33",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-23-graficos-fluxogramas\\ebooks\\ef06ma34.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\6-ano\\matematica\\cap-23-graficos-fluxogramas\\ebooks\\ef06ma34-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-23-graficos-fluxogramas",
+    "habilidade": "ef06ma34",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-02-numeros-negativos\\ebooks\\ef07ma02.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-02-numeros-negativos\\ebooks\\ef07ma02-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-02-numeros-negativos",
+    "habilidade": "ef07ma02",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-02-porcentagem-educacao-financeira\\ebooks\\ef07ma02.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-02-porcentagem-educacao-financeira\\ebooks\\ef07ma02-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-02-porcentagem-educacao-financeira",
+    "habilidade": "ef07ma02",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-03-numeros-inteiros-reta-numerica\\ebooks\\ef07ma03.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-03-numeros-inteiros-reta-numerica\\ebooks\\ef07ma03-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-03-numeros-inteiros-reta-numerica",
+    "habilidade": "ef07ma03",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-04-algoritmos-resolucao-problemas\\ebooks\\ef07ma04.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-04-algoritmos-resolucao-problemas\\ebooks\\ef07ma04-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-04-algoritmos-resolucao-problemas",
+    "habilidade": "ef07ma04",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-05-significados-fracao-razao\\ebooks\\ef07ma05-ef07ma09.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-05-significados-fracao-razao\\ebooks\\ef07ma05-ef07ma09-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-05-significados-fracao-razao",
+    "habilidade": "ef07ma05-ef07ma09",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-06-universo-numeros-racionais\\ebooks\\ef07ma10.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-06-universo-numeros-racionais\\ebooks\\ef07ma10-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-06-universo-numeros-racionais",
+    "habilidade": "ef07ma10",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-07-operacoes-numeros-racionais\\ebooks\\ef07ma11-ef07ma12.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-07-operacoes-numeros-racionais\\ebooks\\ef07ma11-ef07ma12-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-07-operacoes-numeros-racionais",
+    "habilidade": "ef07ma11-ef07ma12",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-08-introducao-algebra\\ebooks\\ef07ma13-ef07ma15.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-08-introducao-algebra\\ebooks\\ef07ma13-ef07ma15-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-08-introducao-algebra",
+    "habilidade": "ef07ma13-ef07ma15",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-09-padroes-sequencias-algebricas\\ebooks\\ef07ma16.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-09-padroes-sequencias-algebricas\\ebooks\\ef07ma16-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-09-padroes-sequencias-algebricas",
+    "habilidade": "ef07ma16",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-10-expressoes-algebricas-equivalentes\\ebooks\\ef07ma16-complemento.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-10-expressoes-algebricas-equivalentes\\ebooks\\ef07ma16-complemento-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-10-expressoes-algebricas-equivalentes",
+    "habilidade": "ef07ma16-complemento",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-11-proporcionalidade-algebra\\ebooks\\ef07ma17.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-11-proporcionalidade-algebra\\ebooks\\ef07ma17-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-11-proporcionalidade-algebra",
+    "habilidade": "ef07ma17",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-12-equacoes-primeiro-grau\\ebooks\\ef07ma18.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-12-equacoes-primeiro-grau\\ebooks\\ef07ma18-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-12-equacoes-primeiro-grau",
+    "habilidade": "ef07ma18",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-13-transformacoes-plano-cartesiano\\ebooks\\ef07ma19-ef07ma20.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-13-transformacoes-plano-cartesiano\\ebooks\\ef07ma19-ef07ma20-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-13-transformacoes-plano-cartesiano",
+    "habilidade": "ef07ma19-ef07ma20",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-14-simetrias-arte-arquitetura\\ebooks\\ef07ma21.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-14-simetrias-arte-arquitetura\\ebooks\\ef07ma21-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-14-simetrias-arte-arquitetura",
+    "habilidade": "ef07ma21",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-15-circunferencias\\ebooks\\ef07ma22.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-15-circunferencias\\ebooks\\ef07ma22-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-15-circunferencias",
+    "habilidade": "ef07ma22",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-16-retas-paralelas-angulos\\ebooks\\ef07ma23.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-16-retas-paralelas-angulos\\ebooks\\ef07ma23-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-16-retas-paralelas-angulos",
+    "habilidade": "ef07ma23",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-17-estudo-dos-triangulos\\ebooks\\ef07ma24-ef07ma26.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-17-estudo-dos-triangulos\\ebooks\\ef07ma24-ef07ma26-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-17-estudo-dos-triangulos",
+    "habilidade": "ef07ma24-ef07ma26",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-18-poligonos-regulares-mosaicos\\ebooks\\ef07ma27-ef07ma28.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-18-poligonos-regulares-mosaicos\\ebooks\\ef07ma27-ef07ma28-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-18-poligonos-regulares-mosaicos",
+    "habilidade": "ef07ma27-ef07ma28",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-19-grandezas-dia-a-dia-volume\\ebooks\\ef07ma29-ef07ma30.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-19-grandezas-dia-a-dia-volume\\ebooks\\ef07ma29-ef07ma30-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-19-grandezas-dia-a-dia-volume",
+    "habilidade": "ef07ma29-ef07ma30",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-20-areas-figuras-planas\\ebooks\\ef07ma31-ef07ma32.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-20-areas-figuras-planas\\ebooks\\ef07ma31-ef07ma32-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-20-areas-figuras-planas",
+    "habilidade": "ef07ma31-ef07ma32",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-21-numero-pi\\ebooks\\ef07ma33.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-21-numero-pi\\ebooks\\ef07ma33-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-21-numero-pi",
+    "habilidade": "ef07ma33",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-22-experimentos-aleatorios\\ebooks\\ef07ma34.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-22-experimentos-aleatorios\\ebooks\\ef07ma34-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-22-experimentos-aleatorios",
+    "habilidade": "ef07ma34",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-23-graficos-estatisticos\\ebooks\\ef07ma35.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-23-graficos-estatisticos\\ebooks\\ef07ma35-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-23-graficos-estatisticos",
+    "habilidade": "ef07ma35",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-24-medidas-tendencia-central\\ebooks\\ef07ma36-ef07ma37.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\7-ano\\matematica\\cap-24-medidas-tendencia-central\\ebooks\\ef07ma36-ef07ma37-exercicios.md",
+    "serie": "7º Ano",
+    "objeto_slug": "cap-24-medidas-tendencia-central",
+    "habilidade": "ef07ma36-ef07ma37",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-01-notacao-cientifica\\ebooks\\ef08ma01.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-01-notacao-cientifica\\ebooks\\ef08ma01-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-01-notacao-cientifica",
+    "habilidade": "ef08ma01",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-02-potenciacao-radiciacao\\ebooks\\ef08ma02.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-02-potenciacao-radiciacao\\ebooks\\ef08ma02-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-02-potenciacao-radiciacao",
+    "habilidade": "ef08ma02",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-03-principio-multiplicativo-contagem\\ebooks\\ef08ma03.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-03-principio-multiplicativo-contagem\\ebooks\\ef08ma03-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-03-principio-multiplicativo-contagem",
+    "habilidade": "ef08ma03",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-04-porcentagens\\ebooks\\ef08ma04.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-04-porcentagens\\ebooks\\ef08ma04-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-04-porcentagens",
+    "habilidade": "ef08ma04",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-05-dizimas-periodicas-fracao-geratriz\\ebooks\\ef08ma05.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-05-dizimas-periodicas-fracao-geratriz\\ebooks\\ef08ma05-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-05-dizimas-periodicas-fracao-geratriz",
+    "habilidade": "ef08ma05",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-06-valor-numerico-expressoes\\ebooks\\ef08ma06.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-06-valor-numerico-expressoes\\ebooks\\ef08ma06-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-06-valor-numerico-expressoes",
+    "habilidade": "ef08ma06",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-07-equacao-linear-primeiro-grau-plano\\ebooks\\ef08ma07.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-07-equacao-linear-primeiro-grau-plano\\ebooks\\ef08ma07-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-07-equacao-linear-primeiro-grau-plano",
+    "habilidade": "ef08ma07",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-08-sistema-equacoes-primeiro-grau\\ebooks\\ef08ma08.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-08-sistema-equacoes-primeiro-grau\\ebooks\\ef08ma08-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-08-sistema-equacoes-primeiro-grau",
+    "habilidade": "ef08ma08",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-09-equacao-polinomial-segundo-grau\\ebooks\\ef08ma09.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-09-equacao-polinomial-segundo-grau\\ebooks\\ef08ma09-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-09-equacao-polinomial-segundo-grau",
+    "habilidade": "ef08ma09",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-10-sequencias-recursivas-nao-recursivas\\ebooks\\ef08ma10-ma11.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-10-sequencias-recursivas-nao-recursivas\\ebooks\\ef08ma10-ma11-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-10-sequencias-recursivas-nao-recursivas",
+    "habilidade": "ef08ma10-ma11",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-11-variacao-grandezas-proporcionalidade\\ebooks\\ef08ma12-ma13.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-11-variacao-grandezas-proporcionalidade\\ebooks\\ef08ma12-ma13-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-11-variacao-grandezas-proporcionalidade",
+    "habilidade": "ef08ma12-ma13",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-12-congruencia-triangulos-quadrilateros\\ebooks\\ef08ma14.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-12-congruencia-triangulos-quadrilateros\\ebooks\\ef08ma14-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-12-congruencia-triangulos-quadrilateros",
+    "habilidade": "ef08ma14",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-13-construcoes-geometricas-angulos-poligonos\\ebooks\\ef08ma15-ma16.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-13-construcoes-geometricas-angulos-poligonos\\ebooks\\ef08ma15-ma16-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-13-construcoes-geometricas-angulos-poligonos",
+    "habilidade": "ef08ma15-ma16",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-14-mediatriz-bissetriz\\ebooks\\ef08ma17.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-14-mediatriz-bissetriz\\ebooks\\ef08ma17-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-14-mediatriz-bissetriz",
+    "habilidade": "ef08ma17",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-15-transformacoes-geometricas\\ebooks\\ef08ma18.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-15-transformacoes-geometricas\\ebooks\\ef08ma18-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-15-transformacoes-geometricas",
+    "habilidade": "ef08ma18",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-16-area-figuras-planas-circulo\\ebooks\\ef08ma19.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-16-area-figuras-planas-circulo\\ebooks\\ef08ma19-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-16-area-figuras-planas-circulo",
+    "habilidade": "ef08ma19",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-17-volume-capacidade\\ebooks\\ef08ma20-ma21.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-17-volume-capacidade\\ebooks\\ef08ma20-ma21-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-17-volume-capacidade",
+    "habilidade": "ef08ma20-ma21",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-18-probabilidade-espaco-amostral\\ebooks\\ef08ma22.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-18-probabilidade-espaco-amostral\\ebooks\\ef08ma22-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-18-probabilidade-espaco-amostral",
+    "habilidade": "ef08ma22",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-19-graficos-estatisticos\\ebooks\\ef08ma23.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-19-graficos-estatisticos\\ebooks\\ef08ma23-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-19-graficos-estatisticos",
+    "habilidade": "ef08ma23",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-20-organizacao-dados-classes\\ebooks\\ef08ma24.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-20-organizacao-dados-classes\\ebooks\\ef08ma24-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-20-organizacao-dados-classes",
+    "habilidade": "ef08ma24",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-21-medidas-tendencia-central-dispersao\\ebooks\\ef08ma25.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-21-medidas-tendencia-central-dispersao\\ebooks\\ef08ma25-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-21-medidas-tendencia-central-dispersao",
+    "habilidade": "ef08ma25",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-22-pesquisas-censitaria-amostral\\ebooks\\ef08ma26-ma27.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\8-ano\\matematica\\cap-22-pesquisas-censitaria-amostral\\ebooks\\ef08ma26-ma27-exercicios.md",
+    "serie": "8º Ano",
+    "objeto_slug": "cap-22-pesquisas-censitaria-amostral",
+    "habilidade": "ef08ma26-ma27",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-01-numeros-irracionais\\ebooks\\ef09ma01-ma02.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-01-numeros-irracionais\\ebooks\\ef09ma01-ma02-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-01-numeros-irracionais",
+    "habilidade": "ef09ma01-ma02",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-02-calculos-numeros-reais\\ebooks\\ef09ma03.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-02-calculos-numeros-reais\\ebooks\\ef09ma03-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-02-calculos-numeros-reais",
+    "habilidade": "ef09ma03",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-03-problemas-notacao-cientifica\\ebooks\\ef09ma04.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-03-problemas-notacao-cientifica\\ebooks\\ef09ma04-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-03-problemas-notacao-cientifica",
+    "habilidade": "ef09ma04",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-04-porcentagens-sucessivas\\ebooks\\ef09ma05.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-04-porcentagens-sucessivas\\ebooks\\ef09ma05-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-04-porcentagens-sucessivas",
+    "habilidade": "ef09ma05",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-05-introducao-funcoes\\ebooks\\ef09ma06.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-05-introducao-funcoes\\ebooks\\ef09ma06-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-05-introducao-funcoes",
+    "habilidade": "ef09ma06",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-06-razao-grandezas-diferentes\\ebooks\\ef09ma07.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-06-razao-grandezas-diferentes\\ebooks\\ef09ma07-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-06-razao-grandezas-diferentes",
+    "habilidade": "ef09ma07",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-07-proporcionalidade-escalas\\ebooks\\ef09ma08.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-07-proporcionalidade-escalas\\ebooks\\ef09ma08-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-07-proporcionalidade-escalas",
+    "habilidade": "ef09ma08",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-08-fatoracao-equacoes-segundo-grau\\ebooks\\ef09ma09.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-08-fatoracao-equacoes-segundo-grau\\ebooks\\ef09ma09-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-08-fatoracao-equacoes-segundo-grau",
+    "habilidade": "ef09ma09",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-09-retas-paralelas-transversais\\ebooks\\ef09ma10.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-09-retas-paralelas-transversais\\ebooks\\ef09ma10-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-09-retas-paralelas-transversais",
+    "habilidade": "ef09ma10",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-10-arcos-angulos-circunferencia\\ebooks\\ef09ma11.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-10-arcos-angulos-circunferencia\\ebooks\\ef09ma11-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-10-arcos-angulos-circunferencia",
+    "habilidade": "ef09ma11",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-11-semelhanca-triangulos\\ebooks\\ef09ma12.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-11-semelhanca-triangulos\\ebooks\\ef09ma12-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-11-semelhanca-triangulos",
+    "habilidade": "ef09ma12",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-12-teorema-pitagoras-tales\\ebooks\\ef09ma13-ma14.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-12-teorema-pitagoras-tales\\ebooks\\ef09ma13-ma14-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-12-teorema-pitagoras-tales",
+    "habilidade": "ef09ma13-ma14",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-13-construcao-poligonos-regulares\\ebooks\\ef09ma15.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-13-construcao-poligonos-regulares\\ebooks\\ef09ma15-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-13-construcao-poligonos-regulares",
+    "habilidade": "ef09ma15",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-14-distancia-ponto-medio\\ebooks\\ef09ma16.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-14-distancia-ponto-medio\\ebooks\\ef09ma16-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-14-distancia-ponto-medio",
+    "habilidade": "ef09ma16",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-15-vistas-ortogonais-geometria-espacial\\ebooks\\ef09ma17.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-15-vistas-ortogonais-geometria-espacial\\ebooks\\ef09ma17-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-15-vistas-ortogonais-geometria-espacial",
+    "habilidade": "ef09ma17",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-16-unidades-medidas-grandes-pequenas\\ebooks\\ef09ma18.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-16-unidades-medidas-grandes-pequenas\\ebooks\\ef09ma18-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-16-unidades-medidas-grandes-pequenas",
+    "habilidade": "ef09ma18",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-17-volume-prismas-cilindros\\ebooks\\ef09ma19.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-17-volume-prismas-cilindros\\ebooks\\ef09ma19-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-17-volume-prismas-cilindros",
+    "habilidade": "ef09ma19",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-18-probabilidade-eventos-dependentes\\ebooks\\ef09ma20.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-18-probabilidade-eventos-dependentes\\ebooks\\ef09ma20-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-18-probabilidade-eventos-dependentes",
+    "habilidade": "ef09ma20",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-19-analise-graficos-midia\\ebooks\\ef09ma21.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-19-analise-graficos-midia\\ebooks\\ef09ma21-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-19-analise-graficos-midia",
+    "habilidade": "ef09ma21",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-20-interpretacao-dados-pesquisa\\ebooks\\ef09ma22.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-20-interpretacao-dados-pesquisa\\ebooks\\ef09ma22-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-20-interpretacao-dados-pesquisa",
+    "habilidade": "ef09ma22",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-21-pesquisa-amostral-relatorio\\ebooks\\ef09ma23.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\fundamental-2\\9-ano\\matematica\\cap-21-pesquisa-amostral-relatorio\\ebooks\\ef09ma23-exercicios.md",
+    "serie": "9º Ano",
+    "objeto_slug": "cap-21-pesquisa-amostral-relatorio",
+    "habilidade": "ef09ma23",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-01-conjuntos\\ebooks\\conjuntos.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-01-conjuntos\\ebooks\\conjuntos-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-01-conjuntos",
+    "habilidade": "conjuntos",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-01-conjuntos\\ebooks\\conjuntos_validado.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-01-conjuntos\\ebooks\\conjuntos_validado-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-01-conjuntos",
+    "habilidade": "conjuntos_validado",
+    "status": "pending"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-02-logica\\ebooks\\logica.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-02-logica\\ebooks\\logica-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-02-logica",
+    "habilidade": "logica",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-03-sistemas-numericos-reais\\ebooks\\sistemas-numericos-reais.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-03-sistemas-numericos-reais\\ebooks\\sistemas-numericos-reais-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-03-sistemas-numericos-reais",
+    "habilidade": "sistemas-numericos-reais",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-04-potenciacao-notacao-cientifica\\ebooks\\potenciacao-notacao-cientifica.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-04-potenciacao-notacao-cientifica\\ebooks\\potenciacao-notacao-cientifica-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-04-potenciacao-notacao-cientifica",
+    "habilidade": "potenciacao-notacao-cientifica",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-05-sequencias-numericas\\ebooks\\sequencias-numericas.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-05-sequencias-numericas\\ebooks\\sequencias-numericas-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-05-sequencias-numericas",
+    "habilidade": "sequencias-numericas",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-06-representacao-e-calculo-numerico\\ebooks\\representacao-e-calculo-numerico.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-06-representacao-e-calculo-numerico\\ebooks\\representacao-e-calculo-numerico-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-06-representacao-e-calculo-numerico",
+    "habilidade": "representacao-e-calculo-numerico",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-07-expressoes-equacoes-inequacoes\\ebooks\\expressoes-equacoes-inequacoes.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-07-expressoes-equacoes-inequacoes\\ebooks\\expressoes-equacoes-inequacoes-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-07-expressoes-equacoes-inequacoes",
+    "habilidade": "expressoes-equacoes-inequacoes",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-08-polinomios\\ebooks\\polinomios.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-08-polinomios\\ebooks\\polinomios-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-08-polinomios",
+    "habilidade": "polinomios",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-09-razoes-e-proporcoes\\ebooks\\razoes-e-proporcoes.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-09-razoes-e-proporcoes\\ebooks\\razoes-e-proporcoes-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-09-razoes-e-proporcoes",
+    "habilidade": "razoes-e-proporcoes",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-10-equacoes-quadraticas\\ebooks\\equacoes-quadraticas.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-10-equacoes-quadraticas\\ebooks\\equacoes-quadraticas-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-10-equacoes-quadraticas",
+    "habilidade": "equacoes-quadraticas",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-11-o-conceito-de-funcao\\ebooks\\o-conceito-de-funcao.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-11-o-conceito-de-funcao\\ebooks\\o-conceito-de-funcao-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-11-o-conceito-de-funcao",
+    "habilidade": "o-conceito-de-funcao",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-12-funcao-afim\\ebooks\\funcao-afim.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-12-funcao-afim\\ebooks\\funcao-afim-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-12-funcao-afim",
+    "habilidade": "funcao-afim",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-13-funcao-quadratica\\ebooks\\funcao-quadratica.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-13-funcao-quadratica\\ebooks\\funcao-quadratica-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-13-funcao-quadratica",
+    "habilidade": "funcao-quadratica",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-14-inequacao-produto-e-quociente\\ebooks\\inequacao-produto-e-quociente.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-14-inequacao-produto-e-quociente\\ebooks\\inequacao-produto-e-quociente-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-14-inequacao-produto-e-quociente",
+    "habilidade": "inequacao-produto-e-quociente",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-15-funcao-modular\\ebooks\\funcao-modular.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-15-funcao-modular\\ebooks\\funcao-modular-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-15-funcao-modular",
+    "habilidade": "funcao-modular",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-16-funcao-exponencial\\ebooks\\funcao-exponencial.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-16-funcao-exponencial\\ebooks\\funcao-exponencial-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-16-funcao-exponencial",
+    "habilidade": "funcao-exponencial",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-17-funcao-logaritmica\\ebooks\\funcao-logaritmica.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-17-funcao-logaritmica\\ebooks\\funcao-logaritmica-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-17-funcao-logaritmica",
+    "habilidade": "funcao-logaritmica",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-18-composicao-e-inversao-de-funcoes\\ebooks\\composicao-e-inversao-de-funcoes.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-18-composicao-e-inversao-de-funcoes\\ebooks\\composicao-e-inversao-de-funcoes-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-18-composicao-e-inversao-de-funcoes",
+    "habilidade": "composicao-e-inversao-de-funcoes",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-19-sistemas-lineares-e-programacao-linear\\ebooks\\sistemas-lineares-e-programacao-linear.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-19-sistemas-lineares-e-programacao-linear\\ebooks\\sistemas-lineares-e-programacao-linear-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-19-sistemas-lineares-e-programacao-linear",
+    "habilidade": "sistemas-lineares-e-programacao-linear",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-20-educacao-financeira-i-porcentagem\\ebooks\\educacao-financeira-i-porcentagem.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-20-educacao-financeira-i-porcentagem\\ebooks\\educacao-financeira-i-porcentagem-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-20-educacao-financeira-i-porcentagem",
+    "habilidade": "educacao-financeira-i-porcentagem",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-21-educacao-financeira-ii-juros-e-acrescimos\\ebooks\\educacao-financeira-ii-juros-e-acrescimos.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-21-educacao-financeira-ii-juros-e-acrescimos\\ebooks\\educacao-financeira-ii-juros-e-acrescimos-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-21-educacao-financeira-ii-juros-e-acrescimos",
+    "habilidade": "educacao-financeira-ii-juros-e-acrescimos",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-22-educacao-financeira-iii-vida-real\\ebooks\\educacao-financeira-iii-vida-real.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-22-educacao-financeira-iii-vida-real\\ebooks\\educacao-financeira-iii-vida-real-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-22-educacao-financeira-iii-vida-real",
+    "habilidade": "educacao-financeira-iii-vida-real",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-23-probabilidade-e-analise-combinatoria\\ebooks\\probabilidade-e-analise-combinatoria.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-23-probabilidade-e-analise-combinatoria\\ebooks\\probabilidade-e-analise-combinatoria-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-23-probabilidade-e-analise-combinatoria",
+    "habilidade": "probabilidade-e-analise-combinatoria",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-24-estatistica\\ebooks\\estatistica.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-24-estatistica\\ebooks\\estatistica-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-24-estatistica",
+    "habilidade": "estatistica",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-25-pontos-retas-angulos-poligonos-circulos\\ebooks\\pontos-retas-angulos-poligonos-circulos.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-25-pontos-retas-angulos-poligonos-circulos\\ebooks\\pontos-retas-angulos-poligonos-circulos-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-25-pontos-retas-angulos-poligonos-circulos",
+    "habilidade": "pontos-retas-angulos-poligonos-circulos",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-26-area-e-perimetro\\ebooks\\area-e-perimetro.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-26-area-e-perimetro\\ebooks\\area-e-perimetro-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-26-area-e-perimetro",
+    "habilidade": "area-e-perimetro",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-27-triangulos-e-congruencia\\ebooks\\triangulos-e-congruencia.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-27-triangulos-e-congruencia\\ebooks\\triangulos-e-congruencia-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-27-triangulos-e-congruencia",
+    "habilidade": "triangulos-e-congruencia",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-28-geometria-espacial\\ebooks\\geometria-espacial.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-28-geometria-espacial\\ebooks\\geometria-espacial-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-28-geometria-espacial",
+    "habilidade": "geometria-espacial",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-29-sistema-metrico-de-medidas\\ebooks\\sistema-metrico-de-medidas.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-29-sistema-metrico-de-medidas\\ebooks\\sistema-metrico-de-medidas-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-29-sistema-metrico-de-medidas",
+    "habilidade": "sistema-metrico-de-medidas",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-30-o-ciclo-trigonometrico\\ebooks\\o-ciclo-trigonometrico.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-30-o-ciclo-trigonometrico\\ebooks\\o-ciclo-trigonometrico-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-30-o-ciclo-trigonometrico",
+    "habilidade": "o-ciclo-trigonometrico",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-31-equacoes-trigonometricas\\ebooks\\equacoes-trigonometricas.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-31-equacoes-trigonometricas\\ebooks\\equacoes-trigonometricas-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-31-equacoes-trigonometricas",
+    "habilidade": "equacoes-trigonometricas",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-32-trigonometria-nos-triangulos\\ebooks\\trigonometria-nos-triangulos.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-32-trigonometria-nos-triangulos\\ebooks\\trigonometria-nos-triangulos-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-32-trigonometria-nos-triangulos",
+    "habilidade": "trigonometria-nos-triangulos",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-33-funcoes-trigonometricas\\ebooks\\funcoes-trigonometricas.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-33-funcoes-trigonometricas\\ebooks\\funcoes-trigonometricas-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-33-funcoes-trigonometricas",
+    "habilidade": "funcoes-trigonometricas",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-34-teoria-dos-grafos\\ebooks\\teoria-dos-grafos.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-34-teoria-dos-grafos\\ebooks\\teoria-dos-grafos-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-34-teoria-dos-grafos",
+    "habilidade": "teoria-dos-grafos",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-35-matematica-e-aplicacoes\\ebooks\\matematica-e-aplicacoes.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-35-matematica-e-aplicacoes\\ebooks\\matematica-e-aplicacoes-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-35-matematica-e-aplicacoes",
+    "habilidade": "matematica-e-aplicacoes",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-36-matrizes-e-determinantes\\ebooks\\matrizes-e-determinantes.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-36-matrizes-e-determinantes\\ebooks\\matrizes-e-determinantes-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-36-matrizes-e-determinantes",
+    "habilidade": "matrizes-e-determinantes",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-37-geometria-analitica\\ebooks\\geometria-analitica.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-37-geometria-analitica\\ebooks\\geometria-analitica-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-37-geometria-analitica",
+    "habilidade": "geometria-analitica",
+    "status": "completed"
+  },
+  {
+    "ebook_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-38-numeros-complexos\\ebooks\\numeros-complexos.md",
+    "exercicios_path": "c:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\matematica\\cap-38-numeros-complexos\\ebooks\\numeros-complexos-exercicios.md",
+    "serie": "",
+    "objeto_slug": "cap-38-numeros-complexos",
+    "habilidade": "numeros-complexos",
+    "status": "completed"
+  }
+]

@@ -200,7 +200,7 @@ e) $(1\text{A}3\text{F})_{16}$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** a
+**Gabarito:** A
 **Resolução:** No período selêucida, os matemáticos babilônicos introduziram um marcador composto por duas cunhas inclinadas para indicar casas intermediárias vazias, eliminando ambiguidades entre ordens consecutivas. No entanto, esse símbolo nunca era colocado no final do numeral, o que significava que a determinação da ordem de grandeza absoluta ainda dependia fortemente do contexto do registro.
 
 **Questão 2**
@@ -285,7 +285,7 @@ $(214)_5 = 2 \cdot 5^2 + 1 \cdot 5^1 + 4 \cdot 5^0 = 2 \cdot 25 + 1 \cdot 5 + 4 
 **Resolução:** A grande virtude do sistema posicional com o zero é a economia e elegância de representação: com apenas dez algarismos fixos, qualquer número inteiro ou racional finito pode ser expresso. Além disso, a disposição alinhada das ordens viabiliza algoritmos universais em colunas para as quatro operações, o que era impraticável nos sistemas aditivos antigos.
 
 **Questão 20**
-**Gabarito:** d
+**Gabarito:** D
 **Resolução:** Em uma base posicional $b$, os dígitos válidos pertencem ao conjunto $\{0, 1, \dots, b-1\}$. Em um sistema de base 6, os únicos algarismos admissíveis são $0, 1, 2, 3, 4$ e $5$. A presença dos dígitos 6 e 7 na representação $(567)_6$ viola essa regra fundamental, tornando-a matematicamente inválida.
 
 ## Nível Intermediário
@@ -495,7 +495,7 @@ e) Truncamento forçado de expansão em série finita.
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:**
 Para converter um número da base 2 diretamente para a base 16 (hexadecimal), agrupam-se os dígitos binários em blocos de 4 bits (nibbles), orientados da direita para a esquerda:
 - Primeiro bloco (menos significativo): $0101_2 = 0 \times 8 + 1 \times 4 + 0 \times 2 + 1 \times 1 = 5_{16}$;
@@ -952,7 +952,7 @@ e) 100
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** c
+**Gabarito:** A
 - **Etapa 1:** Identificação do sistema de base e modelagem estrutural. Pela definição posicional radicial canônica na base desconhecida $b$, expressamos os três termos da igualdade em notação polinomial: $(135)_b = 1 \cdot b^2 + 3 \cdot b^1 + 5 \cdot b^0 = b^2 + 3b + 5$; $(144)_b = 1 \cdot b^2 + 4 \cdot b^1 + 4 \cdot b^0 = b^2 + 4b + 4$; $(301)_b = 3 \cdot b^2 + 0 \cdot b^1 + 1 \cdot b^0 = 3b^2 + 1$.
 - **Etapa 2:** Execução algorítmica e dedução final. Igualando a soma dos dois primeiros termos ao terceiro membro: $(b^2 + 3b + 5) + (b^2 + 4b + 4) = 3b^2 + 1 \implies 2b^2 + 7b + 9 = 3b^2 + 1 \implies b^2 - 7b - 8 = 0$. Fatorando a equação quadrática: $(b - 8)(b + 1) = 0$. Como a base de um sistema de numeração deve ser um número inteiro estritamente maior do que os algarismos presentes (e todos os dígitos $\{1, 3, 4, 5\}$ exigem $b > 5$), descartamos $b = -1$ e obtemos $b = 8$. O valor 8 é uma potência inteira de 2 ($8 = 2^3$).
 
@@ -1047,7 +1047,7 @@ e) 100
 - **Etapa 2:** Dedução do erro assintótico de aproximação iterativa de raízes. O método iterativo das tangentes para aproximação de raízes converge quadraticamente para raízes simples, satisfazendo $\epsilon_{k+1} \approx C \cdot (\epsilon_k)^2$. Com $C \approx 1$ e $\epsilon_k = 10^{-2}$, o erro no passo seguinte reduz-se a $\epsilon_{k+1} \approx 1 \cdot (10^{-2})^2 = 10^{-4}$. Portanto, os erros esperados são $5 \times 10^{-3}$ e $10^{-4}$.
 
 **Questão 60**
-**Gabarito:** c
+**Gabarito:** A
 - **Etapa 1:** Conversão posicional das notações babilônica e maia para a base decimal. No sistema sexagesimal babilônico (base 60), o numeral $(14, 35)_{60}$ equivale a $14 \cdot 60^1 + 35 \cdot 60^0 = 840 + 35 = 875$. No sistema vigesimal maia (base 20), o numeral $(43, 15)_{20}$ equivale a $43 \cdot 20^1 + 15 \cdot 20^0 = 860 + 15 = 875$.
 - **Etapa 2:** Cálculo da diferença absoluta entre as grandezas. A diferença absoluta entre os dois registros históricos é $|875 - 875| = 0$, ilustrando a universalidade das grandezas quantitativas e o papel do zero como indicativo da nulidade de diferença entre representações equivalentes.
 

@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 15: Fundamentos da Climatologia: Elementos e Fatores Climáticos
+# Fundamentos da Climatologia: Elementos e Fatores Climáticos
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

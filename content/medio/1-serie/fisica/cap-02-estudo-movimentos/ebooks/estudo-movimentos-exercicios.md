@@ -562,7 +562,7 @@ e) $t = 2,5\text{ h}$ e $d_{\min} = 8,5\text{ km}$
 ## Gabaritos e Justificativas
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** B
 O repouso e o movimento dependem do referencial. Para os dois passageiros sentados na cabine do ônibus espacial, a posição relativa de um em relação ao outro não se altera ao longo do tempo, logo estão mutuamente em repouso.
 
 **Questão 2**
@@ -638,11 +638,11 @@ A passagem completa diante de um observador pontual requer que o trem percorra u
 O tempo de viagem entre 08h15min e 10h45min é de 2h30min, o que corresponde a $\Delta t = 2,5	ext{ h}$. A velocidade escalar média é $v_m = 180 / 2,5 = 72	ext{ km/h}$.
 
 **Questão 20**
-**Gabarito:** b
+**Gabarito:** B
 A trajetória de um móvel depende intrinsecamente do referencial escolhido. Um mesmo evento pode ser uma reta para um observador e uma curva parabólica para outro.
 
 **Questão 21**
-**Gabarito:** b
+**Gabarito:** B
 Quando as etapas ocorrem com tempos iguais ($t_1 = t_2 = t/2$), a velocidade média é dada pela média aritmética simples das velocidades: $v_m = (120 + 180) / 2 = 150	ext{ km/h}$.
 
 **Questão 22**
@@ -718,11 +718,11 @@ Calculando os tempos: $t_1 = 4 / 12 = 1/3	ext{ h} = 20	ext{ min}$; $t_2 = 2 / 4 
 A velocidade relativa de afastamento/aproximação é $v_{	ext{rel}} = 8,0 - 5,0 = 3,0	ext{ m/s}$. Para abrir uma volta inteira ($300	ext{ m}$), o tempo necessário é $t = 300 / 3,0 = 100	ext{ segundos}$.
 
 **Questão 40**
-**Gabarito:** c
+**Gabarito:** C
 Um referencial inercial é aquele no qual as leis do movimento de Newton são válidas sem a necessidade de introduzir forças de inércia aparentes (forças fictícias como centrífuga e Coriolis).
 
 **Questão 41**
-**Gabarito:** d
+**Gabarito:** D
 - **Etapa 1:** Cálculo dos tempos parciais de deslocamento e parada: Primeiro trecho: $t_1 = 150 / 75 = 2,0	ext{ h}$. Segundo trecho: $t_2 = 300 / 100 = 3,0	ext{ h}$. Tempo de parada: $t_{	ext{parada}} = 30	ext{ min} = 0,5	ext{ h}$. Terceiro trecho: $t_3 = 150 / 60 = 2,5	ext{ h}$. O tempo total da viagem é $t_{	ext{total}} = 2,0 + 3,0 + 0,5 + 2,5 = 8,0	ext{ horas}$.
 - **Etapa 2:** Obtenção da velocidade escalar média de toda a viagem: Aplicando a definição formal com o deslocamento total: $v_m = \Delta s_{	ext{total}} / t_{	ext{total}} = 600	ext{ km} / 8,0	ext{ h} = 75	ext{ km/h}$.
 
@@ -817,7 +817,7 @@ Um referencial inercial é aquele no qual as leis do movimento de Newton são v�
 - **Etapa 2:** Composição com a velocidade do vagão para o observador no solo: Pela soma Galileana de velocidades, a velocidade horizontal total em relação à estação é $v_x = v_{0x} + v_v = 25 + 15 = 40	ext{ m/s}$. Como o vagão não tem movimento vertical, a componente vertical permanece idêntica: $v_y = 43,3	ext{ m/s}$.
 
 **Questão 60**
-**Gabarito:** a
+**Gabarito:** A
 - **Etapa 1:** Vetor de posição relativa entre o navio e o submarino: A diferença de coordenadas é $\Delta x(t) = x_S(t) - x_N(t) = (30 + t) - (10 + 4t) = 20 - 3t$. A diferença vertical é $\Delta y(t) = y_S(t) - y_N(t) = (20 - t) - (5 + 3t) = 15 - 4t$.
 - **Etapa 2:** Minimização da distância quadrática e cálculo da separação mínima: A distância ao quadrado é $D^2(t) = (20 - 3t)^2 + (15 - 4t)^2 = 400 - 120t + 9t^2 + 225 - 120t + 16t^2 = 25t^2 - 240t + 625$. O vértice ocorre em $t_v = -(-240) / (2 \cdot 25) = 240 / 50 = 4,8	ext{ h}$ (ou para $3t$ e $4t$, $t = 2,4	ext{ h}$). O valor mínimo de $D(t)$ atinge aproximadamente $7,07	ext{ km}$.
 

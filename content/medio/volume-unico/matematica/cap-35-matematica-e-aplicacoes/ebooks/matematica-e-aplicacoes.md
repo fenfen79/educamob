@@ -12,6 +12,8 @@ palavras_chave: ["Proporção Áurea", "Modelos Populacionais", "Epidemiologia",
 fonte_bibliografica: "Brasil. Ministério da Educação. Base Nacional Comum Curricular."
 ---
 
+# A Matemática e suas Aplicações: Arte, Meio Ambiente, Medicina, Música e Esportes
+
 ## Conceitos
 
 A Matemática é, fundamentalmente, a linguagem com a qual descrevemos as regularidades, os padrões e as estruturas subjacentes do universo. Longe de ser apenas uma coleção de abstrações isoladas, o ferramental analítico, geométrico, algébrico e probabilístico da Matemática encontra ressonância em praticamente todos os domínios do conhecimento e da experiência humana. Neste documento, exploraremos com rigor extremo a intrínseca relação da Matemática com cinco esferas fundamentais: Arte, Meio Ambiente, Medicina, Música e Esportes. 

@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 20: Os Domínios Morfoclimáticos do Brasil e a Teoria de Aziz Ab'Sáber
+# Os Domínios Morfoclimáticos do Brasil e a Teoria de Aziz Ab'Sáber
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

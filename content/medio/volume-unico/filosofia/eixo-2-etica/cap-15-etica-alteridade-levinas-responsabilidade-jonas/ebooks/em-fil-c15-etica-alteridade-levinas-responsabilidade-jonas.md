@@ -50,7 +50,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 15: Ética da Alteridade e Responsabilidade: Lévinas e Hans Jonas
+# Ética da Alteridade e Responsabilidade: Lévinas e Hans Jonas
 
 O século XX foi o palco de traumas civilizatórios sem precedentes na história humana: os horrores dos campos de extermínio de Auschwitz, as detonações atômicas em Hiroshima e Nagasaki, as devastações ecológicas em escala planetária e a emergência de tecnologias capazes de extinguir as condições de sobrevivência biológica da Terra. Diante dessas catástrofes, as éticas filosóficas tradicionais — formuladas para regular as relações individuais imediatas entre contemporâneos no âmbito restrito da pólis ou do círculo de convivência próximo — revelaram-se tragicamente insuficientes.
 

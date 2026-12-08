@@ -562,7 +562,7 @@ e) Demonstrou que a Terra é o centro estático do sistema planetário sob a atr
 ## Gabaritos e Justificativas
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** B
 A fundação da Física Moderna por Galileu e Newton consolidou o método empírico-analítico, no qual hipóteses deduzidas racionalmente e estruturadas matematicamente precisam ser confrontadas e validadas por meio de experimentos controlados e reproduzíveis, superando o dogmatismo e o argumento de autoridade aristotélico.
 
 **Questão 2**
@@ -638,11 +638,11 @@ Para reter três algarismos significativos no número $18,7364$, observamos o pr
 Na adição e subtração de medidas, o resultado final não pode conter mais casas decimais do que a parcela que possui o menor número de casas decimais. Somando: $12,4 + 3,28 + 0,615 = 16,295$. A medida menos precisa ($12,4$) tem apenas uma casa decimal. Arredondando $16,295$ para uma casa decimal: como o dígito seguinte é 9 ($9 \ge 5$), arredonda-se para $16,3\text{ cm}$.
 
 **Questão 20**
-**Gabarito:** b
+**Gabarito:** B
 Na multiplicação, o resultado deve ser expresso com o mesmo número de algarismos significativos do fator que possui a menor quantidade. A base $4,2$ possui 2 algarismos significativos e a altura $1,35$ possui 3. O produto bruto é $4,2 \times 1,35 = 5,67$. Ajustando para 2 algarismos significativos, arredonda-se para $5,7\text{ m}^2$.
 
 **Questão 21**
-**Gabarito:** b
+**Gabarito:** B
 Galileu utilizou o plano inclinado como um mecanismo metrológico engenhoso para "diluir" a aceleração da gravidade, tornando a velocidade dos corpos suficientemente lenta para que os tempos pudessem ser medidos e correlacionados com precisão antes da invenção dos cronômetros digitais.
 
 **Questão 22**
@@ -718,11 +718,11 @@ Subtraindo as medidas: $124,562 - 101,2 = 23,362\text{ g}$. A medida da tara ($1
 O tempo em segundos é $t = 365,25 \times 24 \times 3.600 = 31.557.600\text{ s} \approx 3,156 \times 10^7\text{ s}$. A distância percorrida é $d = c \cdot t = (3,00 \times 10^8) \times (3,156 \times 10^7) \approx 9,47 \times 10^{15}\text{ m}$. Como o coeficiente $9,47 > \sqrt{10} \approx 3,16$, a ordem de grandeza é $10^{15+1} = 10^{16}\text{ m}$.
 
 **Questão 40**
-**Gabarito:** c
+**Gabarito:** C
 As teorias físicas modernas não anulam as anteriores, mas estabelecem seus domínios de validade. No limite assintótico onde a velocidade dos corpos macroscópicos é infinitamente menor que a velocidade da luz ($v / c \to 0$), as transformações relativísticas de Lorentz coincidem exatamente com a mecânica newtoniana.
 
 **Questão 41**
-**Gabarito:** d
+**Gabarito:** D
 - **Etapa 1:** Cálculo do volume da nanopartícula e propagação de algarismos: O volume do cubo é $V = L^3 = (4,20 \times 10^{-8}\text{ m})^3 = 7,4088 \times 10^{-23}\text{ m}^3$. Sendo a medida do lado dada com 3 algarismos significativos ($4,20$), o volume deve carregar 3 algarismos significativos: $V \approx 7,41 \times 10^{-23}\text{ m}^3$.
 - **Etapa 2:** Determinação da densidade absoluta: Aplicando a fórmula $\rho = m / V = (1,43 \times 10^{-18}\text{ kg}) / (7,4088 \times 10^{-23}\text{ m}^3) = 19.301,37\text{ kg/m}^3$. Ajustando para 3 algarismos significativos conforme imposto pelos dados originais: $\rho = 1,93 \times 10^4\text{ kg/m}^3$ (o que coincide rigorosamente com a densidade tabelada do ouro metálico, que é de aproximadamente $19,3\text{ g/cm}^3$).
 
@@ -817,7 +817,7 @@ As teorias físicas modernas não anulam as anteriores, mas estabelecem seus dom
 - **Etapa 2:** Análise dimensional das unidades fundamentais no SI: A força é $[F] = \text{kg} \cdot \text{m} \cdot \text{s}^{-2}$, a distância ao quadrado é $[d^2] = \text{m}^2$ e o produto das massas é $[m^2] = \text{kg}^2$. Substituindo: $[G] = \frac{(\text{kg} \cdot \text{m} \cdot \text{s}^{-2}) \cdot \text{m}^2}{\text{kg}^2} = \frac{\text{kg} \cdot \text{m}^3 \cdot \text{s}^{-2}}{\text{kg}^2} = \text{m}^3 \cdot \text{kg}^{-1} \cdot \text{s}^{-2}$.
 
 **Questão 60**
-**Gabarito:** a
+**Gabarito:** A
 - **Etapa 1:** Contexto do teste crucial de Sobral (1919): A deflexão da trajetória da luz por um campo gravitacional maciço foi a prova definitiva para diferenciar a teoria de Einstein da física newtoniana clássica. Sobral ofereceu condições meteorológicas ideais para fotografar o eclipse solar total.
 - **Etapa 2:** Comparação das previsões teóricas e resultado experimental: A hipótese corpuscular corpuscular newtoniana previa um desvio angular de apenas $0,875''$ de arco. A Relatividade Geral previa exatamente o dobro, $1,75''$, em decorrência da curvatura do próprio espaço-tempo. As medições das placas de Sobral confirmaram a curvatura de Einstein dentro da margem de erro instrumental, revolucionando a física contemporânea.
 

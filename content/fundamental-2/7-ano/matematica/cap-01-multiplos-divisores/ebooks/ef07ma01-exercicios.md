@@ -218,7 +218,7 @@ e) Um divisor de 24.
 ## Gabaritos e Resoluções
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** O conjunto dos múltiplos de um número natural diferente de zero é formado multiplicando-se este número por todos os números naturais (0, 1, 2, 3, ...), tornando-o infinito.
 
 **Questão 2**

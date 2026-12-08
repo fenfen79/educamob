@@ -46,7 +46,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 37: A Filosofia da Linguagem e os Jogos de Linguagem em Wittgenstein
+# A Filosofia da Linguagem e os Jogos de Linguagem em Wittgenstein
 
 Durante mais de dois milênios, a tradição filosófica ocidental estruturou suas investigações teóricas em torno de dois grandes paradigmas sucessivos: o paradigma ontológico na Antiguidade clássica e no Medievo — voltado para a substância das coisas, o Ser e a cosmologia metafísica — e o paradigma epistemológico na Modernidade inaugurada por René Descartes e refinada pelo criticismo de Immanuel Kant — centrado no sujeito pensante, na consciência reflexiva e nas faculdades cognitivas do intelecto humano. Em ambos os horizontes, a linguagem costumava ser concebida como uma ferramenta meramente instrumental, um condutor secundário e neutro encarregado de traduzir e externalizar pensamentos previamente formulados na intimidade privada da mente.
 

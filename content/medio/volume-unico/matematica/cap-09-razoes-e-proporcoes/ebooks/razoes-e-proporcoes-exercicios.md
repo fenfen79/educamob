@@ -198,7 +198,7 @@ e) $40$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** d
+**Gabarito:** A
 **Resolução:** A razão pedida compara o número de vagas (antecedente) com o número total de candidatos (consequente). Assim, temos a fração $\frac{15}{120}$. Dividindo o numerador e o denominador pelo máximo divisor comum, que é $15$, obtemos $\frac{15 \div 15}{120 \div 15} = \frac{1}{8}$. Isso significa que há $1$ vaga para cada $8$ candidatos inscritos.
 
 **Questão 2**
@@ -482,7 +482,7 @@ e) 1.200 m²
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** b
+**Gabarito:** D
 **Resolução:** A partilha do lucro deve ocorrer em partes diretamente proporcionais aos capitais investidos. Somando os aportes:
 $$15.000 + 25.000 + 40.000 = 80.000\text{ reais}$$
 A fração do capital aportada pelo maior investidor (40.000 reais) em relação ao total investido é dada pela razão:
@@ -702,7 +702,7 @@ Isolando $x$:
 $$x = 352 \times \frac{45}{44} = \left(\frac{352}{44}\right) \times 45 = 8 \times 45 = 360\text{ kWh}$$
 
 **Questão 40**
-**Gabarito:** d
+**Gabarito:** C
 **Resolução:** Sejam $C$ o comprimento original e $L$ a largura original do pátio retangular.
 A razão original é $\frac{C}{L} = \frac{5}{3}$, o que permite expressar as dimensões em função de uma constante multiplicadora real $k$:
 $$C = 5k \quad \text{e} \quad L = 3k$$
@@ -905,7 +905,7 @@ e) $\frac{7}{4}$.
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** e
+**Gabarito:** B
 - **Etapa 1:** Identificação da relação entre as escalas lineares, de área e volumétricas. Sendo $k$ a razão de semelhança linear entre a maquete e o protótipo real, a razão entre áreas é dada por $k^2$ e a razão entre volumes é dada por $k^3$. A área real da represa é $A_{\text{real}} = 40\text{ km}^2 = 40 \times 10^6\text{ m}^2 = 4 \times 10^7\text{ m}^2$ e a área da maquete é $A_{\text{maq}} = 10\text{ m}^2$. Assim:
 $$k^2 = \frac{A_{\text{maq}}}{A_{\text{real}}} = \frac{10}{4 \times 10^7} = \frac{1}{4 \times 10^6} \implies k = \frac{1}{2000}$$
 - **Etapa 2:** Aplicação da razão volumétrica $k^3$ e cálculo do tempo com base na vazão. Sabendo que o volume real é $V_{\text{real}} = 320 \times 10^6\text{ m}^3 = 3,2 \times 10^8\text{ m}^3$:
@@ -1053,7 +1053,7 @@ Substituindo $\sqrt{5} \approx 2,236$:
 $$x = 2,236 - 1 = 1,236\text{ metros}$$
 
 **Questão 60**
-**Gabarito:** A
+**Gabarito:** B
 - **Etapa 1:** Fixação da grandeza comum (massa de ferro) e montagem das proporções estequiométricas para cada óxido:
   - Composto I: $14,0\text{ g de Fe} \longleftrightarrow 4,0\text{ g de O}$. Para $56,0\text{ g de Fe}$ ($4 \times 14,0\text{ g}$), a massa de oxigênio necessária é $m_{\text{O, I}} = 4 \times 4,0 = 16,0\text{ g}$.
   - Composto II: $28,0\text{ g de Fe} \longleftrightarrow 12,0\text{ g de O}$. Para $56,0\text{ g de Fe}$ ($2 \times 28,0\text{ g}$), a massa de oxigênio necessária é $m_{\text{O, II}} = 2 \times 12,0 = 24,0\text{ g}$.

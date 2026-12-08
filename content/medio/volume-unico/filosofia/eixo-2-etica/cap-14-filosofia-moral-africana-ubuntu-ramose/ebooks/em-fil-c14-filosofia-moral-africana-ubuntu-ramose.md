@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 14: Filosofia Moral Africana e o Princípio Ubuntu: Ramose e Tutu
+# Filosofia Moral Africana e o Princípio Ubuntu: Ramose e Tutu
 
 A tradição filosófica ocidental hegemônica estruturou suas principais teorias éticas a partir de um paradigma marcadamente individualista. Seja no *cogito* de Descartes — o sujeito isolado que funda a certeza do ser na solidão do próprio pensamento —, seja no contrato social hobbesiano e lockeano — no qual indivíduos atômicos e pré-sociais pactuam regras por conveniência ou medo —, a individualidade é tomada quase invariavelmente como o ponto de partida ontológico primordial. Em contrapartida, as filosofias morais do continente africano, alicerçadas nas tradições de matriz linguística e cultural banta e enriquecidas por uma vigorosa reflexão acadêmica contemporânea, oferecem uma compreensão radicalmente distinta e profundamente emancipatória sobre o que significa ser humano.
 

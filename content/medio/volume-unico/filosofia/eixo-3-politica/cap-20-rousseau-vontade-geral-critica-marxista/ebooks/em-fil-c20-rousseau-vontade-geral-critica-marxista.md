@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 20: Rousseau, Vontade Geral e a Crítica Marxista ao Estado Burguês
+# Rousseau, Vontade Geral e a Crítica Marxista ao Estado Burguês
 
 O modelo contratualista forjado por Hobbes e Locke buscou conferir legitimidade racional ao Estado moderno, apresentando-o ora como a única garantia contra a barbárie violenta da anarquia, ora como o garantidor imparcial da propriedade privada e da liberdade civil. Contudo, na segunda metade do século XVIII e em meados do século XIX, irrompem duas críticas filosóficas demolidoras contra essa narrativa consensual: as obras de **Jean-Jacques Rousseau** (1712-1778) e de **Karl Marx** (1818-1883) com **Friedrich Engels** (1820-1895).
 

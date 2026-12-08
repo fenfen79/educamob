@@ -47,7 +47,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 13: Nietzsche: Genealogia da Moral e Niilismo
+# Nietzsche: Genealogia da Moral e Niilismo
 
 A tradição filosófica ocidental, desde Sócrates e Platão, consagrou a busca por princípios morais universais, eternos e imutáveis. Fosse pela contemplação do Bem inteligível, pela ordenação teológica da vontade divina ou pelo rigor formal do imperativo categórico kantiano, a moralidade quase sempre foi concebida como um conjunto de normas transcendentais que o ser humano deveria obedecer para dignificar sua existência. Friedrich Nietzsche (1844-1900) irrompe nesse cenário como um dos mais radicais pensadores da suspeita, operando uma demolição sem precedentes dessas certezas normativas.
 

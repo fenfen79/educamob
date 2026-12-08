@@ -2116,3 +2116,33 @@ Para garantir o pleno funcionamento do fluxo de autenticação e comunicação p
   - **38 sessões ativas | 814 mensagens (407 da IA).**
   - **Conformidade Geral:** **98.53%** (Intervalo de Wilson 95%: `[96.82% — 99.32%]`), superando a meta mandatória da plataforma (98.0%).
   - **Falhas de Roteamento P0 no backend novo:** **ZERO**. O `MENU_EM_LOOP` foi 100% erradicado.
+
+
+---
+
+### Sprint 189: Blindagem Estrutural de Escala em 8 Pilares — Matcher v2, ContentRepository Cloud-Native, Estado em Supabase e Saneamento de Gabaritos ✅ Concluído e Homologado em Produção
+- **Data:** 02/12/2026 | **Branch:** `feature/novo-menu-microaprendizagem`
+- **Escopo Concluído e em Produção (`137.131.163.113`):**
+  - **Pilar 1 (`curriculum_matcher.py`):** IDF + cobertura mínima + fuzzy ($\ge 0.82$) + hard-filter de disciplina + extrator universal de disciplina (sem depender de `:`) + zero dígitos/ruído no índice invertido + conflito de ordinais `1/2/3`.
+  - **Pilar 2 (`main.py`):** Autoridade determinística do catálogo na desambiguação (0ms, zero falsa recusa), prioridade de botões de trilha (`1. Tirar Dúvidas`), seleção holística ampliada (`1,2 e 3` / `as 3`) respeitando sessão monotemática, e taxonomia BNCC + tolerância a typos no DeepSeek.
+  - **Pilar 3 (`content_repo.py` + `sync_catalog_to_supabase.py` + `/api/admin/reload-catalog`):** Repositório Cloud-Native (`public.curriculum_chapters` + cache LRU em RAM `< 1ms` + fallback local) + RAG vetorial estritamente fail-closed por disciplina.
+  - **Pilar 4 (`memory.py` + `main.py`):** Estado estruturado em `chat_sessions.state` (`JSONB` assíncrono, zero query extra, stateless para milhares de usuários) + ponteiro exato `current_index` em `modo_praticar`.
+  - **Pilar 5 (`main.py`):** Roteamento híbrido de questões abertas/algébricas e meta-perguntas (`TEMA | QUESTAO_PARA_RESOLVER | META_PERGUNTA`).
+  - **Pilar 6 (`main.py`):** Sanitização universal de KaTeX no stream SSE (`R$`, `\(...\)`, `\[...\]`).
+  - **Pilar 7 (`migrations/20261202_scale_architecture_8_pillars.sql`):** Migração SQL aditiva para `chat_sessions.state`, `public.feedback_reports` e `public.curriculum_chapters`.
+  - **Pilar 8:** Parser universal de gabaritos corrigido (destravando 183 capítulos em runtime), trava anti-conflito no `validador_educamob.py`, auto-verificação em `modo_aprender.md` e **34 arquivos `SEP_SEC` reparados via `validador_educamob.py`** (*Função Afim*, *Função Quadrática*, *Logaritmos*, *Educação Financeira*, *Trigonometria*, etc.).
+- **Testes Locais:** `test_8_pillars_regression.py` (**46/46**), `test_curriculum_matcher.py` (**7/7**), `test_integration_flow.py` (**7/7**), `py_compile` (`EXIT=0`).
+- **Status de Deploy:** 🏆 **100% Homologado e Ativo em Produção (VPS Oracle Cloud `137.131.163.113` + Supabase Cloud-Native com RLS)** sob `"AUTORIZO O DEPLOY EM PRODUÇÃO"`: `https://api.educamob.com.br/` (200 OK), `curriculum_chapters` (**990 capítulos únicos** carregados automaticamente no boot e via `/api/admin/reload-catalog`), `feedback_reports` (**9 relatos** migrados) e `chat_sessions.state` (`JSONB` ativo).
+
+
+---
+
+### Sprint 190: Polimento Pós-8-Pilares — Desambiguação Sem Loop, Segmento Canônico no Turno 1, Higiene Editorial H1 (74 E-books) e Subfoco no Menu ⏳ Aguardando Trava 2 (Homologado Localmente)
+- **Data:** 03/12/2026 | **Branch:** `feature/novo-menu-microaprendizagem`
+- **Escopo Implementado e Validado Localmente:**
+  - **Desambiguação Sem Loop (`apps/mobme-source/app/page.tsx` + `main.py`):** Correção do `<p onClick>` (checa `isTrackMenuLine` antes de converter `1️⃣..6️⃣` em rótulo de trilha) + confirmação explícita no topo da desambiguação quando `pending_track` estiver salvo.
+  - **Alinhamento Canônico por Segmento e Série no Turno 1 (`curriculum_matcher.py` + `build_catalog.py` + `main.py`):** `user_grade` hidratado antes de `resolve_active_mode_and_topic` e `analyze_topic_curricular_rules`; extração determinística de `(segment, grade_slug)` da pasta oficial do repositório + mapeamento 1:1 de `users.grade_level` + peso multiplicativo em 2 níveis (`×1.35` segmento / `×1.12` série exata / `×0.65` cross-segmento com fallback aberto).
+  - **Título Editorial H1 Sempre Visível + Higiene de 74 E-books Legados (`validador_educamob.py` + `curriculum_matcher.py` + `sync_catalog_to_supabase.py`):** Regra 0 obrigatória de `# H1` limpo no `validador_educamob.py`; **74/74 e-books EF/EM** (8 do 5º ano + 19 Mat EM + 28 Fil EM + 15 Geo EM + 4 Mat EM) higienizados via `validador_educamob.py` (Exit Code 0); exibição sempre de `display_title` na UI preservando `canonical_topic` completo na indexação.
+  - **Subfoco no `modo_menu`, Preposição Órfã e Prompt Guard (`main.py`, `curriculum_matcher.py`, `modo_aprender.md`):** Captura e confirmação de subfoco (`"quero apenas fuso horário"`), remoção de preposição órfã (`"quimica do carbono"` → `"carbono"`) e reforço de auto-consistência de gabarito em `modo_aprender.md`.
+- **Testes Locais:** `test_8_pillars_regression.py` (**56/56**), `test_curriculum_matcher.py` (**7/7**), `test_integration_flow.py` (**7/7**), `sync_catalog_to_supabase.py --dry-run` (**990 capítulos**), `py_compile` (`EXIT=0`), `apps/mobme-source` (`npm run build` `EXIT=0`).
+- **Status de Deploy:** 🔒 **Aguardando Trava 2 (`"AUTORIZO O DEPLOY EM PRODUÇÃO"`)** para deploy do backend (`mobme-api` na VPS `137.131.163.113`), frontend estático (`apps/mobme-source/out`), ressincronização dos 990 capítulos em `public.curriculum_chapters` e `/api/admin/reload-catalog`.

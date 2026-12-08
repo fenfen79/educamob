@@ -12,6 +12,8 @@ palavras_chave: ["Orçamento Pessoal", "Investimentos", "Juros Compostos", "Fina
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC), Banco Central do Brasil"
 ---
 
+# Educação Financeira III - Vida Real
+
 ## Conceitos
 
 A Educação Financeira, em seu estágio avançado de aplicação prática, exige o domínio de modelos matemáticos determinísticos e estocásticos aplicados ao fluxo de caixa, à acumulação de capital e ao custo do dinheiro no tempo. O Capítulo 22, focado na "Vida Real", estrutura-se em subtopicos fundamentais para a tomada de decisões econômicas no contexto brasileiro. Abordaremos detalhadamente a criação de orçamentos, o funcionamento de instrumentos de poupança e crédito, e a tributação da pessoa física.

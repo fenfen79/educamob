@@ -1738,25 +1738,32 @@ export default function ChatApp() {
     p: ({ node, children, ...props }: any) => {
       const textStr = getNodeText(children).trim();
 
-      // 0. Se for linha de Menu de Trilhas (com badge laranja), torna a linha inteira interativa com cursor pointer e clique direto
+      // 0. Se for linha de Menu de Trilhas ou Opção de Desambiguação (com badge laranja), torna a linha inteira interativa com clique direto
       const trilhaRegex = /^[ \t]*[1-6]\uFE0F?\u20E3/;
       if (trilhaRegex.test(textStr)) {
         const numMatch = textStr.match(/^([1-6])/);
         const num = numMatch ? numMatch[1] : null;
+        const isTrackMenuLine = /Tirar?\s+D[úu]vidas|Leia\s+e\s+Aprenda|Estudo\s+Dirigido|Aprender|Resumo|Flashcards|Lista\s+de\s+Exerc[íi]cios|Praticar|Finalizar/i.test(textStr);
         return (
           <p
             className="my-2.5 leading-relaxed text-[var(--text-primary)] text-[0.98rem] cursor-pointer group"
             onClick={() => {
               if (!isTypingRef.current && num) {
-                const trackLabels: Record<string, string> = {
-                  "1": "1. Tirar Dúvidas (texto/imagem) 💬",
-                  "2": "2. Leia e Aprenda 📚",
-                  "3": "3. Resumo 🧠",
-                  "4": "4. Flashcards 🃏",
-                  "5": "5. Lista de Exercícios 📝",
-                  "6": "6. Finalizar ⏸️",
-                };
-                handleSendRef.current(trackLabels[num] || num);
+                if (isTrackMenuLine) {
+                  const trackLabels: Record<string, string> = {
+                    "1": "1. Tirar Dúvidas (texto/imagem) 💬",
+                    "2": "2. Leia e Aprenda 📚",
+                    "3": "3. Resumo 🧠",
+                    "4": "4. Flashcards 🃏",
+                    "5": "5. Lista de Exercícios 📝",
+                    "6": "6. Finalizar ⏸️",
+                  };
+                  handleSendRef.current(trackLabels[num] || num);
+                } else {
+                  // Em listas de desambiguação de temas (ex: 1️⃣ Eletrostática, 2️⃣ Eletrodinâmica),
+                  // envia estritamente o número da opção para nunca colidir com o Menu de Trilhas!
+                  handleSendRef.current(num);
+                }
               }
             }}
             {...props}

@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Geografia · 1ª Série EM — Lista de 70 Exercícios | Mob.me · Educamob</title>
+  <meta name="description" content="Caderno interativo com 70 exercícios oficiais do acervo Mob.me de Geografia da 1ª série do Ensino Médio (5 fáceis e 5 médios por assunto) com gabarito e resolução comentada.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Geografia · 1ª Série EM — 70 Exercícios Interativos | Mob.me">
+  <meta property="og:description" content="Fusos Horários, Cartografia, Geologia da Terra, Relevo, Dinâmica Climática, Fitogeografia e Fontes de Energia. 5 fáceis + 5 médios por assunto.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6b00'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-family='Arial,sans-serif' font-weight='800' font-size='34'%3EM%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #ff6b00;
+      --primary-hover: #e55c00;
+      --primary-soft: rgba(255, 107, 0, 0.10);
+      --primary-border: rgba(255, 107, 0, 0.35);
+
+      --bg: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-elevated: #f1f5f9;
+      --bg-header: rgba(255, 255, 255, 0.92);
+
+      --text: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+
+      --easy-bg: #ecfdf5;
+      --easy-text: #047857;
+      --easy-border: #a7f3d0;
+
+      --med-bg: #fffbeb;
+      --med-text: #b45309;
+      --med-border: #fde68a;
+
+      --ok-bg: #ecfdf5;
+      --ok-border: #10b981;
+      --ok-text: #065f46;
+
+      --err-bg: #fef2f2;
+      --err-border: #ef4444;
+      --err-text: #991b1b;
+
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+      --shadow-md: 0 6px 20px rgba(15, 23, 42, 0.07);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b0f19;
+      --bg-card: #111827;
+      --bg-elevated: #1e293b;
+      --bg-header: rgba(11, 15, 25, 0.92);
+
+      --text: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      --border: rgba(255, 255, 255, 0.09);
+      --border-strong: rgba(255, 255, 255, 0.18);
+
+      --easy-bg: rgba(16, 185, 129, 0.14);
+      --easy-text: #34d399;
+      --easy-border: rgba(52, 211, 153, 0.35);
+
+      --med-bg: rgba(245, 158, 11, 0.14);
+      --med-text: #fbbf24;
+      --med-border: rgba(251, 191, 36, 0.35);
+
+      --ok-bg: rgba(16, 185, 129, 0.14);
+      --ok-border: #10b981;
+      --ok-text: #6ee7b7;
+
+      --err-bg: rgba(239, 68, 68, 0.14);
+      --err-border: #ef4444;
+      --err-text: #fca5a5;
+
+      --shadow-sm: 0 1px 4px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Sticky Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--bg-header);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.75rem 0;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #ff6b00 0%, #ff9233 100%);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.05rem;
+      box-shadow: 0 4px 12px rgba(255, 107, 0, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-name span {
+      color: var(--primary);
+    }
+
+    .brand-sub {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .topbar-stats {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .stat-pill strong {
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.35rem;
+      height: 36px;
+      padding: 0 0.75rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: var(--bg-elevated);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #ff6b00, #ff9e2c);
+      transition: width 0.35s ease;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 2.25rem 0 1.5rem;
+    }
+
+    .hero-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 5px;
+      background: linear-gradient(90deg, #ff6b00 0%, #ff9a3c 60%, #fbbf24 100%);
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .badge-primary {
+      background: var(--primary-soft);
+      color: var(--primary);
+      border: 1px solid var(--primary-border);
+    }
+
+    .badge-neutral {
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(1.55rem, 3.2vw, 2.2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.025em;
+      margin-bottom: 0.65rem;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 0.98rem;
+      max-width: 72ch;
+      margin-bottom: 1.4rem;
+    }
+
+    /* Mode Selector */
+    .controls-grid {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .segmented {
+      display: inline-flex;
+      background: var(--bg-elevated);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      gap: 4px;
+      flex-wrap: wrap;
+    }
+
+    .seg-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 0.83rem;
+      font-weight: 600;
+      padding: 0.45rem 0.85rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .seg-btn.active {
+      background: var(--bg-card);
+      color: var(--primary);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .seg-btn:hover:not(.active) {
+      color: var(--text);
+    }
+
+    /* Topic Selector Strip */
+    .topics-panel {
+      margin: 1.25rem 0 1.5rem;
+    }
+
+    .topics-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 0.65rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .topic-pills {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 0.6rem;
+    }
+
+    .topic-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding: 0.72rem 0.9rem;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-align: left;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .topic-pill:hover {
+      border-color: var(--primary-border);
+      transform: translateY(-1px);
+    }
+
+    .topic-pill.active {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+
+    .topic-pill-left {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      min-width: 0;
+    }
+
+    .topic-pill-title {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .topic-pill-count {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.15rem 0.48rem;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .topic-pill.active .topic-pill-count {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.85rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+      padding: 0.9rem 1.1rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .filter-group {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .filter-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-right: 0.2rem;
+    }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--bg-elevated);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.36rem 0.72rem;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .chip.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .chip:hover:not(.active) {
+      border-color: var(--primary-border);
+    }
+
+    /* Topic Section */
+    .topic-section {
+      margin-bottom: 2.5rem;
+    }
+
+    .topic-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1rem;
+      padding: 1.1rem 1.25rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--primary);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .topic-header h2 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .topic-header p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .topic-score-badge {
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    /* Question Card */
+    .q-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 1.45rem;
+      margin-bottom: 1rem;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .q-card.state-correct {
+      border-color: var(--ok-border);
+    }
+
+    .q-card.state-wrong {
+      border-color: var(--err-border);
+    }
+
+    .q-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.9rem;
+    }
+
+    .q-meta-left {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .q-num {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.86rem;
+      color: var(--primary);
+      background: var(--primary-soft);
+      padding: 0.24rem 0.65rem;
+      border-radius: 8px;
+    }
+
+    .diff-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.22rem 0.62rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+    }
+
+    .diff-facil {
+      background: var(--easy-bg);
+      color: var(--easy-text);
+      border-color: var(--easy-border);
+    }
+
+    .diff-medio {
+      background: var(--med-bg);
+      color: var(--med-text);
+      border-color: var(--med-border);
+    }
+
+    .bncc-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--bg-elevated);
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .q-stem {
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 1.1rem;
+      line-height: 1.65;
+    }
+
+    .options-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.55rem;
+    }
+
+    .opt-btn {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      width: 100%;
+      text-align: left;
+      padding: 0.85rem 1rem;
+      border-radius: 11px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.94rem;
+      line-height: 1.5;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .opt-btn:hover:not(:disabled) {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-btn:disabled {
+      cursor: default;
+    }
+
+    .opt-letter {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.8rem;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .opt-btn.selected {
+      border-color: var(--primary);
+      background: var(--primary-soft);
+    }
+
+    .opt-btn.selected .opt-letter {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .opt-btn.is-correct {
+      border-color: var(--ok-border);
+      background: var(--ok-bg);
+      color: var(--ok-text);
+    }
+
+    .opt-btn.is-correct .opt-letter {
+      background: var(--ok-border);
+      border-color: var(--ok-border);
+      color: #fff;
+    }
+
+    .opt-btn.is-wrong {
+      border-color: var(--err-border);
+      background: var(--err-bg);
+      color: var(--err-text);
+    }
+
+    .opt-btn.is-wrong .opt-letter {
+      background: var(--err-border);
+      border-color: var(--err-border);
+      color: #fff;
+    }
+
+    .q-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-top: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .status-msg {
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .status-msg.ok { color: var(--ok-text); }
+    .status-msg.err { color: var(--err-text); }
+
+    .toggle-exp-btn {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.35rem 0.72rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .toggle-exp-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .exp-box {
+      display: none;
+      margin-top: 0.9rem;
+      padding: 1rem 1.15rem;
+      border-radius: 10px;
+      background: var(--bg-elevated);
+      border-left: 4px solid var(--primary);
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    .exp-box.open {
+      display: block;
+      animation: fadeSlide 0.22s ease;
+    }
+
+    .exp-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--primary);
+      margin-bottom: 0.35rem;
+    }
+
+    @keyframes fadeSlide {
+      from { opacity: 0; transform: translateY(-4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Simulado Bar */
+    .simulado-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      background: var(--primary-soft);
+      border: 1px solid var(--primary-border);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .simulado-banner.visible {
+      display: flex;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff6b00 0%, #ff8c1a 100%);
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 0.65rem 1.2rem;
+      font-family: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 4px 14px rgba(255, 107, 0, 0.28);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 6px 18px rgba(255, 107, 0, 0.36);
+    }
+
+    /* Summary Dashboard */
+    .summary-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      margin: 2rem 0 3rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .summary-card h2 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 800;
+      margin-bottom: 0.35rem;
+    }
+
+    .summary-sub {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 1.25rem;
+    }
+
+    .summary-kpis {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 0.8rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .kpi {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .kpi-val {
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.15;
+    }
+
+    .kpi-lbl {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 0.25rem;
+    }
+
+    .breakdown-list {
+      display: grid;
+      gap: 0.7rem;
+    }
+
+    .bd-row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.35rem 1rem;
+      align-items: center;
+      padding: 0.75rem 0.9rem;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .bd-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .bd-nums {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .bd-bar {
+      grid-column: 1 / -1;
+      height: 7px;
+      background: var(--bg-elevated);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bd-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #ff6b00, #10b981);
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+
+    .empty-box {
+      text-align: center;
+      padding: 3rem 1.5rem;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: var(--radius-md);
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.75rem 0 2.5rem;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    footer strong {
+      color: var(--text);
+    }
+
+    .print-gabarito {
+      display: none;
+    }
+
+    @media (max-width: 640px) {
+      .hero-card { padding: 1.35rem; }
+      .q-card { padding: 1.15rem; }
+      .topic-pills { grid-template-columns: 1fr; }
+      .topbar-inner { padding: 0.65rem 0; }
+    }
+
+    @media print {
+      body { background: #fff !important; color: #000 !important; }
+      .topbar, .controls-grid, .topics-panel, .filter-bar, .simulado-banner, .toggle-exp-btn, .summary-card { display: none !important; }
+      .hero-card { box-shadow: none; border: 1px solid #ccc; padding: 1rem; }
+      .q-card { break-inside: avoid; box-shadow: none; border: 1px solid #ccc; margin-bottom: 0.85rem; }
+      .opt-btn { background: #fff !important; border: 1px solid #ddd !important; padding: 0.45rem 0.7rem; }
+      .exp-box { display: none !important; }
+      .print-gabarito { display: block !important; page-break-before: always; margin-top: 1.5rem; }
+      .print-gabarito h2 { font-size: 1.2rem; margin-bottom: 0.75rem; }
+      .print-gabarito-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.4rem; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <a href="#topo" class="brand" aria-label="Educamob Mob.me">
+          <div class="brand-mark">M</div>
+          <div class="brand-text">
+            <span class="brand-name">educa<span>mob</span> · mob.me</span>
+            <span class="brand-sub">Geografia · 1ª Série do Ensino Médio</span>
+          </div>
+        </a>
+
+        <div class="topbar-stats">
+          <div class="stat-pill" title="Questões respondidas">
+            Respondidas: <strong id="stat-answered">0/70</strong>
+          </div>
+          <div class="stat-pill" title="Taxa de acertos">
+            Acertos: <strong id="stat-accuracy">0%</strong>
+          </div>
+          <button type="button" class="icon-btn" id="btn-print" title="Imprimir ou salvar PDF">🖨️ PDF</button>
+          <button type="button" class="icon-btn" id="btn-reset" title="Limpar todas as respostas">↺ Reiniciar</button>
+          <button type="button" class="icon-btn" id="btn-theme" title="Alternar modo claro/escuro">🌙 Tema</button>
+        </div>
+      </div>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progress-fill"></div>
+    </div>
+  </header>
+
+  <main class="container" id="topo">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-badges">
+          <span class="badge badge-primary">📚 Acervo Oficial Mob.me</span>
+          <span class="badge badge-neutral">1ª Série · Ensino Médio</span>
+          <span class="badge badge-neutral">7 Assuntos · 70 Questões</span>
+          <span class="badge badge-neutral">35 Fáceis + 35 Médias</span>
+        </div>
+        <h1>Caderno Interativo de Geografia — 1ª Série EM</h1>
+        <p>
+          Pratique com 70 exercícios selecionados diretamente do acervo pedagógico da <strong>Mob.me</strong> (5 fáceis e 5 médios por assunto), com correção instantânea, resoluções comentadas e painel de desempenho por tema. Seu progresso fica salvo automaticamente neste dispositivo.
+        </p>
+
+        <div class="controls-grid">
+          <div class="segmented" role="tablist" aria-label="Modo de estudo">
+            <button type="button" class="seg-btn active" data-mode="pratica" role="tab" aria-selected="true">⚡ Modo Prática (Correção imediata)</button>
+            <button type="button" class="seg-btn" data-mode="simulado" role="tab" aria-selected="false">📝 Modo Simulado (Corrigir ao final)</button>
+          </div>
+
+          <a href="#desempenho" class="icon-btn" style="text-decoration:none;">📊 Ver meu desempenho</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="topics-panel" aria-label="Navegação por assunto">
+      <div class="topics-label">
+        <span>Escolha um assunto para focar ou visualize todos</span>
+        <span id="visible-counter">Exibindo 70 questões</span>
+      </div>
+      <div class="topic-pills" id="topic-pills"></div>
+    </section>
+
+    <section class="filter-bar" aria-label="Filtros de dificuldade e status">
+      <div class="filter-group">
+        <span class="filter-label">Nível:</span>
+        <button type="button" class="chip active" data-diff="todos">Todos (70)</button>
+        <button type="button" class="chip" data-diff="facil">Fácil (35)</button>
+        <button type="button" class="chip" data-diff="medio">Médio (35)</button>
+      </div>
+      <div class="filter-group">
+        <span class="filter-label">Status:</span>
+        <button type="button" class="chip active" data-status="todos">Todas</button>
+        <button type="button" class="chip" data-status="pendentes">Pendentes</button>
+        <button type="button" class="chip" data-status="acertos">Acertos</button>
+        <button type="button" class="chip" data-status="erros">Erros</button>
+      </div>
+    </section>
+
+    <div class="simulado-banner" id="simulado-banner">
+      <div>
+        <strong>Modo Simulado ativo:</strong> marque suas alternativas sem revelar o gabarito. Quando terminar, clique para corrigir tudo de uma vez.
+      </div>
+      <button type="button" class="btn-primary" id="btn-finish-simulado">Corrigir Simulado Agora</button>
+    </div>
+
+    <div id="questions-root"></div>
+
+    <section class="summary-card" id="desempenho">
+      <h2>📊 Painel de Desempenho por Assunto</h2>
+      <p class="summary-sub">Acompanhe seu domínio em cada tema de Geografia da 1ª série do Ensino Médio.</p>
+
+      <div class="summary-kpis">
+        <div class="kpi">
+          <div class="kpi-val" id="kpi-done">0/70</div>
+          <div class="kpi-lbl">Respondidas</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val" id="kpi-correct">0</div>
+          <div class="kpi-lbl">Acertos</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val" id="kpi-easy">0/35</div>
+          <div class="kpi-lbl">Acertos (Fácil)</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi-val" id="kpi-med">0/35</div>
+          <div class="kpi-lbl">Acertos (Médio)</div>
+        </div>
+      </div>
+
+      <div class="breakdown-list" id="breakdown-list"></div>
+    </section>
+
+    <section class="print-gabarito" id="print-gabarito">
+      <h2>Gabarito Oficial — Geografia 1ª Série EM (Acervo Mob.me)</h2>
+      <div class="print-gabarito-grid" id="print-gabarito-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <strong>Educamob Escola Digital · Mob.me</strong> — Acervo Pedagógico de Geografia (Ensino Médio · BNCC).<br>
+      70 questões oficiais selecionadas · 5 fáceis e 5 médias em cada um dos 7 assuntos.
+    </div>
+  </footer>
+
+  <script id="geo-data" type="application/json">[{"index": 1, "slug": "fusos-horarios", "title": "Fusos Horários", "icon": "🕒", "description": "Rotação terrestre, meridianos, Linha Internacional de Mudança de Data e fusos do Brasil.", "questions": [{"num": 1, "source": "C02-q04", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A divisão da Terra em 24 fusos horários de uma hora cada decorre diretamente do movimento de rotação do planeta. Esse cálculo baseia-se no fato matemático de que:", "options": {"A": "a Terra completa uma volta de 180 graus ao redor da Lua a cada doze horas de claridade solar.", "B": "os raios de luz do Sol incidem de modo perpendicular simultaneamente sobre todos os continentes habitados.", "C": "o Sol realiza um deslocamento real de leste para oeste a uma velocidade constante de cem quilômetros por hora.", "D": "a circunferência da Terra tem 360 graus e seu giro completo de 24 horas resulta na razão de 15 graus por hora.", "E": "cada estação do ano acrescenta quatro novos fusos horários de trinta minutos nas regiões polares."}, "answer": "D", "explanation": "A rotação terrestre completa 360° em aproximadamente 24 horas. Dividindo 360° por 24, obtém-se 15° de amplitude angular para cada fuso de 60 minutos (uma hora)."}, {"num": 2, "source": "C02-q05", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A Linha Internacional de Mudança de Data (LID) estabelece a transição oficial do calendário civil no planeta. Ela coincide aproximadamente com:", "options": {"A": "o Paralelo de 45 graus norte, que atravessa as principais capitais industriais europeias.", "B": "o Trópico de Câncer, que delimita a zona intertropical setentrional da Terra.", "C": "o Meridiano de Greenwich (0°), localizado no observatório real nos arredores de Londres.", "D": "o Equador terrestre (0°), que divide o globo nos hemisférios setentrional e meridional.", "E": "o Antimeridiano de 180 graus, situado no Oceano Pacífico, em área de baixa densidade populacional."}, "answer": "E", "explanation": "A Linha Internacional de Mudança de Data (LID) localiza-se teoricamente no antimeridiano de Greenwich (180° de longitude), situado no Oceano Pacífico."}, {"num": 3, "source": "C02-q07", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "O segundo fuso horário brasileiro (UTC-3) é de extrema importância para a vida econômica e política do país porque:", "options": {"A": "aplica-se unicamente aos navios petroleiros em trânsito comercial pelo mar territorial.", "B": "estabelece a hora oficial de Brasília, adotada nas regiões Nordeste, Sudeste, Sul e parte do Norte e Centro-Oeste.", "C": "vigorou somente no século XIX durante o período imperial para controlar a exportação de cana-de-açúcar.", "D": "restringe-se às reservas indígenas e parques nacionais situados ao norte da calha do Rio Solimões.", "E": "apresenta quatro horas de atraso em relação à hora solar média apurada no meridiano de Londres."}, "answer": "B", "explanation": "O 2º fuso brasileiro (UTC-3, meridiano de 45° W) define a hora oficial de Brasília e abrange todo o litoral, Nordeste, Sudeste, Sul, além de Goiás, Tocantins, Pará, Amapá e o Distrito Federal."}, {"num": 4, "source": "C02-q09", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "O quarto fuso horário do Brasil (UTC-5) possui histórico marcante de alterações legislativas e consulta popular. Essa faixa horária corresponde ao território de:", "options": {"A": "todo o estado do Tocantins e a bacia hidrográfica do Rio Araguaia.", "B": "todas as capitais da Região Sul durante a vigência do horário de inverno.", "C": "Goiás e o Distrito Federal nas semanas de realização de eleições gerais.", "D": "todo o estado do Acre e treze municípios do extremo ocidental do estado do Amazonas.", "E": "todas as praias litorâneas situadas entre o Ceará e o Rio Grande do Norte."}, "answer": "D", "explanation": "O 4º fuso brasileiro (UTC-5, meridiano 75° W) abrange o estado do Acre e treze municípios do sudoeste/extremo ocidental do Amazonas (como Cruzeiro do Sul e Guajará)."}, {"num": 5, "source": "C02-q16", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "O sentido do movimento de rotação da Terra (de oeste para leste) tem consequências diretas para a organização dos fusos horários mundiais. Devido a esse sentido de giro:", "options": {"A": "as localidades situadas a leste do observador veem o Sol nascer primeiro e apresentam horas mais adiantadas.", "B": "as horas diminuem à medida que o viajante se desloca em direção ao oceano Índico e à Ásia Oriental.", "C": "o horário de Brasília apresenta cinco horas de adiantamento em relação ao horário oficial de Tóquio.", "D": "todas as capitais europeias possuem relógios marcando horas mais atrasadas do que as capitais sul-americanas.", "E": "a duração do dia solar é de trinta e seis horas nas proximidades dos círculos polares."}, "answer": "A", "explanation": "Como a Terra gira de oeste para leste, o Sol &#x27;nasce&#x27; a leste (oriente). Portanto, conforme nos deslocamos para o leste, as horas aumentam (+); deslocando-nos para o oeste, as horas diminuem (-)."}, {"num": 6, "source": "C02-q21", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Uma aeronave comercial decola de Honolulu (Havaí, fuso UTC-10) em uma terça-feira às 10 horas da manhã com destino a Tóquio (Japão, fuso UTC+9). O tempo de vôo sem escalas é de exatamente 9 horas. Sabendo que o trajeto cruza a Linha Internacional de Mudança de Data no sentido Leste para Oeste, os passageiros desembarcarão em Tóquio:", "options": {"A": "na terça-feira, exatamente às 10 horas da manhã.", "B": "na quarta-feira, exatamente às 14 horas da tarde.", "C": "na segunda-feira anterior, às 23 horas da noite.", "D": "na quinta-feira, às 8 horas da manhã.", "E": "na quarta-feira, às 5 horas da madrugada."}, "answer": "B", "explanation": "Diferença de fusos: de UTC-10 para UTC+9 são 19 horas a mais. 10h de terça + 19h de fuso = 05h de quarta-feira (hora em Tóquio na decolagem). Somando 9 horas de vôo: 05h + 9h = 14h de quarta-feira."}, {"num": 7, "source": "C02-q22", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Durante a aplicação anual do Exame Nacional do Ensino Médio (ENEM), o Ministério da Educação estabelece que os portões de todos os locais de prova fecham impreterivelmente às 13h00 pelo horário oficial de Brasília (UTC-3). Para que a prova ocorra em simultaneidade nacional, os candidatos residentes em Rio Branco (Acre, UTC-5) e em Manaus (Amazonas, UTC-4) devem observar o fechamento dos portões, respectivamente, às:", "options": {"A": "14h00 e 15h00.", "B": "13h00 e 13h00.", "C": "11h00 e 12h00.", "D": "10h00 e 11h00.", "E": "12h00 e 11h00."}, "answer": "C", "explanation": "Como Brasília está em UTC-3, Manaus (UTC-4) tem 1 hora a menos (12h00) e Rio Branco (UTC-5) tem 2 horas a menos (11h00). Assim, quando são 13h00 em Brasília, os relógios marcam 11h00 em Rio Branco e 12h00 em Manaus."}, {"num": 8, "source": "C02-q26", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Um navio de carga parte da Cidade do Cabo (África do Sul, situada no fuso UTC+2) às 14 horas de uma quarta-feira, rumo ao Porto de Santos (Brasil, fuso UTC-3). A travessia marítima pelo Atlântico Sul dura exatamente 120 horas (5 dias completos). O navio atracará em Santos no seguinte dia e horário local:", "options": {"A": "na terça-feira seguinte, às 20 horas.", "B": "na segunda-feira seguinte, às 09 horas da manhã.", "C": "no domingo seguinte, às 14 horas da tarde.", "D": "na segunda-feira seguinte, às 19 horas da noite.", "E": "no sábado seguinte, às 04 horas da madrugada."}, "answer": "B", "explanation": "Diferença de fuso: Santos (UTC-3) está 5 horas atrás da Cidade do Cabo (UTC+2). Na partida em Santos eram 09h da quarta-feira (14h - 5h). Somando 120h (5 dias exatos): quarta + 5 dias = segunda-feira, às 09h da manhã."}, {"num": 9, "source": "C02-q35", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Uma final de campeonato mundial de ginástica artística será transmitida ao vivo de Tóquio (Japão, UTC+9) às 20h00 de um sábado (horário local de Tóquio). Um telespectador em Brasília (Brasil, UTC-3) que deseja assistir à transmissão em tempo real deve ligar o televisor às:", "options": {"A": "08h00 da manhã do mesmo sábado.", "B": "20h00 da noite do domingo seguinte.", "C": "12h00 do meio-dia da sexta-feira anterior.", "D": "17h00 da tarde do mesmo sábado.", "E": "04h00 da madrugada do domingo seguinte."}, "answer": "A", "explanation": "Diferença de fuso entre Tóquio (UTC+9) e Brasília (UTC-3): 9 - (-3) = 12 horas. Como Brasília está a oeste de Tóquio, seu horário está 12 horas atrás. 20h00 de sábado - 12h = 08h00 da manhã do mesmo sábado."}, {"num": 10, "source": "C02-q38", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Um navio cargueiro parte do Porto de Yokohama (Japão) e navega pelo Oceano Pacífico em direção ao Porto de Los Angeles (Estados Unidos). Ao cruzar a Linha Internacional de Mudança de Data no sentido Oeste para Leste, a tripulação deve:", "options": {"A": "adiantar o relógio de bordo em quarenta e oito horas consecutivas.", "B": "mudar o ano civil imediatamente para o ano anterior.", "C": "parar os motores do navio por vinte e quatro horas para aguardar o pôr do Sol.", "D": "atrasar o calendário em um dia (repetindo a mesma data civil já vivida).", "E": "trocar a bandeira de nacionalidade da embarcação para evitar tributação alfandegária."}, "answer": "D", "explanation": "Ao cruzar a LID no sentido Oeste para Leste (do hemisfério oriental para o ocidental), o viajante retrocede no tempo civil, &#x27;ganhando&#x27; um dia no calendário (atrasa um dia ou repete a mesma data)."}]}, {"index": 2, "slug": "cartografia", "title": "Cartografia", "icon": "🗺️", "description": "Coordenadas geográficas, escalas numéricas e gráficas, projeções (Mercator e Peters), curvas de nível e anamorfose.", "questions": [{"num": 11, "source": "C02-q02", "habilidade": "EM13CHS106", "nivel": "Fácil", "dificuldade": "facil", "stem": "No sistema de coordenadas geográficas, a latitude é uma grandeza angular indispensável para a localização na superfície terrestre. Ela se define como a distância angular:", "options": {"A": "em horas e minutos contada a partir do meridiano de 180 graus em direção aos polos glaciais.", "B": "medida em graus de qualquer ponto da Terra até a linha do Equador, variando de 0° a 90° para o Norte ou para o Sul.", "C": "medida em quilômetros lineares a partir do meridiano de Greenwich em direção ao extremo leste asiático.", "D": "calculada a partir do Polo Sul geográfico até o Trópico de Câncer ao longo de cartas náuticas.", "E": "entre dois meridianos consecutivos que delimitam a largura exata de uma hora de fuso horário."}, "answer": "B", "explanation": "A latitude é a distância angular medida em graus (°), minutos (&#x27;) e segundos (&quot;) de qualquer ponto da superfície da Terra até a Linha do Equador (0°), variando de 0° a 90° Norte ou Sul."}, {"num": 12, "source": "C02-q18", "habilidade": "EM13CHS106", "nivel": "Fácil", "dificuldade": "facil", "stem": "Em um mapa rodoviário construído na escala de 1:250.000, um motorista mede a distância em linha reta entre duas cidades e encontra exatamente 4 centímetros no papel. A distância real no terreno equivale a:", "options": {"A": "1 quilômetro.", "B": "5 quilômetros.", "C": "10 quilômetros.", "D": "25 quilômetros.", "E": "100 quilômetros."}, "answer": "C", "explanation": "Na escala 1:250.000, 1 cm no mapa equivale a 250.000 cm = 2.500 m = 2,5 km no terreno real. Multiplicando 4 cm por 2,5 km, obtém-se exatamente 10 km."}, {"num": 13, "source": "C03-q07", "habilidade": "EM13CHS102", "nivel": "Fácil", "dificuldade": "facil", "stem": "A Projeção de Mercator deforma progressivamente as áreas à medida que a latitude se distancia do Equador e se aproxima dos polos. Essa característica geométrica faz com que a ilha da Groenlândia:", "options": {"A": "desapareça totalmente do mapa por se localizar inteiramente acima do Círculo Polar Ártico.", "B": "apareça com área visual similar à do continente africano, embora a África seja cerca de 14 vezes maior que a Groenlândia no terreno real.", "C": "seja representada com tamanho visual dez vezes menor do que a ilha de Fernando de Noronha.", "D": "tenha sua forma transformada em um círculo perfeito idêntico ao relevo da Antártica.", "E": "apresente a mesma quantidade de habitantes por quilômetro quadrado que a metrópole de Londres."}, "answer": "B", "explanation": "Na projeção de Mercator, a escala cresce em direção aos polos. A Groenlândia (cerca de 2,1 milhões de km<sup>2<\/sup>) parece ter a mesma área da África (cerca de 30,3 milhões de km<sup>2<\/sup>), que é 14 vezes maior."}, {"num": 14, "source": "C03-q08", "habilidade": "EM13CHS102", "nivel": "Fácil", "dificuldade": "facil", "stem": "Em 1973, o historiador alemão Arno Peters lançou publicamente uma nova representação cartográfica do mundo (baseada na projeção desenvolvida por James Gall em 1855). O objetivo declarado da Projeção de Peters era:", "options": {"A": "comprovar que os oceanos são mais extensos que os continentes na proporção de dez para um.", "B": "atender a ordens expressas de companhias de aviação civil que operavam vôos transatlânticos.", "C": "oferecer um mapa equivalente que retratasse a proporção real dos continentes, valorizando os países do Terceiro Mundo (Sul Global).", "D": "eliminar todas as fronteiras nacionais e criar uma única moeda comum gerida pelo Banco Mundial.", "E": "demonstrar que a Europa é o maior continente da Terra tanto em área territorial quanto em relevo."}, "answer": "C", "explanation": "Peters propôs uma projeção equivalente para combater o eurocentrismo de Mercator, mostrando os continentes na proporção real de suas áreas e dando visibilidade aos países do Terceiro Mundo."}, {"num": 15, "source": "C04-q02", "habilidade": "EM13CHS106", "nivel": "Fácil", "dificuldade": "facil", "stem": "As curvas de nível (também denominadas isóípsas) são o método mais consagrado para representar o relevo tridimensional da Terra em mapas bidimensionais planos. Uma curva de nível é definida como uma linha imaginária que:", "options": {"A": "marca a velocidade do vento na alta troposfera durante a passagem de furacões.", "B": "une pontos de mesma altitude em relação ao nível médio do mar em repouso.", "C": "divide municípios vizinhos que possuem o mesmo produto interno bruto per capita.", "D": "delimita áreas onde o índice de chuvas é exatamente igual a zero milímetros.", "E": "conecta as nascentes de rios de planície que deságuam no mesmo oceano."}, "answer": "B", "explanation": "Curvas de nível (isóípsas) são linhas imaginárias traçadas no mapa que unem pontos que possuem exatamente a mesma cota de altitude em relação ao nível médio do mar."}, {"num": 16, "source": "C02-q23", "habilidade": "EM13CHS106", "nivel": "Médio", "dificuldade": "medio", "stem": "Em um projeto de ferrovia para escoamento de grãos, um geógrafo analisa um mapa topográfico na escala 1:100.000. O traçado planejado entre o terminal de carga e o entroncamento ferroviário mede 35 centímetros na folha de papel. A extensão real dessa ferrovia no terreno é de:", "options": {"A": "3,5 quilômetros.", "B": "7 quilômetros.", "C": "17,5 quilômetros.", "D": "35 quilômetros.", "E": "350 quilômetros."}, "answer": "D", "explanation": "Na escala 1:100.000, 1 cm no mapa = 100.000 cm = 1.000 m = 1 km real. Multiplicando 35 cm por 1 km, obtém-se exatamente 35 km no terreno."}, {"num": 17, "source": "C02-q24", "habilidade": "EM13CHS106", "nivel": "Médio", "dificuldade": "medio", "stem": "Considere dois mapas da mesma região metropolitana: o Mapa Alfa possui escala 1:25.000 e o Mapa Beta possui escala 1:250.000. Ao comparar as duas representações cartográficas, é correto afirmar que:", "options": {"A": "o Mapa Beta é dez vezes maior que o Mapa Alfa e exibe mais detalhes das ruas locais.", "B": "ambos os mapas possuem o mesmo nível de generalização cartográfica dos bairros.", "C": "o Mapa Alfa cobre uma área de terreno dez vezes mais extensa do que a coberta pelo Mapa Beta.", "D": "o Mapa Beta deve ser utilizado prioritariamente para a localização precisa de bueiros e pontos de ônibus.", "E": "o Mapa Alfa possui escala dez vezes maior que o Mapa Beta, apresentando maior nível de detalhes da área urbana."}, "answer": "E", "explanation": "Como 1/25.000 é dez vezes maior que 1/250.000, o Mapa Alfa tem escala 10 vezes maior, exibindo feições com riqueza de detalhes e menor generalização do que o Mapa Beta."}, {"num": 18, "source": "C03-q21", "habilidade": "EM13CHS102", "nivel": "Médio", "dificuldade": "medio", "stem": "Ao contrastar o contexto histórico de produção da Projeção de Mercator (século XVI, auge da expansão comercial europeia) com o da Projeção de Peters (1973, descolonização afro-asiática e Guerra Fria), conclui-se que o embate entre essas projeções revela:", "options": {"A": "uma disputa estritamente técnica entre engenheiros sem qualquer desdobramento político ou social.", "B": "como a escolha da projeção cartográfica reflete projetos geopolíticos e relações históricas de poder entre o Norte desenvolvido e o Sul em desenvolvimento.", "C": "a comprovação definitiva de que a projeção de Peters é a única capaz de navegar navios cargueiros com segurança em tempestades.", "D": "o desinteresse completo da comunidade internacional pela representação das massas continentais tropicais.", "E": "a superioridade militar indiscutível das nações que adotam projeções afiláticas em cartas topográficas."}, "answer": "B", "explanation": "Mercator refletia a hegemonia da Europa expansionista do século XVI, enquanto Peters sintetizou a reivindicação política de visibilidade dos países do Terceiro Mundo durante a descolonização e a Guerra Fria."}, {"num": 19, "source": "C04-q22", "habilidade": "EM13CHS106", "nivel": "Médio", "dificuldade": "medio", "stem": "Ao examinar a representação de um morro isolado em uma carta topográfica, nota-se que a vertente voltada para o Leste apresenta curvas de nível muito próximas (espaçamento de 1 mm entre curvas), enquanto a vertente voltada para o Oeste apresenta curvas de nível amplamente separadas (espaçamento de 10 mm entre curvas). Essa configuração geomorfológica demonstra que:", "options": {"A": "o morro é perfeitamente simétrico e possui a mesma inclinação em todos os seus quadrantes.", "B": "a vertente ocidental é um despenhadeiro rochoso vertical e a vertente oriental é uma planície.", "C": "a vertente leste é íngreme e abrupta, com alto risco de escorregamento de terra, enquanto a vertente oeste é suave e de declive brando, mais propícia à ocupação ou agricultura.", "D": "a água da chuva escorre com maior lentidão na vertente leste do que na vertente oeste.", "E": "o topo do morro possui uma altitude negativa situada abaixo do nível dos oceanos."}, "answer": "C", "explanation": "O espaçamento reduzido na vertente leste indica declividade acentuada (vertente íngreme). O grande espaçamento na vertente oeste indica declividade suave, facilitando o manejo agrícola e reduzindo riscos de erosão."}, {"num": 20, "source": "C04-q23", "habilidade": "EM13CHS103", "nivel": "Médio", "dificuldade": "medio", "stem": "Em um mapa do Brasil construído por anamorfose geográfica com base no Produto Interno Bruto (PIB) estadual, observa-se que o estado de São Paulo ganha dimensões visuais agigantadas, ocupando quase um terço de todo o mapa nacional, enquanto os estados da Região Norte aparecem estreitados e reduzidos. Essa representação cartográfica evidencia:", "options": {"A": "a superioridade biológica e física dos solos do litoral paulista em relação a todo o país.", "B": "uma falha metodológica do IBGE que se recusou a calcular o valor da produção extrativista amazônica.", "C": "que a Região Norte possui mais indústrias farmacêuticas e automobilísticas que a Região Sudeste.", "D": "a profunda concentração histórica da atividade econômica e da riqueza no Centro-Sul brasileiro, desmistificando a ilusão de equilíbrio transmitida por mapas territoriais tradicionais.", "E": "a proibição de circulação de mercadorias entre os estados do Norte e do Sudeste."}, "answer": "D", "explanation": "A anamorfose do PIB desmistifica a grande área física dos estados do Norte (como Amazonas e Pará) e revela a hiperconcentração da riqueza industrial, financeira e de serviços no estado de São Paulo e no Sudeste."}]}, {"index": 3, "slug": "geologia-da-terra", "title": "Geologia da Terra", "icon": "🌋", "description": "Estrutura interna do planeta, litosfera, deriva continental, tectônica de placas, províncias geológicas e ciclo das rochas.", "questions": [{"num": 21, "source": "C09-q03", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "No modelo químico ou composicional da Terra, as três camadas concêntricas fundamentais que compõem o globo terrestre de fora para dentro são:", "options": {"A": "troposfera, estratosfera e termosfera.", "B": "litosfera, astenosfera e mesosfera.", "C": "crosta terrestre, manto e núcleo (ou endosfera).", "D": "sial, sima e bauxita.", "E": "hidrosfera, biosfera e atmosfera."}, "answer": "C", "explanation": "O modelo químico baseia-se na composição dos minerais, dividindo a Terra em Crosta (rochosa e delgada), Manto (silicatos de ferro e magnésio) e Núcleo (ferro e níquel)."}, {"num": 22, "source": "C09-q04", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A camada mais superficial e sólida da Terra no modelo mecânico, formada pela crosta e pela porção superior rígida do manto superior, fragmentada em placas móveis, é a:", "options": {"A": "astenosfera.", "B": "mesosfera.", "C": "endosfera.", "D": "litosfera.", "E": "ionosfera."}, "answer": "D", "explanation": "A litosfera é a casca rígida externa da Terra que se divide nas placas tectônicas, flutuando sobre a astenosfera plástica."}, {"num": 23, "source": "C09-q08", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A hipótese científica da Deriva Continental, publicada em 1912 pelo meteorologista e geofísico alemão Alfred Wegener, propunha que:", "options": {"A": "a Terra expandiu de tamanho nos últimos séculos devido ao calor do Sol.", "B": "os oceanos atuais foram formados pelo impacto de um único cometa gigante.", "C": "todos os continentes estiveram outrora unidos em uma única massa continental chamada Pangeia, cercada pelo oceano Pantalassa.", "D": "as montanhas terrestres surgiram a partir da condensação do ar atmosférico.", "E": "o relevo terrestre foi construído exclusivamente pelas correntes fluviais."}, "answer": "C", "explanation": "Wegener propôs que há mais de 200 milhões de anos existia um supercontinente (Pangeia) que se fragmentou em blocos que derivaram sobre o fundo oceânico."}, {"num": 24, "source": "C09-q12", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "Nos limites divergentes ou construtivos de placas tectônicas, o movimento relativo entre as placas caracteriza-se por:", "options": {"A": "colisão frontal direta que destrói a crosta continental.", "B": "afastamento mútuo entre as placas com ascensão de magma e criação de nova crosta oceânica.", "C": "deslizamento lateral sem fraturas ou abalos sísmicos.", "D": "estagnação completa de qualquer atividade magmática ou vulcânica.", "E": "subducção da placa mais espessa sob a placa mais leve."}, "answer": "B", "explanation": "Limites divergentes afastam as placas e criam assoalho oceânico por meio da intrusão contínua de magma ao longo das dorsais oceânicas (como a Dorsal Mesoatlântica)."}, {"num": 25, "source": "C11-q04", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A estrutura geológica do território brasileiro apresenta uma particularidade estrutural marcante quando comparada a outros países sul-americanos como o Chile ou o Peru. No Brasil, constata-se a:", "options": {"A": "presença maciça de vulcões ativos em erupção contínua.", "B": "inexistência de qualquer tipo de bacia sedimentar em seu território.", "C": "cobertura total de seu subsolo por geleiras permanentes consolidadas.", "D": "ausência total de dobramentos modernos (cadeias orogênicas cenozóicas), sendo o país formado unicamente por bacias sedimentares (cerca de 64%) e escudos cristalinos (cerca de 36%).", "E": "composição do território unicamente por ilhas oceânicas de corais recentes."}, "answer": "D", "explanation": "O Brasil não possui dobramentos modernos cenozóicos por estar no centro da Placa Sul-Americana; sua base geológica compõe-se de bacias sedimentares (64%) e escudos cristalinos pré-cambrianos (36%)."}, {"num": 26, "source": "C09-q21", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "A propagação das ondas sísmicas geradas por grandes terremotos fornece o principal meio de investigação indireta do interior da Terra. A comprovação de que o núcleo externo é líquido decorre do comportamento das ondas secundárias (ondas S ou de cisalhamento), que:", "options": {"A": "não se propagam através de meios líquidos e, por isso, são completamente bloqueadas ao atingirem a descontinuidade de Gutenberg, criando uma ampla zona de sombra sísmica no planeta.", "B": "aceleram sua velocidade para o dobro ao entrarem em contato com substâncias pastosas ou líquidas.", "C": "atravessam o centro da Terra em linha reta sem sofrer nenhum desvio de refração.", "D": "transformam-se espontaneamente em ondas de rádio audíveis em aparelhos de som comuns.", "E": "deslocam-se exclusivamente pela superfície dos oceanos sem penetrar nas rochas da crosta."}, "answer": "A", "explanation": "Ondas S são ondas de cisalhamento transversais que exigem rigidez mecânica para se propagar; como fluidos não suportam cisalhamento, as ondas S são barradas pelo núcleo externo líquido."}, {"num": 27, "source": "C09-q23", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "A comparação entre a crosta continental e a crosta oceânica revela diferenças composicionais e reológicas marcantes. A crosta oceânica distingue-se da continental por ser:", "options": {"A": "mais espessa (chegando a 70 km nos planaltos), menos densa e rica em alumínio e sílica.", "B": "formada exclusivamente por calcário fóssil e sedimentos marinhos intocados.", "C": "mais delgada (cerca de 5 a 10 km de espessura), mais densa e composta predominantemente por rochas basálticas e gabros ricas em silício e magnésio (sima).", "D": "muito mais antiga do que a continental, com rochas de mais de 4 bilhões de anos preservadas no fundo dos oceanos.", "E": "imune a qualquer tipo de fraturamento ou atrito tectônico ao longo do tempo geológico."}, "answer": "C", "explanation": "A crosta oceânica é fina (~7 km) e densa (~3,0 g/cm³), composta por basaltos e gabros, sendo continuamente reciclada nas zonas de subducção, o que impede a existência de crosta oceânica com mais de 200 milhões de anos."}, {"num": 28, "source": "C09-q26", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "O motor térmico primário responsável pela movimentação contínua das gigantescas placas tectônicas sobre a astenosfera é a convecção no manto terrestre. Essa dinâmica de convecção é alimentada fisicamente por:", "options": {"A": "calor proveniente do decaimento radioativo de elementos químicos no interior da Terra e pelo calor residual primordial da época de formação do planeta.", "B": "radiação ultravioleta emitida pelas tempestades solares que atinge a superfície da crosta.", "C": "energia eólica gerada pelos ventos alísios que sopram sobre os oceanos tropicais.", "D": "força gravitacional da Lua que puxa o magma exclusivamente durante as fases de maré cheia.", "E": "queima de depósitos de carvão mineral e petróleo localizados na bacia sedimentar amazônica."}, "answer": "A", "explanation": "A convecção mantélica decorre do imenso gradiente térmico da Terra: o calor residual do núcleo e o calor da desintegração radioativa (urânio, tório, potássio) aquecem o manto inferior, que sobe por ser menos denso."}, {"num": 29, "source": "C11-q21", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "A formação das grandes bacias sedimentares paleozóicas brasileiras (como as Bacias do Paraná, do Parnaíba e do Amazonas) ocorreu em áreas cratônicas estáveis que sofreram rebaixamento lento e contínuo. Esse tipo de bacia sedimentar intracontinental é denominado na geologia de:", "options": {"A": "bacia de antepaís orogênica (foreland basin).", "B": "bacia de sinéclise (ou bacia intracratônica de subsidência térmica e mecânica flexural).", "C": "fossa tectônica oceânica de subducção ativa.", "D": "cratera de explosão magmática kimberlítica.", "E": "depressão cárstica de dissolução calcária em superfície."}, "answer": "B", "explanation": "As bacias do Paraná, Amazonas e Parnaíba são sinéclises intracratônicas: imensas depressões suaves formadas pela subsidência térmica e isostática no interior da placa continental estável."}, {"num": 30, "source": "C11-q30", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "O &#x27;Ciclo das Rochas&#x27; ilustra a transformação contínua e dinâmica dos materiais litosféricos ao longo do tempo geológico. Uma rocha ígnea intrusiva (como o granito), ao ser soerguida e exposta na superfície, sofre intemperismo e erosão; os sedimentos resultantes são transportados, soterrados e cimentados formando uma rocha sedimentar (arenito). Se esse arenito for submetido a pressões e temperaturas elevadas sem fundir, ele se transformará na rocha metamórfica denominada:", "options": {"A": "mármore.", "B": "basalto vesicular.", "C": "folhelho negro.", "D": "calcário recifal.", "E": "quartzito."}, "answer": "E", "explanation": "O metamorfismo térmico e de pressão sobre os grãos de quartzo do arenito recristaliza a rocha em um mosaico interlocking extremamente resistente denominado quartzito."}]}, {"index": 4, "slug": "relevo-geomorfologia", "title": "Agentes do Relevo e Processos Geomorfológicos", "icon": "⛰️", "description": "Agentes endógenos (orogênese e dobras) e exógenos (intemperismo, erosão fluvial, cárstica e marinha) e relevo brasileiro.", "questions": [{"num": 31, "source": "C10-q01", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "Na geomorfologia e na geologia física, os processos responsáveis pela escultura e modelagem do relevo terrestre dividem-se em endógenos e exógenos. Os agentes endógenos caracterizam-se por:", "options": {"A": "atuarem a partir do interior da Terra, impulsionados pela energia geotérmica e tectônica, funcionando como as forças primárias construtoras do relevo.", "B": "serem causados exclusivamente pela ação das chuvas, dos ventos e dos rios na superfície.", "C": "ocorrerem unicamente em bacias oceânicas profundas desprovidas de crosta rochosa.", "D": "serem desencadeados pelo desmatamento e pela poluição atmosférica das metrópoles.", "E": "consistirem no intemperismo biológico provocado pela decomposição de raízes vegetais."}, "answer": "A", "explanation": "Os agentes endógenos (tectonismo, vulcanismo e abalos sísmicos) originam-se no interior do planeta e criam as grandes formas estruturais do relevo terrestre."}, {"num": 32, "source": "C10-q14", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "No âmbito do tectonismo, a &#x27;Orogênese&#x27; (do grego <em>oros<\/em>, montanha, e <em>genesis<\/em>, criação) refere-se a movimentos da crosta terrestre que são:", "options": {"A": "verticais lentos de soerguimento que não deformam as rochas em dobras.", "B": "causados pelo vento durante as tempestades de areia no deserto.", "C": "provocados pelo peso da água retida em grandes represas hidrelétricas.", "D": "predominantemente horizontais, intensos e compressivos, que provocam dobras, falhas e o soerguimento de cordilheiras montanhosas (dobramentos modernos).", "E": "restritos a crateras lunares sem atmosfera ou água líquida."}, "answer": "D", "explanation": "A orogênese é o conjunto de processos tectônicos horizontais e compressivos associados a bordas convergentes de placas que formam grandes cadeias montanhosas dobradas."}, {"num": 33, "source": "C12-q01", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A diferença conceitual fundamental na geomorfologia entre intemperismo e erosão consiste em:", "options": {"A": "o intemperismo é a alteração e desagregação física ou química da rocha no local (in situ), enquanto a erosão envolve o desgaste com transporte e posterior deposição de sedimentos.", "B": "o intemperismo ocorre exclusivamente nos oceanos, enquanto a erosão acontece apenas nas altas montanhas.", "C": "o intemperismo é provocado unicamente pela ação humana, enquanto a erosão decorre de forças endógenas do manto.", "D": "a erosão decompõe quimicamente os minerais sem mover partículas, enquanto o intemperismo transporta areia pelos rios.", "E": "o intemperismo cria grandes cordilheiras por dobramentos, enquanto a erosão funde rochas no núcleo terrestre."}, "answer": "A", "explanation": "O intemperismo (ou meteorização) atua in situ alterando química e fisicamente a rocha. Já a erosão compreende três fases ativas interligadas: desagregação inicial, transporte dos sedimentos e posterior deposição."}, {"num": 34, "source": "C12-q03", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "Nas regiões tropicais úmidas e equatoriais, caracterizadas por temperaturas médias elevadas e chuvas abundantes durante quase todo o ano, o processo intempérico amplamente predominante é:", "options": {"A": "a crioclastia, resultante do congelamento da água em fendas rochosas.", "B": "a ação eólica de deflação formando extensos pavimentos pedregosos.", "C": "o intemperismo químico, no qual a água e os ácidos orgânicos dissolvem e transformam quimicamente os minerais originais das rochas.", "D": "a abrasão marinha contínua sobre o interior dos continentes.", "E": "a erosão glacial com formação de vales em U e morenas frontais."}, "answer": "C", "explanation": "A água em abundância associada ao calor atua como potente solvente e reagente, promovendo hidrólise, dissolução e oxidação mineral. Isso gera espessos mantos de intemperismo (regolito) típicos do domínio tropical."}, {"num": 35, "source": "C13-q06", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "As 28 unidades do relevo brasileiro estabelecidas por Jurandyr Ross agrupam-se em três macrocompartimentos geomorfológicos fundamentais, que são:", "options": {"A": "planaltos, depressões e planícies.", "B": "cordilheiras andinas, desertos de dunas e cânions glaciais.", "C": "bacias oceânicas, dorsais mesoatlânticas e fossas abissais.", "D": "terras caídas, igapós e restingas fluviais.", "E": "tabuleiros litorâneos, restingas e falésias vivas."}, "answer": "A", "explanation": "Jurandyr Ross classificou o relevo brasileiro em 11 planaltos, 11 depressões e 6 planícies, totalizando as 28 unidades morfoesculturais oficiais amplamente adotadas nos exames educacionais do país."}, {"num": 36, "source": "C10-q27", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Na mecânica das dobras originadas por processos de orogênese compressiva, a geometria das camadas rochosas deformadas exibe porções convexas e côncavas. A parte convexa (arco para cima com rochas mais antigas no núcleo) e a parte côncava (calha para baixo com rochas mais jovens no centro) são denominadas tecnicamente de:", "options": {"A": "falhas normais e falhas inversas de gravidade.", "B": "anticlinal e sinclinal, respectivamente.", "C": "horsts e grabens de distensão crustal.", "D": "diabásios e basaltos almofadados submarinos.", "E": "escarpas de falha e depósitos de tálus."}, "answer": "B", "explanation": "A anticlinal é a dobra arqueada para cima (convexa), e a sinclinal é a dobra em forma de calha arqueada para baixo (côncava), características do encurtamento tectônico em cordilheiras."}, {"num": 37, "source": "C12-q21", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "A dissolução de rochas carbonáticas (como calcários e dolomitos) pela água de chuva enriquecida com dióxido de carbono (CO<sub>2<\/sub>) dá origem ao relevo cárstico. O processo químico fundamental responsável pela abertura de dolinas, cavernas e galerias subterrâneas é a:", "options": {"A": "carbonatação, reação na qual o ácido carbônico transforma o carbonato de cálcio insolúvel em bicarbonato de cálcio solúvel carreado pela água subterrânea.", "B": "redução bacteriana de sulfatos que solidifica a rocha calcária tornando-a impermeável.", "C": "termoclastia acelerada pela radiação solar direta no interior de fendas escuras.", "D": "oxidação do quartzo residual gerando horizontes ferruginosos compactados.", "E": "erosão eólica abrasiva subterrânea provocada por correntes de ar comprimido."}, "answer": "A", "explanation": "A água da chuva absorve CO2 da atmosfera e do solo, formando ácido carbônico (H<sub>2<\/sub>CO<sub>3<\/sub>). Ao infiltrar nas fraturas do calcário, converte o carbonato insolúvel em bicarbonato de cálcio solúvel, alargando fendas e criando a típica morfologia de relevo cárstico (cavernas, dolinas e lapiás)."}, {"num": 38, "source": "C12-q24", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Em planícies aluviais maduras, os rios meandrantes realizam constante migração lateral. Quando uma cheia extraordinária rompe o colo estreito de uma alça meândrica excessivamente curvada, o rio retifica seu curso e isola o trecho original, originando uma formação denominada:", "options": {"A": "delta cuspiforme de mar aberto.", "B": "garganta rochosa em gargalo vulcânico.", "C": "voçoroca fluvial epigênica.", "D": "meandro abandonado (ou lago em ferradura / oxbow lake).", "E": "falésia morta de sedimentação eólica."}, "answer": "D", "explanation": "O estrangulamento do meandro ocorre no colo mais estreito da curva. O rio estabelece um canal mais curto e direto; a alça abandonada é gradualmente selada por sedimentos nas extremidades, tornando-se uma lagoa em ferradura (braço morto)."}, {"num": 39, "source": "C12-q26", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Na classificação da morfodinâmica litorânea, a diferença entre falésias vivas (ou ativas) e falésias mortas (ou inativas) reside no fato de que:", "options": {"A": "as falésias vivas sofrem ataque contínuo e direto das ondas marinhas em sua base com recuo ativo da escarpa, enquanto as falésias mortas encontram-se isoladas do alcance direto do mar por uma faixa de praia ou planície arenosa costeira.", "B": "as falésias vivas são cobertas por florestas tropicais densas, enquanto as mortas não têm nenhum tipo de vegetação.", "C": "as falésias vivas são formadas unicamente por calcário, enquanto as mortas compõem-se de blocos de gelo marinho.", "D": "as falésias vivas afundam no oceano a cada maré cheia, enquanto as mortas sobem centenas de metros por ano.", "E": "as falésias mortas foram construídas por recifes de coral, enquanto as vivas originaram-se de dobramentos cenozoicos."}, "answer": "A", "explanation": "As falésias ativas (vivas), como a de Cabo Branco na Paraíba, sofrem ação mecânica incessante das ondas (abrasão e solapamento basal), desabando ciclicamente. Falésias inativas (mortas) estão afastadas da arrebentação por sedimentos costeiros ou rebaixamento relativo do nível do mar."}, {"num": 40, "source": "C13-q26", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Ao contrapor a classificação altimétrica de Aroldo de Azevedo (1949) à classificação morfoclimática de Aziz Ab&#x27;Sáber (1958-1964), identifica-se que a principal correção científica realizada por Ab&#x27;Sáber foi demonstrar que:", "options": {"A": "a altitude absoluta isolada não define a forma do relevo, pois existem planaltos sedimentares em cotas altimétricas modestas (como na Amazônia) e planícies aluviais em altitudes superiores a cem metros (como o Pantanal).", "B": "o território brasileiro é composto unicamente por montanhas de origem glacial.", "C": "as planícies ocupam mais de noventa por cento de toda a área territorial do Brasil.", "D": "os rios brasileiros fluem exclusivamente em direção ao oceano Pacífico.", "E": "todos os planaltos brasileiros situam-se acima de dois mil metros de altitude."}, "answer": "A", "explanation": "Ab&#x27;Sáber provou que o critério topográfico rígido de 200 m era inadequado: o que define o planalto é a predominância do desnudamento erosivo sobre a sedimentação, independentemente da altitude absoluta do terreno."}]}, {"index": 5, "slug": "dinamica-climatica", "title": "A Dinâmica Climática", "icon": "🌦️", "description": "Tempo e clima, fatores climáticos, ZCIT, massas de ar no Brasil, El Niño, ZCAS e climatogramas.", "questions": [{"num": 41, "source": "C15-q01", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "Na ciência geográfica e na meteorologia, a distinção conceitual fundamental entre tempo meteorológico e clima estabelece que:", "options": {"A": "o tempo refere-se ao estado momentâneo e passageiro da atmosfera em um dado instante e local, enquanto o clima é o padrão habitual e duradouro do comportamento da atmosfera observado ao longo de um período de pelo menos 30 anos (normal climatológica).", "B": "o tempo ocorre exclusivamente no inverno e o clima ocorre apenas durante o verão.", "C": "o tempo é determinado pelos satélites espaciais e o clima é gerado pelas ondas do mar.", "D": "o clima muda a cada minuto e o tempo permanece estático por séculos.", "E": "não há nenhuma diferença conceitual entre tempo e clima na geografia moderna."}, "answer": "A", "explanation": "Tempo é o estado pontual da atmosfera (chuva hoje, calor à tarde); clima é a sucessão habitual dos tipos de tempo analisada estatisticamente durante várias décadas (mínimo de 30 anos pela OMM)."}, {"num": 42, "source": "C15-q04", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "Qual dos seguintes conjuntos é composto exclusivamente por fatores climáticos (condicionantes geográficos e astronômicos que modificam os elementos do clima)?", "options": {"A": "Temperatura, umidade relativa e precipitação pluvial.", "B": "Vento, radiação ultravioleta e pressão atmosférica.", "C": "Termômetro de mercúrio, barômetro digital e anemômetro.", "D": "Latitude, altitude, maritimidade, continentalidade e correntes marítimas.", "E": "Nebulosidade, ponto de orvalho e granizo."}, "answer": "D", "explanation": "Latitude, altitude, continentalidade, maritimidade, relevo, vegetação e correntes oceânicas são fatores climáticos: não são propriedades do ar, mas variáveis geográficas que condicionam o calor e a umidade."}, {"num": 43, "source": "C16-q02", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A faixa de baixas pressões atmosféricas situada nas proximidades da linha do equador térmico, para onde convergem em superfície os ventos alísios dos hemisférios norte e sul, é conhecida tecnicamente pela sigla:", "options": {"A": "ZCAS (Zona de Convergência do Atlântico Sul).", "B": "ZCIT (Zona de Convergência Intertropical).", "C": "ENOS (El Niño - Oscilação Sul).", "D": "Vórtice Ciclônico de Altos Níveis (VCAN).", "E": "Frente Polar Estacionária (FPE)."}, "answer": "B", "explanation": "A Zona de Convergência Intertropical (ZCIT) é o principal cinturão meteorológico equatorial do planeta, formado pelo encontro dos ventos alísios de nordeste e sudeste em uma calha de baixa pressão barométrica, gerando forte convecção e nuvens cumulus de grande desenvolvimento."}, {"num": 44, "source": "C16-q04", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "No contexto das massas de ar que atuam no território brasileiro, a única massa de ar continental que possui natureza quente e extremamente úmida, desafiando a regra geral da climatologia clássica para massas continentais, é a:", "options": {"A": "Massa Polar Atlântica (mPa).", "B": "Massa Tropical Atlântica (mTa).", "C": "Massa Tropical Continental (mTc).", "D": "Massa Equatorial Continental (mEc).", "E": "Massa Equatorial Atlântica (mEa)."}, "answer": "D", "explanation": "A Massa Equatorial Continental (mEc) origina-se na bacia Amazônica. Embora seja continental, sua umidade provém da imensa evapotranspiração da Floresta Amazônica, tornando-a quente e muito instável e úmida."}, {"num": 45, "source": "C17-q03", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A alternância nítida entre duas estações bem demarcadas — um verão quente e chuvoso e um inverno morno e marcadamente seco — constitui o traço fundamental do climatograma representativo do:", "options": {"A": "Clima Subtropical úmido do planalto das araucárias.", "B": "Clima Polar de tundra ártica.", "C": "Clima Tropical Típico (ou Semiúmido / do Brasil Central).", "D": "Clima Equatorial superúmido da Amazônia ocidental.", "E": "Clima Mediterrâneo do sul chileno."}, "answer": "C", "explanation": "O Clima Tropical Típico (ou semiúmido), característico do Centro-Oeste brasileiro e de áreas do Sudeste e Nordeste interiorano, tem como assinatura climatográfica duas estações bem nítidas: verão com chuvas abundantes (mEc e ZCAS) e inverno seco (mTc e bloqueios atmosféricos)."}, {"num": 46, "source": "C15-q21", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "As cidades de Cuiabá (MT) e Salvador (BA) encontram-se em latitudes tropicais muito próximas (ambas em torno de 12° a 15° S). Apesar disso, apresentam regimes térmicos flagrantemente divergentes: Cuiabá registra grandes amplitudes térmicas diárias e anuais (com picos de calor de 40°C e quedas abruptas de temperatura no inverno), enquanto Salvador possui temperaturas estáveis o ano inteiro com baixa amplitude térmica. Essa discrepância climática decorre da ação direta dos seguintes fatores climáticos:", "options": {"A": "continentalidade em Cuiabá (interior distante do mar) e maritimidade em Salvador (costa oceânica regulada pelo alto calor específico da água).", "B": "altitude polar de Cuiabá que está a três mil metros de altitude e nível do mar em Salvador.", "C": "presença de geleiras ativas em Salvador que resfriam a atmosfera constantemente.", "D": "ausência de radiação solar em Cuiabá durante metade de todos os meses do ano.", "E": "atividade de vulcões submarinos que aquecem as praias de Salvador dia e noite."}, "answer": "A", "explanation": "Cuiabá situa-se no coração da massa continental sul-americana: sem a regulação térmica oceânica, o solo esquenta e esfria muito rápido (alta amplitude térmica). Salvador desfruta da maritimidade atlântica, onde a água modera o clima o ano todo."}, {"num": 47, "source": "C15-q26", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Nas cidades costeiras brasileiras, a circulação local diária de ventos é marcada pelo ciclo das brisas marítima e terrestre. Durante o dia, a brisa sopra do mar em direção à terra (brisa marítima) porque:", "options": {"A": "o continente aquece muito mais rápido que a água do mar sob a insolação solar, fazendo o ar sobre a terra subir (baixa pressão térmica local) e atrair o ar mais fresco e denso situado sobre o oceano (alta pressão relativa).", "B": "a lua cheia puxa as ondas marinhas empurrando o ar para a praia.", "C": "o fundo do mar esfria até congelar durante o meio-dia.", "D": "os navios em movimento no porto criam ventos artificiais em direção às praias.", "E": "o asfalto litorâneo repele magneticamente as massas de ar do oceano."}, "answer": "A", "explanation": "Pelo calor específico diferenciado, a terra esquenta rápido durante o dia gerando ar ascendente e baixa pressão relativa; o mar mais frio sustenta alta pressão, empurrando o ar fresco do oceano para a praia (brisa marítima)."}, {"num": 48, "source": "C16-q25", "habilidade": "EM13CHS301", "nivel": "Médio", "dificuldade": "medio", "stem": "Durante a ocorrência do fenômeno El Niño, observa-se o enfraquecimento ou até inversão parcial dos ventos alísios no Pacífico tropical. Essa alteração atmosférica desencadeia como resposta oceânica direta:", "options": {"A": "o fortalecimento incomum da ressurgência pesqueira na costa do Peru e Equador.", "B": "a formação de geleiras sobre as águas rasas do golfo de Guayaquil.", "C": "o rebaixamento da temperatura da água superficial em mais de 10 graus em todo o arquipélago havaiano.", "D": "a supressão da evaporação marinha ao longo de todo o equador planetário.", "E": "o deslocamento da piscina de águas quentes em direção ao centro e leste do Pacífico, aprofundando a termoclina na costa sul-americana."}, "answer": "E", "explanation": "Com o enfraquecimento dos ventos alísios, a piscina de águas quentes que estava represada no oeste do Pacífico propaga-se rumo à América do Sul, aprofundando a termoclina no leste do Pacífico e bloqueando a ressurgência de águas frias da Corrente de Humboldt."}, {"num": 49, "source": "C16-q34", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "A chamada &#x27;Zona de Convergência do Atlântico Sul&#x27; (ZCAS) é identificada nos mapas de satélite meteorológico como uma faixa alongada de nebulosidade e instabilidade que se estende:", "options": {"A": "da Patagônia argentina em direção ao Cabo da Boa Esperança na África do Sul.", "B": "do Polo Sul geográfico em linha reta até o arquipélago de Fernando de Noronha.", "C": "do litoral de Pernambuco até a costa mediterrânea europeia.", "D": "do sul da Amazônia, passando pelo Centro-Oeste e Sudeste, em direção ao oceano Atlântico subtropical.", "E": "exclusivamente ao longo da calha do rio São Francisco entre Minas Gerais e Alagoas."}, "answer": "D", "explanation": "A ZCAS é uma banda persistente de nebulosidade com orientação noroeste-sudeste que conecta a Amazônia ao oceano Atlântico Sul, atravessando o Centro-Oeste e o Sudeste, canalizando umidade por vários dias e provocando chuvas contínuas e volumosas."}, {"num": 50, "source": "C17-q21", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "Ao comparar os climatogramas de Manaus (AM) e Cuiabá (MT), observa-se que ambas as capitais possuem temperaturas médias anuais elevadas (acima de 25 graus Celsius). Contudo, a diferença decisiva na dinâmica atmosférica que distingue esses dois domínios climáticos reside:", "options": {"A": "no regime pluviométrico: Manaus exibe chuvas abundantes praticamente o ano todo sem estação seca rigorosa, enquanto Cuiabá apresenta um déficit pluviométrico severo e prolongado no inverno.", "B": "na amplitude térmica: Cuiabá tem amplitude nula e Manaus apresenta inverno glacial com nevascas frequentes.", "C": "na pressão atmosférica: Manaus situa-se em uma depressão de alta altitude com ar rarefeito sem vapor.", "D": "na radiação solar: Cuiabá não recebe radiação direta em virtude da barreira dos Andes.", "E": "na presença de correntes marítimas: Manaus sofre resfriamento pela Corrente de Humboldt no rio Negro."}, "answer": "A", "explanation": "Manaus é o arquétipo do clima equatorial: chuvas volumosas (&gt; 2.200 mm/ano) bem distribuídas e calor constante o ano todo. Cuiabá representa o clima tropical típico: o verão é muito úmido (mEc e ZCAS), mas o inverno é marcadamente seco, com vários meses de estiagem severa sob a mTc."}]}, {"index": 6, "slug": "fitogeografia", "title": "Fitogeografia", "icon": "🌿", "description": "Domínios morfoclimáticos (Aziz Ab'Sáber), formações vegetais brasileiras, adaptações xerófilas, ciclagem de nutrientes e ecótonos.", "questions": [{"num": 51, "source": "C20-q01", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A teoria dos Domínios Morfoclimáticos, desenvolvida pelo geógrafo brasileiro Aziz Nacib Ab&#x27;Sáber, diferencia-se da simples classificação de biomas porque busca analisar a paisagem geográfica a partir da integração indissociável entre cinco elementos da natureza:", "options": {"A": "relevo, clima, hidrografia, solos e vegetação.", "B": "densidade demográfica, indústrias, rodovias, ferrovias e portos.", "C": "comércio exterior, inflação, PIB per capita, bolsa de valores e consumo.", "D": "órbita lunar, campos magnéticos, vulcões ativos, glaciações e marés.", "E": "idiomas falados, religiões professadas, partidos políticos e constituições."}, "answer": "A", "explanation": "Aziz Ab&#x27;Sáber definiu domínio morfoclimático como uma grande área de escala subcontinental onde há uma feição de relevo dominante modelada por um tipo de clima, associada a uma rede hidrográfica típica, coberturas pedológicas específicas e biomas vegetais característicos."}, {"num": 52, "source": "C20-q05", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A espécie vegetal símbolo e dominante do dossel florestal do Domínio das Araucárias nos planaltos da Região Sul do Brasil é a:", "options": {"A": "Hevea brasiliensis (seringueira).", "B": "Attalea speciosa (babaçu).", "C": "Copernicia prunifera (carnaúba).", "D": "Rhizophora mangle (mangue-vermelho).", "E": "Araucaria angustifolia (pinheiro-do-paraná)."}, "answer": "E", "explanation": "O Domínio das Araucárias caracteriza-se pela Floresta Ombrófila Mista dos planaltos subtropicais, onde a conífera nativa <em>Araucaria angustifolia<\/em> (pinheiro-do-paraná) forma o estrato arbóreo superior dominante."}, {"num": 53, "source": "C20-q06", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "O Domínio das Pradarias (também conhecido como Pampas ou Campos Sulinos), localizado no extremo meridional do Brasil (Rio Grande do Sul), exibe uma paisagem geomorfológica típica formada por:", "options": {"A": "coxilhas (colinas suaves e onduladas) recobertas por vegetação campestre herbácea contínua.", "B": "escarpas abruptas e cânions de basalto com florestas equatoriais densas.", "C": "chapadas com paredões verticais e platôs sem nenhuma vegetação rasteira.", "D": "montanhas de pico agulhado com geleiras perenes ao nível do mar.", "E": "manguezais salinos inundados duas vezes por dia pela maré de sizígia."}, "answer": "A", "explanation": "O relevo das pradarias gaúchas é dominado por coxilhas: suaves colinas onduladas com solos em declive suave, revestidas originalmente por um tapete contínuo de gramíneas e ervas campestres propícias à pecuária extensiva."}, {"num": 54, "source": "C20-q08", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "A estratificação vertical da vegetação na Floresta Amazônica divide as matas em três grandes formações conforme a sua relação com os regimes de cheia dos rios. A formação florestal perenemente inundada ao longo de todo o ano nas margens dos rios e igarapés é a:", "options": {"A": "Mata de Terra Firme.", "B": "Mata de Várzea estacional.", "C": "Mata de Igapó.", "D": "Mata das Araucárias.", "E": "Mata dos Cocais."}, "answer": "C", "explanation": "A Mata de Igapó ocupa os terrenos mais baixos e deprimidos ao longo dos canais fluviais da Amazônia, permanecendo submersa de forma contínua durante todo o ano, abrigando espécies adaptadas à anóxia radicular como a vitória-régia."}, {"num": 55, "source": "C20-q11", "habilidade": "EM13CHS206", "nivel": "Fácil", "dificuldade": "facil", "stem": "Entre os seis grandes domínios morfoclimáticos, as &#x27;faixas de transição&#x27; (ecótonos) representam áreas intermediárias onde os elementos da natureza se misturam em mosaicos complexos. A grande faixa de transição situada entre a Floresta Amazônica e a Caatinga semiárida, abrangendo o Maranhão e o Piauí, é conhecida como:", "options": {"A": "Mata dos Cocais.", "B": "Pantanal Mato-Grossense.", "C": "Agreste Nordestino.", "D": "Campos de Cima da Serra.", "E": "Chaco Ocidental."}, "answer": "A", "explanation": "A Mata dos Cocais é uma das mais importantes faixas de transição do Brasil, localizada no Meio-Norte (Maranhão, Piauí e norte do Tocantins). Funciona como ecótono entre o domínio equatorial amazônico a oeste e a caatinga semiárida a leste, rica em palmeirais de babaçu e carnaúba."}, {"num": 56, "source": "C20-q26", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "A Mata Atlântica, cobertura vegetal original predominante no Domínio dos Mares de Morros, é classificada pela ecologia global como um dos &#x27;Hotspots&#x27; prioritários de conservação do planeta. Essa denominação internacional exige a ocorrência concomitante de dois critérios fundamentais:", "options": {"A": "elevadíssimo endemismo de espécies vegetais e animais (espécies exclusivas que não existem em nenhum outro lugar) e perda de pelo menos 70% de sua cobertura vegetal original por degradação antrópica.", "B": "ausência total de presença humana e temperaturas constantes abaixo de zero grau.", "C": "cobertura de mais de 90% de floresta virgem primária intocada sem ameaças ecológicas.", "D": "presença exclusiva de desertos arenosos desprovidos de recursos hídricos.", "E": "abundância de jazidas de urânio e petróleo prontas para mineração a céu aberto."}, "answer": "A", "explanation": "O conceito de &#x27;Hotspot de Biodiversidade&#x27; (criado por Norman Myers) aplica-se a regiões de altíssima riqueza biológica e endemismo excepcional que já perderam mais de 70% de sua área nativa original. No Brasil, tanto a Mata Atlântica quanto o Cerrado são formalmente reconhecidos como Hotspots globais."}, {"num": 57, "source": "C20-q27", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "No Domínio da Caatinga, a vegetação xerófila apresenta adaptações fisiológicas e anatômicas notáveis para resistir aos longos períodos de seca. Entre as plantas típicas que armazenam água em seus tecidos carnosos (parênquima aquífero) para atravessar a estiagem, destacam-se espécies de cactáceas como o:", "options": {"A": "pinheiro-do-paraná e a imbuia.", "B": "mandacaru, o xique-xique e a coroa-de-frade.", "C": "babaçu e a castanheira-do-brasil.", "D": "mangue-preto e a vitória-régia.", "E": "capim-dourado e o buriti."}, "answer": "B", "explanation": "As cactáceas do semiárido (<em>Cereus jamacaru<\/em> - mandacaru, <em>Pilosocereus gounellei<\/em> - xique-xique, <em>Melocactus<\/em> - coroa-de-frade) são xerófitas suculentas com espinhos no lugar de folhas (para suprimir a transpiração e defender a reserva hídrica) e caules verdes fotossintetizantes que acumulam água e mucilagem."}, {"num": 58, "source": "C20-q29", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "O Domínio Amazônico é caracterizado por solos que, na sua imensa maioria, são classificados pela ciência pedológica como quimicamente pobres e ácidos (latossolos e podzólicos lixiviados). O paradoxo entre a pobreza mineral dos solos e a exuberância monumental da floresta equatorial é explicado por:", "options": {"A": "adubação química aérea promovida pelo tráfego constante de aeronaves comerciais.", "B": "emissão de cinzas vulcânicas provenientes da bacia do Pacífico andino.", "C": "irrigação por tubulações subterrâneas que bombeiam água doce do pré-sal.", "D": "um ciclo biogeoquímico fechado e autossustentável de nutrientes, no qual a própria floresta nutre a si mesma através da rápida decomposição de folhas, galhos e matéria orgânica da serapilheira mediada por fungos e bactérias e absorvida por raízes superficiais com micorrizas.", "E": "armazenamento de nutrientes fósseis intactos sob camadas de permafrost profundo."}, "answer": "D", "explanation": "A floresta amazônica não vive do solo, mas sobre o solo: o manto florestal cicla nutrientes a velocidades impressionantes. A constante serapilheira que cai é decomposta pela alta umidade e calor por micorrizas (fungos associados a raízes rasas), que absorvem os minerais imediatamente antes que a chuva os lixivie para os rios."}, {"num": 59, "source": "C20-q31", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "A formação vegetal de restinga e os manguezais, embora situados espacialmente no litoral do Domínio dos Mares de Morros, não constituem a tipologia clímax do domínio, sendo classificados biogeograficamente por Aziz Ab&#x27;Sáber como:", "options": {"A": "sistemas azonais (ecossistemas edáficos litorâneos controlados primariamente pela salinidade, substrato arenoso e marés, e não pelo macroclima regional).", "B": "florestas equatoriais de terra firme transportadas por terremotos submarinos.", "C": "desertos térmicos com vegetação calcificada morta.", "D": "biomas glaciais de alta latitude adaptados a geleiras marinhas.", "E": "plantações agrícolas exóticas introduzidas pela coroa portuguesa."}, "answer": "A", "explanation": "Manguezais e restingas são ecossistemas azonais: sua presença não decorre diretamente do macroclima regional, mas de condições de substrato específicas (solos salinos e lodosos inundados por marés no mangue; cordões arenosos holocênicos instáveis na restinga)."}, {"num": 60, "source": "C20-q32", "habilidade": "EM13CHS206", "nivel": "Médio", "dificuldade": "medio", "stem": "No Domínio do Cerrado, a fisionomia da vegetação varia de formações estritamente campestres até formações quase florestais fechadas. A fisionomia caracterizada por árvores densas, copa contínua e dossel relativamente fechado com espécies arbóreas do cerrado sobre solos mais férteis é denominada:", "options": {"A": "Campo Limpo.", "B": "Cerradão.", "C": "Campo Sujo.", "D": "Vereda hidromórfica.", "E": "Caatinga arbórea."}, "answer": "B", "explanation": "O Cerrado exibe um gradiente fisionômico contínuo: Campo Limpo (apenas gramíneas) → Campo Sujo (arbustos dispersos) → Cerrado Típico (árvores tortuosas espaçadas) → Cerradão (formação florestal com copas fechadas atingindo 10 a 15 metros de altura)."}]}, {"index": 7, "slug": "fontes-de-energia", "title": "Fontes de Energia", "icon": "⚡", "description": "Matriz energética e elétrica, combustíveis fósseis, hidrelétricas, solar, eólica, biomassa e hidrogênio verde.", "questions": [{"num": 61, "source": "C26-q01", "habilidade": "EM13CHS202", "nivel": "Fácil", "dificuldade": "facil", "stem": "No debate sobre políticas de desenvolvimento e transição ecológica, é comum a utilização dos conceitos de matriz energética e matriz elétrica. Qual é a distinção conceitual exata entre essas duas categorias?", "options": {"A": "A matriz energética compreende a totalidade das fontes de energia primária utilizadas para transportes, calor industrial, cocção e eletricidade, enquanto a matriz elétrica abrange apenas a fração destinada à geração de eletricidade.", "B": "A matriz elétrica refere-se exclusivamente a fontes fósseis de alta potência, ao passo que a matriz energética reúne apenas tecnologias limpas baseadas em recursos renováveis locais.", "C": "A matriz energética calcula o montante de eletricidade exportado por um país vizinho, enquanto a matriz elétrica afere unicamente as perdas técnicas em transformadores residenciais.", "D": "A matriz energética mede o consumo residencial de carvão e lenha, ao passo que a matriz elétrica considera apenas os combustíveis líquidos utilizados na aviação civil e naval.", "E": "Ambas as expressões são sinônimos perfeitos na contabilidade econômica, indicando o mesmo volume de quilowatts-hora gerado no parque fabril nacional."}, "answer": "A", "explanation": "A matriz energética geral representa todo o fluxo de energia primária consumido por uma sociedade em todas as suas atividades (transportes, aquecimento industrial, fornos e eletricidade), enquanto a matriz elétrica corresponde exclusivamente às fontes empregadas na produção de energia elétrica."}, {"num": 62, "source": "C26-q02", "habilidade": "EM13CHS202", "nivel": "Fácil", "dificuldade": "facil", "stem": "De acordo com os relatórios consolidados da Agência Internacional de Energia (IEA), qual é a configuração estrutural predominante da matriz energética mundial contemporânea?", "options": {"A": "O predomínio total de fontes renováveis não convencionais, que respondem por mais de 70% de todo o consumo energético primário no globo.", "B": "O domínio esmagador dos combustíveis fósseis, no qual petróleo, carvão mineral e gás natural concentram juntos entre 80% e 82% da energia primária mundial.", "C": "A liderança incontestável da energia nuclear nos países em desenvolvimento, suplantando os derivados de hidrocarbonetos líquidos e gasosos.", "D": "A equivalência paritária absoluta entre biomassa florestal sustentável, energia solar fotovoltaica e carvão vegetal em todos os continentes habitados.", "E": "A exclusão quase total do carvão mineral, que deixou de ser queimado em usinas industriais e termoelétricas após a Conferência de Kyoto em 1997."}, "answer": "B", "explanation": "A matriz energética global continua fortemente dependente de combustíveis fósseis: o petróleo (cerca de 31%), o carvão mineral (cerca de 27%) e o gás natural (cerca de 23%) somam mais de 80% do suprimento mundial de energia primária."}, {"num": 63, "source": "C26-q04", "habilidade": "EM13CHS301", "nivel": "Fácil", "dificuldade": "facil", "stem": "Ao examinar especificamente a matriz elétrica do Brasil, constata-se uma característica singular no contexto internacional. Qual afirmativa expressa essa particularidade?", "options": {"A": "A queima de linhito e turfa é responsável por fornecer a base ininterrupta de 95% de todo o consumo fabril dos estados do Sul.", "B": "Apenas 20% dos domicílios brasileiros recebem energia de hidrelétricas, sendo o restante atendido por geradores a querosene.", "C": "O parque elétrico nacional é estruturado em reatores nucleares de água pesada instalados no interior do semiárido nordestino.", "D": "A matriz elétrica nacional ostenta índices históricos de renovabilidade situados entre 80% e 88%, puxada por centrais hídricas, eólicas, solares e biomassa.", "E": "O país importa mais de 85% de toda a corrente elétrica utilizada em suas metrópoles diretamente de usinas solares da costa africana."}, "answer": "D", "explanation": "A matriz elétrica brasileira apresenta um dos perfis mais renováveis do planeta, com 80% a 88% de sua geração limpa, apoiada fortemente na hidreletricidade, complementada pelo avanço acelerado da biomassa, eólica e solar."}, {"num": 64, "source": "C26-q13", "habilidade": "EM13CHS202", "nivel": "Fácil", "dificuldade": "facil", "stem": "Qual fator da circulação atmosférica regional explica o expressivo crescimento da geração eólica no Nordeste brasileiro, especialmente nos estados do Rio Grande do Norte, Bahia, Ceará e Piauí?", "options": {"A": "A ocorrência frequente de frentes polares atlânticas congeladas que geram ventos catabáticos de tempestade diária.", "B": "A formação de furacões tropicais recorrentes no litoral equatorial que impulsionam pás de alta rotação sem controle.", "C": "A presença constante dos ventos alísios, caracterizados por alta velocidade média, sentido estável e ausência de turbulência excessiva.", "D": "O domínio permanente de calmarias equatoriais estagnadas que concentram ar denso e pesado nas depressões litorâneas.", "E": "O choque frontal entre massas de ar equatoriais e vendavais vindos da Antártica na foz do rio Jaguaribe."}, "answer": "C", "explanation": "O Nordeste brasileiro conta com os ventos alísios de sudeste e nordeste, originários dos centros de alta pressão subtropicais e convergentes para a ZCIT. São ventos fortes, unidirecionais e com baixo nível de turbulência, proporcionando fatores de capacidade superiores a 50%."}, {"num": 65, "source": "C26-q17", "habilidade": "EM13CHS202", "nivel": "Fácil", "dificuldade": "facil", "stem": "O setor sucroenergético do Brasil destaca-se pela produção de combustíveis e eletricidade a partir da cana-de-açúcar. Como ocorre a geração termelétrica nas usinas sucroalcooleiras?", "options": {"A": "Pela queima de gás de xisto importado que é injetado sob pressão nas raízes subterrâneas dos canaviais.", "B": "Pela combustão do bagaço e da palha da cana em caldeiras de alta pressão para cogeração de vapor e eletricidade durante a safra.", "C": "Pelo esmagamento mecânico de pedras calcárias misturadas ao melaço de cana em moinhos de tração exclusivamente animal.", "D": "Pela fermentação bacteriana lenta de cana-de-açúcar crua no interior de barris vedados de carvalho francês.", "E": "Pela destilação de derivados pesados de petróleo nos alambiques artesanais de cachaça do interior paulista."}, "answer": "B", "explanation": "A cogeração a biomassa canavieira reaproveita o bagaço e a palha da cana gerados na moagem: queimados em caldeiras industriais eficientes, eles produzem vapor para movimentar turbogeradores, suprindo a usina e exportando excedentes para a rede."}, {"num": 66, "source": "C26-q21", "habilidade": "EM13CHS306", "nivel": "Médio", "dificuldade": "medio", "stem": "A implantação de grandes usinas hidrelétricas em biomas florestais tropicais, como na Bacia Amazônica, contraria a visão simplista de que a hidreletricidade é uma fonte com emissões estritamente nulas de gases de efeito estufa. Qual fenômeno biogeoquímico fundamenta essa constatação científica?", "options": {"A": "A inundação de florestas densas sem a supressão prévia da vegetação provoca a decomposição anaeróbica da biomassa submersa, convertendo lagos artificiais em emissores contínuos de metano (CH<sub>4<\/sub>).", "B": "A movimentação das pás das turbinas induz a fusão nuclear fria de moléculas de oxigênio dissolvidas no leito rochoso das quedas d&#x27;água fluviais.", "C": "O atrito da lâmina d&#x27;água com as comportas de concreto armado libera grandes quantidades de dióxido de enxofre gasoso na baixa troposfera.", "D": "As raízes das árvores submersas transpiram vapor de mercúrio puro que condensa na forma de nevoeiros corrosivos sobre as cidades ribeirinhas.", "E": "A pressão da coluna de água sobre a calha fluvial destrói as placas tectônicas continentais, emitindo plumas contínuas de magma basáltico vulcânico."}, "answer": "A", "explanation": "Quando grandes extensões de floresta tropical são afogadas pelos reservatórios sem desmatamento e remoção prévia da madeira, bactérias anaeróbicas decompõem a matéria orgânica no fundo anóxico do lago, produzindo gás metano (CH4), cujo potencial de aquecimento global é expressivo."}, {"num": 67, "source": "C26-q24", "habilidade": "EM13CHS202", "nivel": "Médio", "dificuldade": "medio", "stem": "No planejamento da operação elétrica, a rápida penetração de fontes solares fotovoltaicas gerou o desafio conhecido internacionalmente como &#x27;curva do pato&#x27; (duck curve). Em que consiste esse fenômeno e qual o seu impacto sobre o sistema elétrico?", "options": {"A": "Trata-se da atração magnética involuntária exercida pelos painéis solares sobre bandos de patos migratórios nas lagoas litorâneas.", "B": "Refere-se ao formato sinuoso das linhas de transmissão que contornam áreas alagadas no Pantanal durante as cheias de verão.", "C": "Diz respeito à queda no rendimento dos módulos fotovoltaicos causada pela deposição de excrementos de aves aquáticas nas placas.", "D": "Consiste na queda da demanda líquida do sistema ao meio-dia solar, seguida por uma rampa íngreme de aumento de consumo e perda de geração solar ao entardecer, exigindo rápido acionamento de fontes flexíveis.", "E": "Representa a rotação circular das turbinas hidrelétricas para imitar o nado de aves aquáticas durante tempestades de granizo."}, "answer": "D", "explanation": "A &#x27;curva do pato&#x27; ocorre porque a alta geração solar fotovoltaica durante as horas de sol derruba a demanda suprida pela rede básica; quando o sol se põe (final da tarde), a geração solar despenca justamente no momento em que as famílias ligam aparelhos domésticos e a iluminação, gerando uma rampa abrupta de carga que exige fontes despacháveis rápidas."}, {"num": 68, "source": "C26-q25", "habilidade": "EM13CHS301", "nivel": "Médio", "dificuldade": "medio", "stem": "No contexto da mobilidade urbana e das metas de descarbonização do transporte individual, qual é o papel desempenhado pelo etanol de cana-de-açúcar (hidratado e anidro) na realidade brasileira?", "options": {"A": "Atua como combustível exclusivo de aviões supersônicos comerciais em substituição ao querosene de aviação fóssil.", "B": "Foi banido das bombas de abastecimento em função de sua incompatibilidade química com motores a combustão interna.", "C": "Exige a importação contínua de carvão vegetal da África Ocidental para manter sua octanagem estável durante o refino.", "D": "É misturado compulsoriamente ao óleo diesel de locomotivas pesadas na proporção de 90% para evitar a fuligem férrea.", "E": "Substitui derivados de petróleo como combustível puro na frota flex e atua como aditivo renovável misturado compulsoriamente à gasolina comercial, reduzindo emissões de gases poluentes."}, "answer": "E", "explanation": "O etanol brasileiro atua em duas frentes fundamentais: como etanol hidratado em veículos flex-fuel (substituindo a gasolina) e como etanol anidro adicionado à gasolina em teores de 20% a 27%, melhorando a octanagem sem necessidade de chumbo tetraetila e cortando emissões líquidas de CO2."}, {"num": 69, "source": "C26-q26", "habilidade": "EM13CHS202", "nivel": "Médio", "dificuldade": "medio", "stem": "Durante a severa crise hidroclimática brasileira de 2020-2021, a ANEEL e o ONS determinaram o acionamento em massa de termelétricas fósseis e criaram a &#x27;Bandeira Escassez Hídrica&#x27;. Qual foi a repercussão econômica e social direta dessa medida emergencial?", "options": {"A": "O encarecimento acentuado das faturas de energia elétrica suportadas pelas famílias e indústrias, pressionando a inflação geral dos preços de bens de consumo.", "B": "A concessão de descontos compulsórios de até 80% no valor do consumo residencial de todas as capitais do Nordeste.", "C": "A extinção definitiva de todas as cobranças de tarifas de uso dos sistemas de transmissão e distribuição no país.", "D": "A valorização cambial do real frente ao dólar devido à suspensão integral das importações de gás natural liquefeito.", "E": "O fechamento obrigatório de todas as agências bancárias e repartições públicas durante o período diurno comercial."}, "answer": "A", "explanation": "O custo de geração térmica a fósseis (óleo diesel, carvão e GNL importado) é substancialmente maior que o custo da hidreletricidade amortizada. Para repassar esses custos ao consumidor, criaram-se bandeiras tarifárias elevadas, sobretaxando a conta de luz e pressionando o custo de vida e os índices de inflação."}, {"num": 70, "source": "C27-q30", "habilidade": "EM13CHS204", "nivel": "Médio", "dificuldade": "medio", "stem": "No debate sobre a transição energética, adotou-se uma convenção cromática para classificar o hidrogênio de acordo com a fonte primária e a pegada de carbono de sua produção. Como se diferenciam o Hidrogênio Cinza, o Hidrogênio Azul e o Hidrogênio Verde?", "options": {"A": "Cinza: gerado por fusão nuclear; Azul: captado nas ondas do mar; Verde: extraído da clorofila de algas marinhas.", "B": "Cinza: obtido de lenha nativa; Azul: gerado no gelo antártico; Verde: captado em baterias automotivas de chumbo.", "C": "Cinza: produzido por bactérias anaeróbicas; Azul: sintetizado no espaço sideral; Verde: gerado em usinas eólicas terrestres.", "D": "Cinza: extraído de areias monazíticas; Azul: obtido do refino de gasolina; Verde: capturado em painéis de silício amorfo.", "E": "Cinza: produzido a partir de combustíveis fósseis (gás natural) com emissão livre de CO<sub>2<\/sub>; Azul: produzido de fósseis com captura e armazenamento geológico de carbono (CCUS); Verde: produzido por eletrólise da água com eletricidade 100% renovável."}, "answer": "E", "explanation": "A nomenclatura internacional estabelece: Hidrogênio Cinza (reforma a vapor do metano sem captura de CO2), Hidrogênio Azul (reforma a vapor com captura e sequestro de carbono - CCUS) e Hidrogênio Verde (eletrólise da água acionada por fontes solares ou eólicas)."}]}]</script>
+  <script>
+    (() => {
+      const STORAGE_KEY = 'educamob_geo1em_v1';
+      const THEME_KEY = 'educamob_theme_v1';
+
+      const TOPICS = JSON.parse(document.getElementById('geo-data').textContent);
+      const ALL_QUESTIONS = TOPICS.flatMap(t => t.questions.map(q => ({ ...q, topicSlug: t.slug, topicTitle: t.title })));
+
+      const state = {
+        answers: {},          // { [num]: 'A'|'B'|'C'|'D'|'E' }
+        mode: 'pratica',        // 'pratica' | 'simulado'
+        simuladoGraded: false,
+        topicFilter: 'todos',
+        diffFilter: 'todos',
+        statusFilter: 'todos',
+        openExplanations: {},
+      };
+
+      // Load persisted progress
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+        if (saved && typeof saved === 'object') {
+          if (saved.answers) state.answers = saved.answers;
+          if (saved.mode) state.mode = saved.mode;
+          if (typeof saved.simuladoGraded === 'boolean') state.simuladoGraded = saved.simuladoGraded;
+        }
+      } catch (_) {}
+
+      // Theme init
+      const savedTheme = localStorage.getItem(THEME_KEY) || 'light';
+      if (savedTheme === 'dark') {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify({
+            answers: state.answers,
+            mode: state.mode,
+            simuladoGraded: state.simuladoGraded,
+          }));
+        } catch (_) {}
+      }
+
+      function isRevealed(qNum) {
+        if (!state.answers[qNum]) return false;
+        return state.mode === 'pratica' || state.simuladoGraded;
+      }
+
+      function updateThemeButton() {
+        const dark = document.documentElement.getAttribute('data-theme') === 'dark';
+        document.getElementById('btn-theme').textContent = dark ? '☀️ Claro' : '🌙 Escuro';
+      }
+
+      function renderTopicPills() {
+        const wrap = document.getElementById('topic-pills');
+        const totalAnswered = Object.keys(state.answers).length;
+        let html = `
+          <button type="button" class="topic-pill ${state.topicFilter === 'todos' ? 'active' : ''}" data-topic="todos">
+            <span class="topic-pill-left"><span>🌐</span><span class="topic-pill-title">Todos os 7 Assuntos</span></span>
+            <span class="topic-pill-count">${totalAnswered}/70</span>
+          </button>
+        `;
+        for (const t of TOPICS) {
+          const answered = t.questions.filter(q => state.answers[q.num]).length;
+          html += `
+            <button type="button" class="topic-pill ${state.topicFilter === t.slug ? 'active' : ''}" data-topic="${t.slug}">
+              <span class="topic-pill-left"><span>${t.icon}</span><span class="topic-pill-title">${t.title}</span></span>
+              <span class="topic-pill-count">${answered}/10</span>
+            </button>
+          `;
+        }
+        wrap.innerHTML = html;
+      }
+
+      function matchesFilters(q) {
+        if (state.diffFilter !== 'todos' && q.dificuldade !== state.diffFilter) return false;
+        const chosen = state.answers[q.num];
+        const revealed = isRevealed(q.num);
+        if (state.statusFilter === 'pendentes' && chosen) return false;
+        if (state.statusFilter === 'acertos' && !(revealed && chosen === q.answer)) return false;
+        if (state.statusFilter === 'erros' && !(revealed && chosen !== q.answer)) return false;
+        return true;
+      }
+
+      function renderQuestions() {
+        const root = document.getElementById('questions-root');
+        const visibleTopics = state.topicFilter === 'todos'
+          ? TOPICS
+          : TOPICS.filter(t => t.slug === state.topicFilter);
+
+        let visibleCount = 0;
+        let out = '';
+
+        for (const t of visibleTopics) {
+          const qs = t.questions.filter(matchesFilters);
+          if (qs.length === 0) continue;
+          visibleCount += qs.length;
+
+          const tAnswered = t.questions.filter(q => isRevealed(q.num)).length;
+          const tCorrect = t.questions.filter(q => isRevealed(q.num) && state.answers[q.num] === q.answer).length;
+          const scoreTxt = tAnswered > 0 ? `Acertos: ${tCorrect}/${tAnswered}` : '5 fáceis · 5 médios';
+
+          out += `
+            <section class="topic-section" id="topic-${t.slug}">
+              <div class="topic-header">
+                <div>
+                  <h2><span>${t.icon}</span> ${t.index}. ${t.title}</h2>
+                  <p>${t.description}</p>
+                </div>
+                <div class="topic-score-badge">${scoreTxt}</div>
+              </div>
+          `;
+
+          for (const q of qs) {
+            const chosen = state.answers[q.num];
+            const revealed = isRevealed(q.num);
+            const isCorrect = revealed && chosen === q.answer;
+            const isWrong = revealed && chosen !== q.answer;
+            const cardState = isCorrect ? 'state-correct' : (isWrong ? 'state-wrong' : '');
+            const expOpen = revealed || !!state.openExplanations[q.num];
+
+            let optsHtml = '';
+            for (const letter of ['A', 'B', 'C', 'D', 'E']) {
+              let cls = 'opt-btn';
+              if (revealed) {
+                if (letter === q.answer) cls += ' is-correct';
+                else if (letter === chosen) cls += ' is-wrong';
+              } else if (letter === chosen) {
+                cls += ' selected';
+              }
+              const disabled = (state.mode === 'pratica' && !!chosen) || (state.mode === 'simulado' && state.simuladoGraded);
+              optsHtml += `
+                <button type="button" class="${cls}" data-q="${q.num}" data-opt="${letter}" ${disabled ? 'disabled' : ''} aria-pressed="${chosen === letter ? 'true' : 'false'}">
+                  <span class="opt-letter">${letter}</span>
+                  <span>${q.options[letter]}</span>
+                </button>
+              `;
+            }
+
+            let statusHtml = '';
+            if (isCorrect) {
+              statusHtml = `<span class="status-msg ok">✓ Resposta correta! Gabarito: ${q.answer}</span>`;
+            } else if (isWrong) {
+              statusHtml = `<span class="status-msg err">✕ Você marcou ${chosen}. Gabarito oficial: ${q.answer}</span>`;
+            } else if (chosen && state.mode === 'simulado') {
+              statusHtml = `<span class="status-msg" style="color:var(--primary);">● Alternativa ${chosen} marcada (aguardando correção)</span>`;
+            } else {
+              statusHtml = `<span style="font-size:0.8rem;color:var(--text-muted);">Selecione uma alternativa</span>`;
+            }
+
+            const showExpToggle = state.mode === 'pratica' || state.simuladoGraded;
+
+            out += `
+              <article class="q-card ${cardState}" data-card="${q.num}">
+                <div class="q-meta">
+                  <div class="q-meta-left">
+                    <span class="q-num">Questão ${String(q.num).padStart(2, '0')}</span>
+                    <span class="diff-tag diff-${q.dificuldade}">${q.nivel}</span>
+                    <span class="bncc-tag">BNCC ${q.habilidade}</span>
+                  </div>
+                  <span class="bncc-tag" title="Código no acervo Mob.me">Acervo ${q.source}</span>
+                </div>
+                <div class="q-stem">${q.stem}</div>
+                <div class="options-list" role="radiogroup" aria-label="Alternativas da Questão ${q.num}">
+                  ${optsHtml}
+                </div>
+                <div class="q-footer">
+                  <div>${statusHtml}</div>
+                  ${showExpToggle ? `<button type="button" class="toggle-exp-btn" data-toggle-exp="${q.num}">${expOpen ? 'Ocultar resolução' : 'Ver gabarito e resolução'}</button>` : ''}
+                </div>
+                <div class="exp-box ${expOpen ? 'open' : ''}" id="exp-${q.num}">
+                  <div class="exp-title">Resolução Comentada · Gabarito ${q.answer}</div>
+                  <div>${q.explanation}</div>
+                </div>
+              </article>
+            `;
+          }
+          out += `</section>`;
+        }
+
+        if (visibleCount === 0) {
+          out = `
+            <div class="empty-box">
+              <p style="font-weight:700;font-size:1rem;margin-bottom:0.5rem;">Nenhuma questão encontrada para os filtros selecionados.</p>
+              <p style="font-size:0.88rem;">Tente limpar o filtro de status ou selecionar outro nível de dificuldade.</p>
+            </div>
+          `;
+        }
+
+        root.innerHTML = out;
+        document.getElementById('visible-counter').textContent = `Exibindo ${visibleCount} de 70 questões`;
+      }
+
+      function renderStatsAndSummary() {
+        const answeredCount = Object.keys(state.answers).length;
+        const gradedQs = ALL_QUESTIONS.filter(q => isRevealed(q.num));
+        const correctQs = gradedQs.filter(q => state.answers[q.num] === q.answer);
+        const easyCorrect = correctQs.filter(q => q.dificuldade === 'facil').length;
+        const medCorrect = correctQs.filter(q => q.dificuldade === 'medio').length;
+
+        const accuracy = gradedQs.length > 0 ? Math.round((correctQs.length / gradedQs.length) * 100) : 0;
+
+        document.getElementById('stat-answered').textContent = `${answeredCount}/70`;
+        document.getElementById('stat-accuracy').textContent = `${accuracy}%`;
+        document.getElementById('progress-fill').style.width = `${(answeredCount / 70) * 100}%`;
+
+        document.getElementById('kpi-done').textContent = `${answeredCount}/70`;
+        document.getElementById('kpi-correct').textContent = `${correctQs.length}`;
+        document.getElementById('kpi-easy').textContent = `${easyCorrect}/35`;
+        document.getElementById('kpi-med').textContent = `${medCorrect}/35`;
+
+        const bd = document.getElementById('breakdown-list');
+        bd.innerHTML = TOPICS.map(t => {
+          const tGraded = t.questions.filter(q => isRevealed(q.num));
+          const tOk = tGraded.filter(q => state.answers[q.num] === q.answer).length;
+          const pct = tGraded.length > 0 ? Math.round((tOk / 10) * 100) : 0;
+          const status = tGraded.length === 0
+            ? 'Não iniciado'
+            : `${tOk}/10 acertos (${Math.round((tOk / tGraded.length) * 100)}% das respondidas)`;
+          return `
+            <div class="bd-row">
+              <div class="bd-name">${t.icon} ${t.index}. ${t.title}</div>
+              <div class="bd-nums">${status}</div>
+              <div class="bd-bar"><div class="bd-bar-fill" style="width:${pct}%"></div></div>
+            </div>
+          `;
+        }).join('');
+
+        // Simulado banner
+        const banner = document.getElementById('simulado-banner');
+        banner.classList.toggle('visible', state.mode === 'simulado' && !state.simuladoGraded);
+      }
+
+      function renderPrintGabarito() {
+        document.getElementById('print-gabarito-grid').innerHTML = ALL_QUESTIONS
+          .map(q => `<div><strong>Q${String(q.num).padStart(2, '0')}:</strong> ${q.answer}</div>`)
+          .join('');
+      }
+
+      function syncModeUI() {
+        document.querySelectorAll('.seg-btn[data-mode]').forEach(btn => {
+          const active = btn.dataset.mode === state.mode;
+          btn.classList.toggle('active', active);
+          btn.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+      }
+
+      function renderAll() {
+        syncModeUI();
+        renderTopicPills();
+        renderQuestions();
+        renderStatsAndSummary();
+      }
+
+      // Event Delegation
+      document.getElementById('questions-root').addEventListener('click', (e) => {
+        const optBtn = e.target.closest('.opt-btn');
+        if (optBtn && !optBtn.disabled) {
+          const qNum = Number(optBtn.dataset.q);
+          const opt = optBtn.dataset.opt;
+          state.answers[qNum] = opt;
+          if (state.mode === 'pratica') {
+            state.openExplanations[qNum] = true;
+          }
+          saveState();
+          renderAll();
+          return;
+        }
+
+        const expBtn = e.target.closest('[data-toggle-exp]');
+        if (expBtn) {
+          const qNum = Number(expBtn.dataset.toggleExp);
+          const box = document.getElementById('exp-' + qNum);
+          const isOpen = box.classList.toggle('open');
+          state.openExplanations[qNum] = isOpen;
+          expBtn.textContent = isOpen ? 'Ocultar resolução' : 'Ver gabarito e resolução';
+        }
+      });
+
+      document.getElementById('topic-pills').addEventListener('click', (e) => {
+        const pill = e.target.closest('.topic-pill');
+        if (!pill) return;
+        state.topicFilter = pill.dataset.topic;
+        renderAll();
+      });
+
+      document.querySelectorAll('.chip[data-diff]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.diffFilter = btn.dataset.diff;
+          document.querySelectorAll('.chip[data-diff]').forEach(b => b.classList.toggle('active', b === btn));
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll('.chip[data-status]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.statusFilter = btn.dataset.status;
+          document.querySelectorAll('.chip[data-status]').forEach(b => b.classList.toggle('active', b === btn));
+          renderAll();
+        });
+      });
+
+      document.querySelectorAll('.seg-btn[data-mode]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.mode = btn.dataset.mode;
+          if (state.mode === 'simulado' && Object.keys(state.answers).length === 0) {
+            state.simuladoGraded = false;
+          }
+          saveState();
+          renderAll();
+        });
+      });
+
+      document.getElementById('btn-finish-simulado').addEventListener('click', () => {
+        const count = Object.keys(state.answers).length;
+        if (count === 0) {
+          alert('Marque pelo menos uma questão antes de corrigir o simulado.');
+          return;
+        }
+        state.simuladoGraded = true;
+        saveState();
+        renderAll();
+        document.getElementById('desempenho').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      document.getElementById('btn-reset').addEventListener('click', () => {
+        if (Object.keys(state.answers).length === 0) return;
+        if (!confirm('Deseja apagar todas as suas respostas e recomeçar a lista?')) return;
+        state.answers = {};
+        state.simuladoGraded = false;
+        state.openExplanations = {};
+        saveState();
+        renderAll();
+      });
+
+      document.getElementById('btn-theme').addEventListener('click', () => {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        if (isDark) {
+          document.documentElement.removeAttribute('data-theme');
+          localStorage.setItem(THEME_KEY, 'light');
+        } else {
+          document.documentElement.setAttribute('data-theme', 'dark');
+          localStorage.setItem(THEME_KEY, 'dark');
+        }
+        updateThemeButton();
+      });
+
+      document.getElementById('btn-print').addEventListener('click', () => window.print());
+
+      updateThemeButton();
+      renderPrintGabarito();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

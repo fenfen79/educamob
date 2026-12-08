@@ -198,7 +198,7 @@ e) A reta fronteiriça é tracejada e a região solução não contém a origem 
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** e
+**Gabarito:** B
 **Resolução:** No monômio $-7x^3 y^2 z$, o coeficiente numérico é $-7$ e a parte literal é formada pelo produto das variáveis com seus respectivos expoentes: $x^3 y^2 z$. O expoente implícito da variável $z$ é $1$. O grau do monômio é dado pela soma aritmética de todos os expoentes da parte literal: $3 + 2 + 1 = 6$.
 
 **Questão 2**
@@ -361,7 +361,7 @@ Os pontos de interseção são $(6, 0)$ e $(0, 4)$.
 - O coeficiente linear é $b = 6$, o que determina que o gráfico intercepta o eixo vertical das ordenadas no ponto $(0, 6)$ (pois quando $x = 0$, $y = 6$).
 
 **Questão 20**
-**Gabarito:** e
+**Gabarito:** E
 **Resolução:** A análise gráfica da inequação linear $x + y > 4$ compreende duas etapas:
 1. Natureza da fronteira: Como a desigualdade é estrita ($>$), os pontos pertencentes à reta $x + y = 4$ não compõem a solução, devendo a fronteira ser representada obrigatoriamente por uma linha tracejada.
 2. Teste de pertinência da origem $(0, 0)$: Substituindo as coordenadas na desigualdade:
@@ -569,7 +569,7 @@ e) $x \le -4$ ou $x \ge 3$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** e
+**Gabarito:** A
 **Resolução:**
 Sejam $x$ o preço do quilograma de café arábica e $y$ o preço do quilograma de café conilon. A partir das informações do enunciado, modelamos o sistema linear:
 $$
@@ -1196,7 +1196,7 @@ e) $k = 6$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** e
+**Gabarito:** E
 - **Etapa 1:** Identificação do sistema e cálculo do determinante principal. O sistema linear é dado por $\begin{cases} (k - 2)x + 3y = 6 \\ 4x + (k + 2)y = 12 \end{cases}$. O determinante da matriz de coeficientes é $D = (k - 2)(k + 2) - (3)(4) = k^2 - 4 - 12 = k^2 - 16$. Para que o sistema não seja determinado ($D = 0$), devemos ter $k^2 = 16 \implies k = 4$ ou $k = -4$.
 - **Etapa 2:** Análise de casos e classificação da indeterminação. Se $k = 4$, o sistema torna-se $\begin{cases} 2x + 3y = 6 \\ 4x + 6y = 12 \end{cases}$. Dividindo a segunda equação por 2, obtém-se $2x + 3y = 6$, que é idêntica à primeira equação. Ambas representam a mesma reta no plano cartesiano, configurando infinitas soluções reais (sistema possível e indeterminado — SPI). Se $k = -4$, o sistema torna-se $\begin{cases} -6x + 3y = 6 \\ 4x - 2y = 12 \end{cases} \implies \begin{cases} -2x + y = 2 \\ -2x + y = -6 \end{cases}$, gerando retas paralelas distintas e sem solução comum (sistema impossível — SI). Portanto, o sistema é SPI exclusivamente para $k = 4$.
 
@@ -1325,7 +1325,7 @@ e) $k = 6$
   Comparando todos os vértices viáveis, o lucro semanal máximo que a fábrica pode obter é de 2400 reais.
 
 **Questão 60**
-**Gabarito:** c
+**Gabarito:** C
 - **Etapa 1:** Fatoração da função racional e análise dos polos e zeros. A função de retorno é $R(x) = \frac{kx - 4}{2x - k}$. A condição $R(x) > 0$ equivale à desigualdade produto $(kx - 4)(2x - k) > 0$, com a restrição $x \neq \frac{k}{2}$. Fatorando as constantes líderes: $2k \left(x - \frac{4}{k}\right)\left(x - \frac{k}{2}\right) > 0$. Como $k > 0$, divide-se por $2k > 0$, mantendo o sinal: $\left(x - \frac{4}{k}\right)\left(x - \frac{k}{2}\right) > 0$.
 - **Etapa 2:** Confronto com o conjunto solução e determinação da constante $k$. A desigualdade quadrática com coeficiente principal positivo é estritamente positiva externamente ao intervalo das duas raízes. O conjunto solução fornecido é $(-\infty, 1) \cup (2, +\infty)$, indicando que as raízes da expressão devem ser exatamente $1$ e $2$. Igualando os termos: $\frac{4}{k} = 1 \implies k = 4$, e simultaneamente $\frac{k}{2} = \frac{4}{2} = 2$. Ambas as condições convergem unicamente para $k = 4$.
 

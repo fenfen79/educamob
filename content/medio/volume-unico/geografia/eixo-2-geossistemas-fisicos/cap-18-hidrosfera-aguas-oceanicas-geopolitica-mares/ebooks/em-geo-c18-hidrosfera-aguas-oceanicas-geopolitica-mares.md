@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 18: Hidrosfera: Dinâmica das Águas Oceânicas e Geopolítica dos Mares
+# Hidrosfera: Dinâmica das Águas Oceânicas e Geopolítica dos Mares
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

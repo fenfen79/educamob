@@ -12,6 +12,8 @@ palavras_chave: ["Sistemas Lineares", "Programação Linear", "Equações", "Ine
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Taha, H. A.; Dante, L. R.; Iezzi, G.; Stewart, J."
 ---
 
+# Sistemas Lineares e Programação Linear
+
 ## Conceitos
 
 O estudo de sistemas lineares e, de modo mais abrangente, da programação linear, representa um dos pilares mais fundamentais da matemática aplicada, estabelecendo as bases teóricas necessárias para a otimização de recursos e a modelagem algébrica de fenômenos multivariáveis. A compreensão estrutural das relações lineares transcende a mera manipulação simbólica de variáveis; ela exige uma visão integrada que une o raciocínio algébrico à interpretação geométrica no espaço cartesiano. O presente documento delineia, com extremo rigor acadêmico, o arcabouço teórico em torno das equações e inequações lineares com duas variáveis, culminando no teorema fundamental da programação linear, essencial para problemas de tomada de decisão, logística e produção industrial.

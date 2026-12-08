@@ -12,6 +12,8 @@ palavras_chave: ["Geometria Espacial", "Volume", "Área", "Poliedros", "Cilindro
 fonte_bibliografica: "BNCC; Iezzi (2013); Dante (2016); Paiva (2015); Lima (2006)"
 ---
 
+# Geometria Espacial: Volume e Área de Superfície
+
 ## Conceitos
 
 A Geometria Espacial estuda as figuras geométricas no espaço tridimensional. O espaço é denotado por $\mathbb{R}^3$. Os elementos primitivos são o ponto, a reta e o plano.

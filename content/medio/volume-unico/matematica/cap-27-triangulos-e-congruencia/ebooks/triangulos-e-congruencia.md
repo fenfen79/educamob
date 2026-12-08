@@ -12,7 +12,7 @@ palavras_chave: ["Triângulos", "Congruência", "Cevianas", "Pontos Notáveis", 
 fonte_bibliografica: "BRASIL. Base Nacional Comum Curricular (BNCC); DOLCE, Osvaldo. POMPEO, José Nicolau. Fundamentos de Matemática Elementar - Vol. 9: Geometria Plana."
 ---
 
-# Capítulo 27: Triângulos e Congruência
+# Triângulos e Congruência
 
 ## Conceitos
 

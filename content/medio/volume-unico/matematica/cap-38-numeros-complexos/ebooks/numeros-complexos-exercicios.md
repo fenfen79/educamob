@@ -218,7 +218,7 @@ e) $1 - i$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** D
 **Resolução:** A equação $x^2 + 49 = 0$ é resolvida isolando-se a incógnita quadrática: $x^2 = -49$. No conjunto dos números reais não há raízes para essa expressão, mas no conjunto dos números complexos utiliza-se a unidade imaginária $i = \sqrt{-1}$, de modo que $x = \pm \sqrt{-49} = \pm \sqrt{49 \cdot (-1)} = \pm 7i$. Assim, as soluções são $x = 7i$ e $x = -7i$. A alternativa correta é a letra D.
 
 **Questão 2**
@@ -512,7 +512,7 @@ e) $w = 4\left(\cos\left(-\frac{\pi}{2}\right) + i\operatorname{sen}\left(-\frac
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** B
 **Resolução:** 
 1. Pela relação dada, a tensão fasorial é o produto $V = Z \cdot I = (4 + 3i)(5 - 2i)$.
 2. Aplicando a propriedade distributiva da multiplicação:
@@ -730,7 +730,7 @@ $I_1 = \frac{6 + 2i}{2} = 3 + i\text{ A}$.
 $|I_1| = \sqrt{3^2 + 1^2} = \sqrt{9 + 1} = \sqrt{10}\text{ A}$.
 
 **Questão 40**
-**Gabarito:** a
+**Gabarito:** A
 **Resolução:** 
 1. Pela regra de divisão na forma trigonométrica, divide-se o módulo e subtrai-se o argumento:
 $\rho = \frac{\rho_1}{\rho_2} = \frac{8}{2} = 4$.
@@ -924,7 +924,7 @@ e) $6$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** C
 - **Etapa 1:** Escrevem-se $z_1$ e $z_2$ em forma trigonométrica: $z_1 = 1 + i\sqrt{3} \implies \rho_1 = \sqrt{1^2 + (\sqrt{3})^2} = 2$, com $\theta_1 = \frac{\pi}{3}$; $z_2 = 1 - i \implies \rho_2 = \sqrt{1^2 + (-1)^2} = \sqrt{2}$, com $\theta_2 = -\frac{\pi}{4}$. A razão é $\frac{z_1}{z_2} = \frac{2}{\sqrt{2}} e^{i\left(\frac{\pi}{3} - \left(-\frac{\pi}{4}\right)\right)} = \sqrt{2} e^{i\frac{7\pi}{12}}$.
 - **Etapa 2:** Aplica-se a Primeira Fórmula de De Moivre para o expoente 12: $W = \left(\frac{z_1}{z_2}\right)^{12} = (\sqrt{2})^{12} e^{i\left(12 \times \frac{7\pi}{12}\right)} = 2^6 e^{i 7\pi} = 64(\cos(7\pi) + i\operatorname{sen}(7\pi))$. Como $7\pi$ é côngruo a $\pi$, tem-se $\cos(7\pi) = -1$ e $\operatorname{sen}(7\pi) = 0$, resultando em $W = 64(-1) = -64$.
 

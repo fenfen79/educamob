@@ -218,7 +218,7 @@ e) $x = k\pi$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** A função seno associa a cada número real $x$ a ordenada do ponto correspondente no ciclo trigonométrico. Como o ciclo pode ser percorrido indefinidamente no sentido horário ou anti-horário em infinitas voltas, a função está bem definida para todo e qualquer número real. Portanto, o domínio é $D = \mathbb{R}$.
 
 **Questão 2**
@@ -945,7 +945,7 @@ e) $2$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** B
 - **Etapa 1:** Identificação dos períodos das componentes harmônicas elementares. Para a componente $V_1(t) = 4\operatorname{sen}\left(\frac{3t}{4}\right)$, a frequência angular é $\omega_1 = \frac{3}{4}$, gerando período $T_1 = \frac{2\pi}{3/4} = \frac{8\pi}{3}\text{ s}$. Para a componente $V_2(t) = 6\cos\left(\frac{5t}{6}\right)$, a frequência angular é $\omega_2 = \frac{5}{6}$, gerando período $T_2 = \frac{2\pi}{5/6} = \frac{12\pi}{5}\text{ s}$.
 - **Etapa 2:** Determinação do período comum via MMC de períodos fracionários. O período fundamental $T$ do sinal composto $V_1(t) + V_2(t)$ corresponde ao menor múltiplo comum não nulo entre $T_1$ e $T_2$: $T = \operatorname{MMC}\left(\frac{8\pi}{3}, \frac{12\pi}{5}\right) = \frac{\operatorname{MMC}(8, 12)}{\operatorname{MDC}(3, 5)}\pi = \frac{24}{1}\pi = 24\pi\text{ segundos}$. Isso confirma que após $9$ ciclos completos da primeira onda ($9 \times \frac{8\pi}{3} = 24\pi$) e $10$ ciclos completos da segunda onda ($10 \times \frac{12\pi}{5} = 24\pi$), a onda resultante completa um período fechado.
 
@@ -1040,7 +1040,7 @@ e) $2$
 - **Etapa 2:** Avaliação funcional e identificação do máximo local. Em $x = \frac{\pi}{4}$, temos $f\left(\frac{\pi}{4}\right) = \operatorname{sen}\left(\frac{\pi}{4}\right) + \frac{1}{3}\operatorname{sen}\left(\frac{3\pi}{4}\right) = \frac{\sqrt{2}}{2} + \frac{\sqrt{2}}{6} = \frac{2\sqrt{2}}{3}$. Por simetria, $f\left(\frac{3\pi}{4}\right) = \frac{2\sqrt{2}}{3}$. Em $x = \frac{\pi}{2}$, temos $f\left(\frac{\pi}{2}\right) = 1 - \frac{1}{3} = \frac{2}{3}$. Como $\frac{2\sqrt{2}}{3} \approx 0,943 > \frac{2}{3} \approx 0,667$, os pontos $x = \frac{\pi}{4}$ e $x = \frac{3\pi}{4}$ representam máximos locais de valor $\frac{2\sqrt{2}}{3}$, enquanto $x = \frac{\pi}{2}$ é um mínimo local intermediário.
 
 **Questão 60**
-**Gabarito:** c
+**Gabarito:** C
 - **Etapa 1:** Determinação das restrições de contradomínio e aplicação da função cosseno. As funções $\operatorname{arcsen}(x)$ e $\arccos(x^2 - 1)$ têm contradomínios $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ e $[0, \pi]$, respectivamente. Para que sua soma resulte em $\pi$, isola-se o termo: $\arccos(x^2 - 1) = \pi - \operatorname{arcsen}(x)$. Como o membro esquerdo está em $[0, \pi]$, devemos ter $\operatorname{arcsen}(x) \ge 0 \implies x \in [0, 1]$. Aplicando cosseno aos dois membros: $\cos(\arccos(x^2 - 1)) = \cos(\pi - \operatorname{arcsen}(x)) \implies x^2 - 1 = -\cos(\operatorname{arcsen}(x)) = -\sqrt{1 - x^2}$.
 - **Etapa 2:** Resolução algébrica e soma das soluções reais. Multiplicando por $-1$: $1 - x^2 = \sqrt{1 - x^2}$. Fazendo $y = \sqrt{1 - x^2} \ge 0$, temos $y^2 = y \implies y(y - 1) = 0$. Se $y = 0$, temos $\sqrt{1 - x^2} = 0 \implies 1 - x^2 = 0 \implies x = 1$. Se $y = 1$, temos $\sqrt{1 - x^2} = 1 \implies x = 0$. Ambas as soluções pertencem a $[0, 1]$ e satisfazem a equação original: para $x = 0$, $\operatorname{arcsen}(0) + \arccos(-1) = 0 + \pi = \pi$; para $x = 1$, $\operatorname{arcsen}(1) + \arccos(0) = \frac{\pi}{2} + \frac{\pi}{2} = \pi$. A soma de todas as soluções reais distintas é $0 + 1 = 1$.
 

@@ -12,6 +12,8 @@ palavras_chave: ["Ponto", "Reta", "Plano", "Ângulos", "Polígonos", "Teorema de
 fonte_bibliografica: "BRASIL (2018); DANTE (2019); IEZZI (2013); LIMA (2006); DOLCE (2013)"
 ---
 
+# Pontos, Retas, Ângulos, Polígonos e Círculos
+
 ## Conceitos
 
 A geometria plana, também conhecida como geometria euclidiana (devido às contribuições seminais de Euclides em sua obra magna "Os Elementos"), estrutura-se a partir de noções primitivas, axiomas (ou postulados) e teoremas. Este corpo de conhecimento sistemático e dedutivo permite compreender e descrever rigorosamente as formas, medidas e relações espaciais presentes em nosso entorno. A essência do raciocínio geométrico reside na construção de demonstrações lógicas a partir de premissas fundamentais, eliminando as ambiguidades da percepção visual intuitiva. Abordaremos em detalhes as bases teóricas essenciais: pontos, retas, planos, ângulos, polígonos, proporções geométricas e círculos, com extremo rigor acadêmico.

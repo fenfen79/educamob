@@ -12,6 +12,8 @@ palavras_chave: ["Logaritmo", "Função Logarítmica", "Propriedades Operacionai
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Fundamentos de Matemática Elementar (Iezzi); Matemática: Ciência e Aplicações (Iezzi et al.); Cálculo com Geometria Analítica (Swokowski); O Cálculo com Geometria Analítica (Leithold)"
 ---
 
+# Teoria dos logaritmos e Função Logarítmica
+
 ## Conceitos
 
 O estudo dos logaritmos representa um dos marcos mais significativos no desenvolvimento da matemática aplicada e pura, tendo sido introduzido no início do século XVII de forma independente pelo matemático escocês John Napier e pelo suíço Joost Bürgi. Originalmente concebidos como uma formidável ferramenta de cálculo para simplificar operações aritméticas complexas — transformando produtos em somas e quocientes em subtrações —, os logaritmos evoluíram rapidamente para um conceito central na análise matemática, modelagem de fenômenos naturais e estruturação de funções inversas. Para compreender a Função Logarítmica de maneira profunda e rigorosa, é fundamental dominar, com base em demonstrações axiomáticas, a definição de logaritmo e suas propriedades operacionais irredutíveis.

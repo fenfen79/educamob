@@ -207,7 +207,7 @@ e) Indeterminado, pois o valor lógico de uma condicional depende do contexto em
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** a
+**Gabarito:** E
 **Resolução:** Uma proposição lógica é uma sentença declarativa, com sentido completo, que pode ser inequivocamente julgada como verdadeira ou falsa (Princípio da Bivalência). A frase "O número 17 é um número primo" é declarativa, possui sentido completo e é verdadeira, constituindo uma proposição legítima. As opções A (interrogativa), B (imperativa), C (exclamativa) e D (sentença aberta por indeterminação do sujeito "Ele") não são proposições lógicas.
 
 **Questão 2**
@@ -283,7 +283,7 @@ e) Indeterminado, pois o valor lógico de uma condicional depende do contexto em
 **Resolução:** Na lógica dos quantificadores, a negação de uma proposição universal afirmativa da forma "Todo $A$ é $B$" não é "Nenhum $A$ é $B$" (erro comum frequente), mas sim a sua contraditória existencial: "Pelo menos um $A$ não é $B$" (ou "Existe algum $A$ que não é $B$"). Portanto, para quebrar a veracidade de que "todos os relatórios foram revisados", basta a existência de um único relatório que não tenha sido revisado pela equipe.
 
 **Questão 20**
-**Gabarito:** c
+**Gabarito:** C
 **Resolução:** Do enunciado, temos as proposições atômicas: $B = F$, $C = V$ e $D = V$. A expressão proposta é $B \to (C \land D)$. Primeiramente, avalia-se o consequente: $C \land D = V \land V = V$. Em seguida, avalia-se a implicação material: $F \to V$. De acordo com as regras do condicional, quando o antecedente é falso, a sentença inteira é logicamente verdadeira por vacuidade material ($F \to V = V$). Logo, o valor lógico final é Verdadeiro.
 
 ## Nível Intermediário
@@ -502,7 +502,7 @@ e) A função $f$ é derivável em todos os pontos de $[a, b]$ e não é contín
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** d
+**Gabarito:** B
 **Resolução:** A negação de uma proposição condicional da forma $p \rightarrow q$ é logicamente equivalente a $p \land \neg q$ (conserva-se a primeira proposição antecedente e nega-se a segunda consequente). Seja $p$: "O firewall detecta tráfego suspeito" e $q$: "O acesso externo será imediatamente bloqueado". A negação $\neg(p \rightarrow q)$ corresponde a $p \land \neg q$: "O firewall detecta tráfego suspeito e o acesso externo não é imediatamente bloqueado".
 
 **Questão 22**
@@ -604,7 +604,7 @@ Como o antecedente é falso, a condicional $F \rightarrow V$ é verdadeira por v
 **Resolução:** A diretriz dada tem a forma $\neg p \lor q$, onde $p$: "O operador desativa o sistema de exaustão" e $q$: "A pressão interna dos dutos está estabilizada". A equivalência lógica fundamental entre disjunção e condicional estabelece que $\neg p \lor q \equiv p \rightarrow q$. Assim, a proposição é equivalente a: "Se o operador desativa o sistema de exaustão, então a pressão interna dos dutos está estabilizada".
 
 **Questão 40**
-**Gabarito:** A
+**Gabarito:** B
 **Resolução:** A tese proposta tem a forma condicional $p \rightarrow q$, em que $p$: "$f$ é contínua em $[a, b]$" e $q$: "$f$ é derivável em todos os pontos de $[a, b]$". A negação de uma condicional é expressa por $\neg(p \rightarrow q) \equiv p \land \neg q$. Logo, para refutar a tese e comprovar que ela é falsa, um contraexemplo deve satisfazer simultaneamente o antecedente $p$ e a negação do consequente $\neg q$. A negação de "ser derivável em todos os pontos" é "não ser derivável em pelo menos um ponto". Portanto, o contraexemplo deve ser uma função contínua em $[a, b]$ e não derivável em pelo menos um ponto desse intervalo.
 
 ## Nível Difícil<!-- id: q41 | tipo: multipla-escolha | habilidade: EM13MAT301 | dificuldade: dificil | objeto: logica-proposicional -->
@@ -866,7 +866,7 @@ e) Flávio é advogado e mora em Recife; Heitor é médico e mora em Curitiba.
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** B
 - **Etapa 1:** Modelagem lógica do problema / formalização simbólica: A proposição dada é $\forall \epsilon > 0 \; \exists N \in \mathbb{N} \; \forall n, m \; ( (n > N \land m > N) \rightarrow |a_n - a_m| < \epsilon )$.
 - **Etapa 2:** Análise lógica / derivação e conclusão: A negação de quantificadores inverte $\forall$ para $\exists$ e vice-versa ($\neg \forall \equiv \exists \neg$ e $\neg \exists \equiv \forall \neg$). A negação da condicional material interna $\neg(A \rightarrow B)$ equivale a $A \land \neg B$. Assim, obtém-se $\exists \epsilon > 0 \; \forall N \in \mathbb{N} \; \exists n, m \; ( (n > N \land m > N) \land |a_n - a_m| \geq \epsilon )$.
 
@@ -961,7 +961,7 @@ e) Flávio é advogado e mora em Recife; Heitor é médico e mora em Curitiba.
 - **Etapa 2:** Análise lógica / derivação e conclusão: A negação do quantificador universal transforma-se no existencial: $\neg \forall x \; A(x) \equiv \exists x \; \neg A(x)$. A negação da condicional material é $\neg(C \rightarrow D) \equiv C \land \neg D$. Assim, obtém-se $\exists x \in \mathbb{N}_{\geq 2} \; (P(x) \land x > 2 \land \neg I(x))$, que em linguagem natural expressa: "Existe pelo menos um número natural primo maior que 2 que não é ímpar".
 
 **Questão 60**
-**Gabarito:** E
+**Gabarito:** B
 - **Etapa 1:** Modelagem lógica do problema / formalização simbólica: Premissas: III: Flávio mora em Recife. II: Heitor não mora em Salvador nem é médico; como Flávio mora em Recife, Heitor deve morar em Curitiba. Disso resulta que Ícaro mora em Salvador.
 - **Etapa 2:** Análise lógica / derivação e conclusão: De acordo com I, o engenheiro mora em Curitiba; logo, Heitor é o engenheiro. Pela premissa IV, o advogado não mora em Recife; portanto, Flávio (que mora em Recife) não pode ser o advogado, devendo ser o médico. Consequentemente, Ícaro é o advogado. Conclui-se de forma inequívoca que Heitor é engenheiro e mora em Curitiba, enquanto Ícaro é advogado e mora em Salvador.
 

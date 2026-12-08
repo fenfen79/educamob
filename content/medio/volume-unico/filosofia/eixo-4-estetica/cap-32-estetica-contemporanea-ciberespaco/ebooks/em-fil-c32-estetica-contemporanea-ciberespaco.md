@@ -50,7 +50,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 32: Estética Contemporânea e Ciberespaço
+# Estética Contemporânea e Ciberespaço
 
 A história da estética ocidental foi tradicionalmente construída sobre suportes materiais físicos sólidos: o mármore esculpido na Grécia clássica, a madeira e o óleo sobre tela no Renascimento, o celuloide fotográfico na sociedade industrial moderna. Paralelamente, a recepção da obra repousava sobre uma fronteira nítida entre o criador autônomo (o artista-gênio) e o contemplador passivo (o espectador ou a plateia).
 

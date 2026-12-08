@@ -218,7 +218,7 @@ e) $9$
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** a
+**Gabarito:** C
 **Resolução:** A distância entre dois pontos $A(x_A, y_A)$ e $B(x_B, y_B)$ é dada pela fórmula $d = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$. Substituindo as coordenadas de $A(1, 2)$ e $B(4, 6)$:
 $d = \sqrt{(4 - 1)^2 + (6 - 2)^2} = \sqrt{3^2 + 4^2} = \sqrt{9 + 16} = \sqrt{25} = 5\text{ km}$.
 
@@ -331,7 +331,7 @@ Portanto, o baricentro situa-se no ponto $(3, 3)$.
 $d = \sqrt{(5 - (-3))^2 + (4 - (-2))^2} = \sqrt{(5 + 3)^2 + (4 + 2)^2} = \sqrt{8^2 + 6^2} = \sqrt{64 + 36} = \sqrt{100} = 10\text{ milhas náuticas}$.
 
 **Questão 20**
-**Gabarito:** A
+**Gabarito:** B
 **Resolução:** Para que as três cidades pertençam à mesma reta (canal hidroviário retilíneo), a inclinação entre $A(2, 1)$ e $B(5, 4)$ deve ser idêntica à inclinação entre $B(5, 4)$ e $C(8, y)$:
 $m_{AB} = \frac{4 - 1}{5 - 2} = \frac{3}{3} = 1$.
 Igualando $m_{BC} = 1$:
@@ -521,7 +521,7 @@ e) $(-4, 3)$ e $(3, -4)$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** b
+**Gabarito:** C
 **Resolução:** A condição de paralelismo entre duas retas exige que seus coeficientes angulares sejam iguais ($m_1 = m_2$) e seus coeficientes lineares sejam distintos. Na reta $r_1: (2k - 1)x + 4y - 12 = 0$, isolando $y$, temos $4y = -(2k - 1)x + 12 \implies y = \frac{1 - 2k}{4}x + 3$, de modo que $m_1 = \frac{1 - 2k}{4}$. Na reta $r_2: 3x + 2y + 7 = 0$, temos $2y = -3x - 7 \implies y = -\frac{3}{2}x - \frac{7}{2}$, de modo que $m_2 = -\frac{3}{2}$. Igualando os coeficientes angulares: $\frac{1 - 2k}{4} = -\frac{3}{2} \implies 1 - 2k = -6 \implies -2k = -7 \implies k = \frac{7}{2}$. Substituindo $k = \frac{7}{2}$ em $r_1$, o coeficiente linear resulta em $3$, que é diferente de $-\frac{7}{2}$, garantindo que as retas são paralelas e não coincidentes.
 
 **Questão 22**
@@ -621,7 +621,7 @@ Substituindo o centro e o quadrado do raio na equação reduzida da circunferên
 **Resolução:** Sendo a rotatória perfeitamente circular e tangente à avenida descrita pela reta $r: 5x + 12y - 10 = 0$, o raio $R$ coincide exatamente com a distância euclidiana do centro $C(3, 5)$ até a reta tangente. Utilizando a fórmula da distância de um ponto a uma reta: $R = \frac{|a x_0 + b y_0 + c|}{\sqrt{a^2 + b^2}}$. Substituindo os coeficientes $a = 5$, $b = 12$, $c = -10$ e as coordenadas $x_0 = 3$ e $y_0 = 5$: $R = \frac{|5(3) + 12(5) - 10|}{\sqrt{5^2 + 12^2}} = \frac{|15 + 60 - 10|}{\sqrt{25 + 144}} = \frac{|65|}{\sqrt{169}} = \frac{65}{13} = 5$. Logo, o raio mede exatamente $R = 5$.
 
 **Questão 40**
-**Gabarito:** e
+**Gabarito:** C
 **Resolução:** Os pontos de entrada e saída correspondem às soluções do sistema de equações formado pela reta e pela circunferência:
 1) $y = x + 1$
 2) $x^2 + y^2 = 25$
@@ -820,7 +820,7 @@ e) $I(6, 8)$ e $2\sqrt{10}$
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** b
+**Gabarito:** A
 - **Etapa 1:** Identificação dos parâmetros da elipse a partir da distância focal $2c = 6 \implies c = 3$ e excentricidade $e = c/a = 0,6 \implies a = 5$, obtendo $b = \sqrt{a^2 - c^2} = \sqrt{25 - 9} = 4$ e a equação canônica $\frac{x^2}{25} + \frac{y^2}{16} = 1$.
 - **Etapa 2:** Substituição da ordenada $y = 2,4 = 12/5$ na equação para determinar $x = 4$ no primeiro quadrante ($\frac{x^2}{25} + \frac{144/25}{16} = 1 \implies \frac{x^2}{25} = \frac{16}{25} \implies x = 4$) e cálculo da distância euclidiana ao foco $F_1(3, 0)$: $d = \sqrt{(4-3)^2 + (2,4-0)^2} = \sqrt{1 + 5,76} = \sqrt{6,76} = 2,6\text{ mil km}$.
 
@@ -915,7 +915,7 @@ e) $I(6, 8)$ e $2\sqrt{10}$
 - **Etapa 2:** Extração do coeficiente angular da tangente $m_t = -\frac{2}{3\sqrt{3}}$, determinação do coeficiente perpendicular da reta normal $m_n = \frac{3\sqrt{3}}{2}$ e dedução da equação da reta normal em $P$: $y - \sqrt{3} = \frac{3\sqrt{3}}{2}\left(x - \frac{3}{2}\right) \implies 6\sqrt{3}x - 4y - 5\sqrt{3} = 0$.
 
 **Questão 60**
-**Gabarito:** b
+**Gabarito:** A
 - **Etapa 1:** Determinação da reta tangente à circunferência $x^2 + y^2 = 25$ no ponto $P(3, 4)$ através da perpendicularidade ao raio ($m = -3/4$), fornecendo $3x + 4y - 25 = 0$, e identificação da assíntota crescente da hipérbole $\frac{y^2}{16} - \frac{x^2}{9} = 1$ dada por $y = \frac{4}{3}x$.
 - **Etapa 2:** Resolução do sistema linear entre a tangente e a assíntota substituindo $y = \frac{4}{3}x$ em $3x + 4y = 25$, obtendo o ponto de interseção $I(3, 4)$, e cálculo da distância euclidiana ao foco superior $F(0, 5)$ (onde $c = \sqrt{16 + 9} = 5$): $d = \sqrt{(3-0)^2 + (4-5)^2} = \sqrt{9 + 1} = \sqrt{10}$.
 

@@ -60,9 +60,24 @@ def build_catalog(content_dir: str, output_file: str):
             h1_title = ""
             for line in lines:
                 if line.startswith("# "):
-                    h1_title = line[2:].strip()
+                    h1_title = re.sub(
+                        r"^(?:Cap[ií]tulo|M[oó]dulo|Unidade)\s+\d+\s*[:\-–—]\s*",
+                        "",
+                        line[2:].strip(),
+                        flags=re.IGNORECASE,
+                    ).strip()
                     break
-                    
+
+            rel_eb = "content/" + ebook_path.split("content/", 1)[1].lstrip("/") if "content/" in ebook_path else ebook_path
+            # Ignora arquivos meta fora de /ebooks/ (README, _index, mapas curriculares, checklists)
+            if "/ebooks/" not in rel_eb:
+                continue
+
+            p_parts = [s for s in rel_eb[len("content/"):].split("/") if s] if rel_eb.startswith("content/") else []
+            segment = p_parts[0] if p_parts and p_parts[0] in {"fundamental-1", "fundamental-2", "medio", "superior"} else None
+            grade_slug = p_parts[1] if segment and len(p_parts) > 1 else None
+            unique_id = "__".join(s for s in re.sub(r"\.md$", "", rel_eb[len("content/"):], flags=re.IGNORECASE).split("/") if s and s != "ebooks") if rel_eb.startswith("content/") else os.path.basename(root)
+
             obj_conhecimento = frontmatter.get("objeto_de_conhecimento") or h1_title or ef.replace(".md", "").replace("-", " ").title()
             disciplina = frontmatter.get("disciplina") or ""
             serie = frontmatter.get("série") or ""
@@ -87,6 +102,7 @@ def build_catalog(content_dir: str, output_file: str):
                         break
                 if not matching_ex:
                     matching_ex = os.path.join(root, exercise_files[0]).replace("\\", "/")
+            rel_ex = ("content/" + matching_ex.split("content/", 1)[1].lstrip("/")) if (matching_ex and "content/" in matching_ex) else matching_ex
                     
             tokens = set()
             for t in tokenize(obj_conhecimento):
@@ -100,18 +116,19 @@ def build_catalog(content_dir: str, output_file: str):
                 if t not in stopwords:
                     tokens.add(t)
                     
-            slug = os.path.basename(root)
-            
             entry = {
-                "id": slug,
+                "id": unique_id,
                 "canonical_topic": obj_conhecimento,
                 "h1_title": h1_title,
+                "display_title": h1_title or obj_conhecimento,
                 "discipline": disciplina,
                 "grade": serie,
+                "segment": segment,
+                "grade_slug": grade_slug,
                 "thematic_unit": unidade,
                 "keywords": palavras_chave,
-                "ebook_path": ebook_path,
-                "exercise_path": matching_ex,
+                "ebook_path": rel_eb,
+                "exercise_path": rel_ex,
                 "tokens": list(tokens),
                 "raw_search_str": f"{obj_conhecimento} {h1_title} {' '.join(palavras_chave)} {disciplina}".lower()
             }

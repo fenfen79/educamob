@@ -12,6 +12,8 @@ palavras_chave: ["Números Reais", "Conjuntos Numéricos", "Dízimas Periódicas
 fonte_bibliografica: "BNCC; LIMA, E. L.; IEZZI, G."
 ---
 
+# Sistemas Numéricos Reais
+
 ## Conceitos
 
 O estudo dos sistemas numéricos é a espinha dorsal de toda a Matemática e de grande parte das ciências exatas. Desde os primórdios da civilização, a necessidade humana de quantificar grandezas, contar objetos e medir comprimentos impulsionou o desenvolvimento de estruturas numéricas cada vez mais sofisticadas. No escopo do Ensino Médio, compreender o sistema dos números reais é fundamental, pois ele fornece a base contínua sobre a qual a álgebra avançada, a geometria analítica e o cálculo diferencial e integral estão fundamentados. Nesta seção, realizaremos uma desconstrução rigorosa e aprofundada dos conjuntos numéricos que culminam no sistema dos números reais, examinando suas propriedades axiomáticas, operações fundamentais e representações geométricas.

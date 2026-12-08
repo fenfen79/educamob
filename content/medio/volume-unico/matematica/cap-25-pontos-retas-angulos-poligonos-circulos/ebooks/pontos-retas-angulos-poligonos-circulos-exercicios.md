@@ -511,7 +511,7 @@ e) 12,0 cm
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** B
 **Resolução:** Seja \,$n\,$ o número de lados do polígono convexo. Os ângulos internos formam uma progressão aritmética com primeiro termo \,$a_1 = 120^\circ\,$ e razão \,$r = 5^\circ\,$. A soma dos \,$n\,$ primeiros termos dessa progressão é dada por:
 \,$\,$S_n = \frac{n}{2}[2a_1 + (n - 1)r] = \frac{n}{2}[2(120^\circ) + (n - 1)5^\circ] = \frac{n}{2}[240^\circ + 5^\circ n - 5^\circ] = \frac{n(5n + 235)}{2}\,$\,$
 Pela geometria euclidiana, a soma dos ângulos internos de um polígono convexo de \,$n\,$ lados é expressa por:
@@ -836,7 +836,7 @@ Substituindo a constante \,$\pi \approx 3,14\,$:
 A área que recebeu a aplicação foliar é de \,$6.280\text{ m}^2\,$.
 
 **Questão 40**
-**Gabarito:** c
+**Gabarito:** B
 **Resolução:** O triângulo \,$ABC\,$ está inscrito em uma semicircunferência, tendo o diâmetro \,$AB\,$ como um de seus lados. Todo triângulo inscrito em uma semicircunferência cujo lado coincide com o diâmetro é obrigatoriamente um triângulo retângulo, sendo o ângulo inscrito oposto ao diâmetro reto (\,$\angle ACB = 90^\circ\,$).
 Assim, o triângulo \,$ABC\,$ é retângulo em \,$C\,$, com hipotenusa \,$AB = 20\text{ cm}\,$ e cateto \,$AC = 12\text{ cm}\,$.
 Aplicando o relação métrica fundamental dos triângulos retângulos para calcular o outro cateto \,$BC\,$:
@@ -1035,7 +1035,7 @@ e) $5\text{ cm}$ e $0,5\text{ cm}$.
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** B
 - **Etapa 1:** Modelagem da potência de ponto interno para cordas secantes e determinação de $PB$. Quando duas cordas $AB$ e $CD$ interceptam-se em um ponto interior $P$ de uma circunferência, os produtos das medidas dos segmentos determinados sobre cada corda são estritamente iguais:
 $$PA \cdot PB = PC \cdot PD$$
 Substituindo os valores conhecidos ($PA = 8\text{ cm}$, $PC = 4\text{ cm}$ e $PD = 16\text{ cm}$):
@@ -1238,7 +1238,7 @@ O comprimento total da corda comum é o dobro dessa altura:
 $$AB = 2h = 2 \cdot \frac{60}{13} = \frac{120}{13}\text{ cm}$$
 
 **Questão 60**
-**Gabarito:** B
+**Gabarito:** A
 - **Etapa 1:** Cálculo do raio do círculo inscrito pelo Teorema de Poncelet. Em qualquer triângulo retângulo de catetos $b$ e $c$ e hipotenusa $a$, o raio $r$ do círculo inscrito satisfaz:
 $$b + c = a + 2r$$
 Com catetos $AB = 15\text{ cm}$, $AC = 20\text{ cm}$ e hipotenusa $BC = 25\text{ cm}$:

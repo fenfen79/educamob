@@ -965,7 +965,7 @@ e) É um número irracional transcendente, pois equações de grau três não po
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** a
+**Gabarito:** D
 - **Etapa 1:** Identificação da hipótese de redução ao absurdo: supõe-se $\sqrt{p} = \frac{a}{b}$ com $a, b \in \mathbb{Z}^*$ e $\text{mdc}(a, b) = 1$. Elevando ao quadrado, obtém-se $a^2 = p \cdot b^2$, o que implica que $a^2$ é múltiplo de $p$.
 - **Etapa 2:** Aplicação do Lema de Euclides para números primos: se um número primo $p$ divide o produto $a \cdot a = a^2$, então necessariamente $p$ divide $a$. Escrevendo $a = p \cdot k$, temos $p^2 k^2 = p b^2 \implies b^2 = p k^2$, de onde $p$ divide $b^2$, e pelo mesmo lema, $p$ divide $b$. Conclui-se que $p$ divide simultaneamente $a$ e $b$, violando a coprimalidade $\text{mdc}(a, b) = 1$ e provando a irracionalidade de $\sqrt{p}$.
 
@@ -1064,7 +1064,7 @@ Portanto, a equação possui exatamente 2 soluções ($x = 1$ e $x = 9$), cuja s
 - **Etapa 2:** Determinação da estrutura decimal: na base decimal (base 10 = $2 \cdot 5$), a quantidade de algarismos da parte não periódica (anteperíodo) é dada pelo maior expoente entre as potências de 2 e 5, ou seja, $\max(4, 1) = 4$ algarismos. A presença do fator primo 3 (não coprimo com a base 10) gera dízima periódica com período de 1 algarismo ($10^1 \equiv 1 \pmod 3$). De fato, dividindo 11 por 240 obtém-se $0,0458333...$, que possui anteperíodo $0458$ (4 algarismos) e período $3$ (1 algarismo).
 
 **Questão 60**
-**Gabarito:** a
+**Gabarito:** D
 - **Etapa 1:** Aplicação do Teorema das Raízes Racionais ao polinômio mônico $P(x) = x^3 + 2x - 4$: os divisores do termo independente $-4$ são $p \in \{\pm 1, \pm 2, \pm 4\}$ e o coeficiente líder é $1$. Logo, as únicas possíveis raízes racionais pertencem a $\{\pm 1, \pm 2, \pm 4\}$.
 - **Etapa 2:** Teste de raízes e localização da raiz real:
 $P(1) = 1 + 2 - 4 = -1 \ne 0$

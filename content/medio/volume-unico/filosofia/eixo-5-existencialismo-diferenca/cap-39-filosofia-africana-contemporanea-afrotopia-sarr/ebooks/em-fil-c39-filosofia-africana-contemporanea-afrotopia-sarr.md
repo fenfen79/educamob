@@ -52,7 +52,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 39: Filosofia Africana Contemporânea e a Utopia Descolonial (Afrotopia)
+# Filosofia Africana Contemporânea e a Utopia Descolonial (Afrotopia)
 
 Durante séculos, a geopolítica do conhecimento ocidental impôs ao continente africano uma dupla condenação epistêmica e ontológica. Por um lado, o colonialismo europeu legitimou a espoliação territorial, a escravidão transatlântica e a pilhagem material alegando que os povos africanos habitavam um estado de "selvageria a-histórica", destituídos de faculdades racionais e de capacidade para o pensamento abstrato e filosófico — conforme as teses abertamente racistas sustentadas por filósofos do Iluminismo como David Hume, Immanuel Kant e G. W. F. Hegel. Por outro lado, mesmo após os processos formais de independência política na segunda metade do século XX, instituiu-se uma tutela desenvolvimentista ocidental: a África passou a ser tratada pela burocracia do Banco Mundial, do FMI e das potências do Norte Global como um "continente em atraso", um "corpo doente" a ser permanentemente socorrido por consultores estrangeiros e obrigado a reproduzir as etapas mecânicas da modernização capitalista.
 

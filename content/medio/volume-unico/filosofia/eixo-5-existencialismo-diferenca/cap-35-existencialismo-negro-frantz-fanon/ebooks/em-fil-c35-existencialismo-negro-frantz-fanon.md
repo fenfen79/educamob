@@ -51,7 +51,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 35: O Existencialismo Negro em Frantz Fanon
+# O Existencialismo Negro em Frantz Fanon
 
 O existencialismo europeu do pós-Segunda Guerra Mundial, formulado brilhantemente por Jean-Paul Sartre em cafés e universidades de Paris, proclamava solenemente que "o homem está condenado a ser livre", que a consciência humana é um nada de ser indeterminado e que cada indivíduo possui a faculdade ontológica absoluta de inventar o seu próprio destino através de suas escolhas autônomas. Essa narrativa, embora libertadora contra os dogmas teológicos e o mecanicismo biológico, partilhava de uma imensa cegueira eurocêntrica: ela supunha que todos os seres humanos partiam do mesmo ponto de partida neutro no espaço público.
 

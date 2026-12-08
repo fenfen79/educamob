@@ -11,6 +11,9 @@ status_de_revisao: "Produzido"
 palavras_chave: ["Potenciação", "Notação Científica", "Expoentes", "Ordem de Grandeza", "Matemática Básica"]
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Iezzi, Gelson. Fundamentos de Matemática Elementar; Dante, Luiz Roberto. Matemática: Contexto e Aplicações."
 ---
+
+# Potenciação e Notação Científica
+
 ## Conceitos
 
 A potenciação, no contexto da matemática pura e aplicada, é fundamentalmente uma operação aritmética que denota a multiplicação sucessiva de fatores rigorosamente iguais. Historicamente, a notação moderna de expoentes começou a ganhar forma no século XVII com René Descartes, que utilizou os numerais sobrescritos para indicar potências, consolidando uma notação que até então era inconsistente e fragmentada. A definição primária e formal de uma potência de base real $a$ e expoente natural $n$ (com $n \ge 1$) é expressa pela relação algébrica $a^n = a \times a \times \dots \times a$, onde o fator $a$ se repete exatamente $n$ vezes no produto. O número $a$ assume a nomenclatura de "base" (o valor que será multiplicado), enquanto $n$ é designado como "expoente" (a contagem do número de vezes que a base figurará na multiplicação). Esta operação, apesar de sua aparente simplicidade algorítmica, atua como alicerce basilar para a estruturação de todo o cálculo exponencial e logarítmico, modelando matematicamente uma multiplicidade quase inexaurível de fenômenos do mundo natural, do crescimento desordenado de populações bacterianas à cinética do decaimento de isótopos radioativos instáveis.

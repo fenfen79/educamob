@@ -47,7 +47,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 33: As Raízes do Existencialismo: Kierkegaard e Sartre
+# As Raízes do Existencialismo: Kierkegaard e Sartre
 
 Durante séculos, a tradição filosófica ocidental privilegiou a Essência em detrimento da Existência concreta. Desde o Mundo das Ideias de Platão até o Sistema Absoluto de G. W. F. Hegel, a filosofia concebeu o ser humano a partir de categorias universais e abstratas: o homem definido como "animal racional", como "criatura feita à imagem e semelhança de Deus" ou como um momento transitório na marcha grandiosa do Espírito na História. Diante dessas imensas catedrais teóricas, a experiência real do indivíduo de carne e osso — suas dores singulares, suas dúvidas paralisantes, sua finitude mortal e o peso assustador de suas escolhas diárias — parecia dissolver-se como uma ilusão insignificante.
 

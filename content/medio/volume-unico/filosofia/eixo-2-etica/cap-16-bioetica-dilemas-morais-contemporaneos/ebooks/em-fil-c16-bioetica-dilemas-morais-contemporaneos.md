@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 16: Bioética e Dilemas Morais Contemporâneos
+# Bioética e Dilemas Morais Contemporâneos
 
 Nas últimas décadas do século XX e nas primeiras do século XXI, o desenvolvimento vertiginoso das ciências biomédicas e da computação transformou de maneira irreversível as fronteiras da existência humana. Tecnologias como a fertilização *in vitro*, o sequenciamento do genoma humano, a edição genética precisa, os suportes artificiais avançados de vida em unidades de terapia intensiva e a inteligência artificial preditiva concederam à espécie humana um poder sem precedentes: a capacidade deliberada de intervir na origem, na modelagem biológica e no término da própria vida.
 

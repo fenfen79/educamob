@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 34: Simone de Beauvoir e a Filosofia Feminista da Liberdade
+# Simone de Beauvoir e a Filosofia Feminista da Liberdade
 
 Ao longo de mais de dois milênios de história da filosofia ocidental, os grandes pensadores — quase sem exceção homens pertencentes às elites dominantes — dedicaram-se a justificar a subordinação social e política das mulheres com base em supostas "leis naturais" ou "desígnios divinos". Para Aristóteles, a fêmea humana era definida como um "macho mutilado ou imperfeito", cuja racionalidade incompleta a confinava naturalmente ao espaço doméstico sob a tutela do pai ou marido; para São Tomás de Aquino, a mulher era um "ser falhado e acidental"; para Jean-Jacques Rousseau em *Emílio*, a educação da mulher deveria ser inteiramente voltada para agradar, servir e obedecer ao homem.
 

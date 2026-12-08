@@ -1,0 +1,122 @@
+Total validados com sucesso: 44
+Erros encontrados em 10 arquivos:
+--- ef06ma07.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. YAML Incompleto: Faltando o campo obrigatório 'unidade_temática:' no frontmatter.
+  2. YAML Incompleto: Faltando o campo obrigatório 'pré-requisitos:' no frontmatter.
+  3. YAML Incompleto: Faltando o campo obrigatório 'nível_dificuldade:' no frontmatter.
+  4. YAML Incompleto: Faltando o campo obrigatório 'tempo_estimado_de_leitura:' no frontmatter.
+  5. YAML Incompleto: Faltando o campo obrigatório 'status_de_revisao:' no frontmatter.
+  6. YAML Incompleto: Faltando o campo obrigatório 'palavras_chave:' no frontmatter.
+  7. YAML Incompleto: Faltando o campo obrigatório 'fonte_bibliografica:' no frontmatter.
+  8. Seção obrigatória ausente no E-book: '## Conceitos'.
+  9. Seção obrigatória ausente no E-book: '## Exemplos (Na Prática)'.
+  10. Seção obrigatória ausente no E-book: '## Erros Comuns'.
+  11. Seção obrigatória ausente no E-book: '## Conexões Interdisciplinares'.
+  12. Seção obrigatória ausente no E-book: '## Resumo para Revisão'.
+  13. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Gabarito:'.
+  14. Fontes Insuficientes: O E-book listou apenas 1 referências. A regra da skill E-book Creator exige no mínimo 5 fontes bibliográficas distintas.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma07-exercicios.md ---
+[ERRO GRAVE] O arquivo passou na validação, mas houve falha ao salvar em content/fundamental-2/6-ano/matematica\cap-04-fracoes-reta-numerica\ebooks\ef06ma07-exercicios.md. Detalhes: [WinError 32] O arquivo já está sendo usado por outro processo
+
+--- ef06ma22.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. YAML Incompleto: Faltando o campo obrigatório 'tempo_estimado_de_leitura:' no frontmatter.
+  2. YAML Incompleto: Faltando o campo obrigatório 'status_de_revisao:' no frontmatter.
+  3. Seção obrigatória ausente no E-book: '## Conceitos'.
+  4. Seção obrigatória ausente no E-book: '## Exemplos (Na Prática)'.
+  5. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Teste Seus Conhecimentos'.
+  6. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Gabarito:'.
+  7. Violação de Teoria Pura: Encontrado o termo de exercício proibido '<!-- tipo:'.
+  8. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 578 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+  9. Fontes Insuficientes: O E-book listou apenas 1 referências. A regra da skill E-book Creator exige no mínimo 5 fontes bibliográficas distintas.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma23.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. YAML Incompleto: Faltando o campo obrigatório 'tempo_estimado_de_leitura:' no frontmatter.
+  2. YAML Incompleto: Faltando o campo obrigatório 'status_de_revisao:' no frontmatter.
+  3. Seção obrigatória ausente no E-book: '## Conceitos'.
+  4. Seção obrigatória ausente no E-book: '## Exemplos (Na Prática)'.
+  5. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Teste Seus Conhecimentos'.
+  6. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Gabarito:'.
+  7. Violação de Teoria Pura: Encontrado o termo de exercício proibido '<!-- tipo:'.
+  8. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 561 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+  9. Fontes Insuficientes: O E-book listou apenas 1 referências. A regra da skill E-book Creator exige no mínimo 5 fontes bibliográficas distintas.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma24.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 1096 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+  2. Fontes Insuficientes: O E-book listou apenas 4 referências. A regra da skill E-book Creator exige no mínimo 5 fontes bibliográficas distintas.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma25.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. YAML Incompleto: Faltando o campo obrigatório 'tempo_estimado_de_leitura:' no frontmatter.
+  2. YAML Incompleto: Faltando o campo obrigatório 'status_de_revisao:' no frontmatter.
+  3. Seção obrigatória ausente no E-book: '## Conceitos'.
+  4. Seção obrigatória ausente no E-book: '## Exemplos (Na Prática)'.
+  5. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Teste Seus Conhecimentos'.
+  6. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Gabarito:'.
+  7. Violação de Teoria Pura: Encontrado o termo de exercício proibido '<!-- tipo:'.
+  8. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 558 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+  9. Fontes Insuficientes: O E-book listou apenas 1 referências. A regra da skill E-book Creator exige no mínimo 5 fontes bibliográficas distintas.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma26.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. YAML Incompleto: Faltando o campo obrigatório 'tempo_estimado_de_leitura:' no frontmatter.
+  2. YAML Incompleto: Faltando o campo obrigatório 'status_de_revisao:' no frontmatter.
+  3. Seção obrigatória ausente no E-book: '## Conceitos'.
+  4. Seção obrigatória ausente no E-book: '## Exemplos (Na Prática)'.
+  5. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Teste Seus Conhecimentos'.
+  6. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Gabarito:'.
+  7. Violação de Teoria Pura: Encontrado o termo de exercício proibido '<!-- tipo:'.
+  8. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 627 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+  9. Fontes Insuficientes: O E-book listou apenas 1 referências. A regra da skill E-book Creator exige no mínimo 5 fontes bibliográficas distintas.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma27.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. YAML Incompleto: Faltando o campo obrigatório 'tempo_estimado_de_leitura:' no frontmatter.
+  2. YAML Incompleto: Faltando o campo obrigatório 'status_de_revisao:' no frontmatter.
+  3. Seção obrigatória ausente no E-book: '## Conceitos'.
+  4. Seção obrigatória ausente no E-book: '## Exemplos (Na Prática)'.
+  5. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Teste Seus Conhecimentos'.
+  6. Violação de Teoria Pura: Encontrado o termo de exercício proibido 'Gabarito:'.
+  7. Violação de Teoria Pura: Encontrado o termo de exercício proibido '<!-- tipo:'.
+  8. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 581 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+  9. Fontes Insuficientes: O E-book listou apenas 1 referências. A regra da skill E-book Creator exige no mínimo 5 fontes bibliográficas distintas.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma28.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 1146 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+
+--- ef06ma29.md ---
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+
+  1. Densidade Insuficiente (Ensino Fundamental): O E-book possui apenas 989 palavras. A regra da skill E-book Creator exige no mínimo 2000 palavras para esta etapa de ensino.
+
+O arquivo temporário NÃO foi salvo no destino. Corrija o rascunho e tente novamente.
+

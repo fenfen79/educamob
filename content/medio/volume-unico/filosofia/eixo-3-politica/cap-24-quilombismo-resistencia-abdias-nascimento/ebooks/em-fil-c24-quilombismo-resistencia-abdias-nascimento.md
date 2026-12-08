@@ -52,7 +52,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 24: O Quilombismo e a Resistência Negra: Abdias do Nascimento
+# O Quilombismo e a Resistência Negra: Abdias do Nascimento
 
 A historiografia oficial e a filosofia eurocêntrica brasileira tradicionalmente retrataram a população negra escravizada sob duas óticas reducionistas e desumanizadoras: ora como vítimas passivas e resignadas que aceitavam pacificamente o cativeiro nas senzalas até a suposta generosidade imperial da Princesa Isabel em 1888, ora como forças puramente braçais e desprovidas de projeto político e intelectual autônomo. Contra essa narrativa colonial de apagamento ergueu-se uma das mais monumentais trajetórias intelectuais e políticas das Américas: a de **Abdias do Nascimento** (1914-2011).
 

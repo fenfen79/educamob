@@ -204,7 +204,7 @@ e) I, II e III.
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** C
 **Resolução:** O conjunto $A$ é constituído pelos seguintes quatro elementos: o número 3, o número 5, o conjunto $\{7\}$ e o número 9. A relação de pertinência ($\in$) conecta um elemento a um conjunto, enquanto a inclusão ($\subset$) conecta um conjunto a outro. Como 3 e 5 são elementos de $A$, o conjunto formado por eles é subconjunto de $A$, ou seja, $\{3, 5\} \subset A$. As demais alternativas erram porque: $7 \notin A$ (o elemento é $\{7\}$); $\{7\} \not\subset A$ (pois $7 \notin A$); $\{9\} \notin A$ (o elemento é 9, não $\{9\}$); e $\emptyset \notin A$ (o vazio é subconjunto, não elemento de $A$).
 
 **Questão 2**
@@ -280,7 +280,7 @@ e) I, II e III.
 **Resolução:** Para encontrar os associados que praticam exclusivamente voleibol, desconta-se a intersecção do total de praticantes da modalidade: $n(V \text{ apenas}) = n(V) - n(F \cap V) = 40 - 18 = 22$ associados.
 
 **Questão 20**
-**Gabarito:** b
+**Gabarito:** C
 **Resolução:** A proposição I é verdadeira, pois se todos os elementos de $A$ pertencem a $B$, a região comum a ambos é o próprio conjunto $A$. A proposição II é verdadeira, pois a união de qualquer conjunto com o vazio não acrescenta elementos ($A \cup \emptyset = A$) e não há elementos comuns entre $A$ e o vazio ($A \cap \emptyset = \emptyset$). A proposição III é falsa, pois a diferença de conjuntos não é comutativa ($A - B \ne B - A$ em termos gerais). Logo, apenas I e II estão corretas.
 
 ## Nível Intermediário (Questões 21-40)<!-- id: q21 | tipo: multipla-escolha | habilidade: EM13MAT301 | dificuldade: intermediario | objeto: teoria-dos-conjuntos -->
@@ -1062,7 +1062,7 @@ e) 40%
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** d
+**Gabarito:** B
 - **Etapa 1:** Modelagem do problema e identificação das variáveis: O total de linhagens é $n(U) = 200$. Como 20 não são sensíveis a nenhum antibiótico, o número de linhagens sensíveis a pelo menos um antibiótico é $n(A \cup B \cup C) = 200 - 20 = 180$. Sejam $x$ a quantidade de linhagens com sensibilidade a exatamente 1 antibiótico, $y$ a quantidade com sensibilidade a exatamente 2 antibióticos e $z$ a quantidade com sensibilidade aos 3 antibióticos simultaneamente. Do enunciado, $z = 15$.
 - **Etapa 2:** Resolução algébrica e conclusão: Na partição das regiões de Venn, temos $x + y + z = n(A \cup B \cup C) = 180$ e $n(A) + n(B) + n(C) = x + 2y + 3z$. Sabendo que $n(A) + n(B) + n(C) = 110 + 100 + 90 = 300$, subtraímos a primeira equação da segunda: $(x + 2y + 3z) - (x + y + z) = y + 2z = 300 - 180 = 120$. Como $z = 15$, temos $y + 2(15) = 120 \implies y = 90$. Substituindo na primeira equação: $x + 90 + 15 = 180 \implies x = 75$.
 
@@ -1172,7 +1172,7 @@ e) 40%
 - **Etapa 2:** Cálculo de $n(B)$ e do produto cartesiano: Como $A \cap B = \emptyset$ e $A \cup B = C$, os conjuntos $A$ e $B$ constituem uma partição de $C$, implicando que $n(C) = n(A) + n(B)$. Assim, $n(B) = 13 - 7 = 6$. A cardinalidade do produto cartesiano é dada pelo produto das cardinalidades: $n(A \times B) = n(A) \cdot n(B) = 7 \times 6 = 42$.
 
 **Questão 60**
-**Gabarito:** a
+**Gabarito:** A
 - **Etapa 1:** Cálculo da intersecção tripla via Princípio da Inclusão-Exclusão: O universo corresponde a 100%. Como 10% não aplicam em nenhuma modalidade, a união é $n(V \cup S \cup G) = 100\% - 10\% = 90\%$. Aplicando a fórmula geral: $90\% = 55\% + 50\% + 45\% - (30\% + 25\% + 20\%) + n(V \cap S \cap G) \implies 90\% = 150\% - 75\% + n(V \cap S \cap G) \implies 90\% = 75\% + n(V \cap S \cap G) \implies n(V \cap S \cap G) = 15\%$.
 - **Etapa 2:** Cálculo dos investidores que aplicam em exatamente duas modalidades: Descontando a intersecção tripla de cada intersecção dupla, temos: Fundos Verdes e Títulos Sociais exclusivamente = $30\% - 15\% = 15\%$; Fundos Verdes e Governança Ética exclusivamente = $25\% - 15\% = 10\%$; Títulos Sociais e Governança Ética exclusivamente = $20\% - 15\% = 5\%$. Somando essas regiões exclusivas: $15\% + 10\% + 5\% = 30\%$.
 

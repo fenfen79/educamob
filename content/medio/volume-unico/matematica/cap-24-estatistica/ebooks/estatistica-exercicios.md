@@ -260,7 +260,7 @@ e) A média aritmética é inferior à moda e à mediana das notas.
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** A
 **Resolução:** A variável "tipo sanguíneo" expressa uma qualidade ou atributo biológico não numérico (categorias A, B, AB e O). Além disso, não há qualquer hierarquia, ordenação de valor ou gradação própria entre as categorias sanguíneas, caracterizando-a estritamente como qualitativa nominal.
 
 **Questão 2**
@@ -362,7 +362,7 @@ $\frac{90}{300} = \frac{9}{30} = \frac{3}{10} = 0,30 = 30\%$.
 $\theta = 45\% \times 360^\circ = 0,45 \times 360^\circ = 162^\circ$.
 
 **Questão 20**
-**Gabarito:** D
+**Gabarito:** B
 **Resolução:** O rol ordenado das notas é: 60, 70, 70, 80, 100.
 1. Mediana ($Md$): sendo $n = 5$ ímpar, é o 3º termo: $Md = 70$.
 2. Moda ($Mo$): termo de maior repetição: $Mo = 70$.
@@ -637,7 +637,7 @@ e) $5,0\%$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** e
+**Gabarito:** E
 **Resolução:** 
 Determinam-se inicialmente os pontos médios ($x_i$) de cada classe:
 - Para $[40, 50)$: $x_1 = \frac{40 + 50}{2} = 45$
@@ -922,7 +922,7 @@ $s_Y = |a| \cdot s_X = 1,8 \times 2,0^\circ\text{C} = 3,6^\circ\text{F}$
 Portanto, a nova média é $77,0^\circ\text{F}$ e o novo desvio padrão é $3,6^\circ\text{F}$.
 
 **Questão 40**
-**Gabarito:** e
+**Gabarito:** E
 **Resolução:** 
 Determinam-se os valores padronizados de Z para as tolerâncias de refugo:
 - Para o limite inferior ($x_1 = 494\text{ mL}$):
@@ -1162,7 +1162,7 @@ e) $b = 0,036\text{ mm/h}$, $e = +0,10\text{ mm}$ e $R^2 = 0,81$.
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** b
+**Gabarito:** B
 - **Etapa 1:** Identificação dos parâmetros da nova distribuição descalibrada ($\mu' = 252,5\text{ mg}$ e $\sigma = 5\text{ mg}$) e padronização dos limites de especificação $[240\text{ mg}, 260\text{ mg}]$ em escores-Z:
   $Z_{inf} = \frac{240 - 252,5}{5} = \frac{-12,5}{5} = -2,5$
   $Z_{sup} = \frac{260 - 252,5}{5} = \frac{7,5}{5} = +1,5$
@@ -1316,7 +1316,7 @@ e) $b = 0,036\text{ mm/h}$, $e = +0,10\text{ mm}$ e $R^2 = 0,81$.
 - **Etapa 2:** Análise geométrica de coincidência das retas no plano $(x, y)$. Isolando $y$ na Reta II ($\hat{x} = a_2 + b_2 y \implies y = -\frac{a_2}{b_2} + \frac{1}{b_2} x$), sua inclinação angular torna-se $\frac{1}{b_2}$. Para que coincida com a inclinação $b_1$ da Reta I, é necessário que $b_1 = \frac{1}{b_2} \iff b_1 \cdot b_2 = 1 \iff r^2 = 1 \iff |r| = 1$. Logo, as retas coincidem se, e somente se, houver correlação linear perfeita. Portanto, a alternativa correta é a E.
 
 **Questão 60**
-**Gabarito:** B
+**Gabarito:** A
 - **Etapa 1:** Determinação analítica da reta de regressão por MQO ($\hat{y} = a + bx$):
   $b = r \cdot \frac{s_y}{s_x} = 0,90 \times \frac{1,0}{25} = 0,036\text{ mm/h}$.
   $a = \bar{y} - b\bar{x} = 6,0 - 0,036(150) = 6,0 - 5,40 = 0,60\text{ mm} \implies \hat{y} = 0,036x + 0,60$.

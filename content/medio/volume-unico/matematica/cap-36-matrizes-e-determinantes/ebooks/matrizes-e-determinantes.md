@@ -12,6 +12,8 @@ palavras_chave: ["Matrizes", "Determinantes", "Sistemas Lineares", "Matriz Inver
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Fundamentos de Matemática Elementar; Álgebra Linear com Aplicações."
 ---
 
+# Matrizes, Determinantes e Sistemas Lineares
+
 ## Conceitos
 
 ### 36.1 Matrizes

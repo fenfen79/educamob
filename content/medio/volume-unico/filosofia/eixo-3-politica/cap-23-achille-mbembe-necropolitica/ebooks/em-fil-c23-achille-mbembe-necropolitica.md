@@ -52,7 +52,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 23: Achille Mbembe e a Necropolítica
+# Achille Mbembe e a Necropolítica
 
 A filosofia política ocidental consolidou a concepção de soberania a partir do paradigma da razão iluminista e da proteção jurídica: ser soberano, na tradição que vai de Thomas Hobbes a Immanuel Kant e Jürgen Habermas, significava instituir a ordem legal que resguarda a vida e os direitos dos cidadãos contra a barbárie. No final do século XX, Michel Foucault introduziu a noção de biopoder, definindo a governança moderna pela fórmula do "fazer viver e deixar morrer" — a gestão tecnocientífica da saúde e da longevidade da população.
 

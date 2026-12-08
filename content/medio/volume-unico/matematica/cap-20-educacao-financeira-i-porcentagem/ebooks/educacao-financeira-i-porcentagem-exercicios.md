@@ -202,7 +202,7 @@ e) 84 reais
 ## Gabaritos e Resoluções (Básico)
 
 **Questão 1**
-**Gabarito:** b
+**Gabarito:** B
 **Resolução:** A taxa percentual de $28\%$ representa a fração centesimal $\frac{28}{100}$. Para transformá-la em uma fração irredutível, divide-se o numerador e o denominador pelo máximo divisor comum ($\text{MDC}(28, 100) = 4$):
 $$
 \frac{28 \div 4}{100 \div 4} = \frac{7}{25}
@@ -388,7 +388,7 @@ $$
 Aplicar um aumento de apenas $20\%$ sobre 400 reais elevaria o preço para apenas 480 reais ($400 + 80$), não atingindo a meta de 500 reais. É necessário um reajuste de $25\%$.
 
 **Questão 20**
-**Gabarito:** d
+**Gabarito:** D
 **Resolução:** Para apurar a parcela monetária correspondente à carga tributária aproximada de $14\%$ embutida no valor total da compra de 500 reais, multiplica-se a base pela alíquota:
 $$
 \text{Valor dos Tributos} = 500 \times \frac{14}{100} = 500 \times 0,14 = 70\text{ reais}
@@ -580,7 +580,7 @@ e) $25,00\%$
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** e
+**Gabarito:** A
 **Resolução:**
 1. O reajuste inicial foi um aumento de $25\%$, cujo fator de capitalização correspondente é $F_1 = 1 + 0,25 = 1,25$.
 2. O segundo movimento foi um desconto de $20\%$, cujo fator de redução é $F_2 = 1 - 0,20 = 0,80$.
@@ -785,7 +785,7 @@ $$1,50 \cdot 1,30 = 1,95$$
 $$i_{global} = 1,95 - 1 = 0,95 = 95\%$$
 
 **Questão 40**
-**Gabarito:** a
+**Gabarito:** C
 **Resolução:**
 1. Após a queda de $30\%$ no primeiro mês, o saldo do fundo passou a:
 $$S_1 = 10000 \cdot (1 - 0,30) = 10000 \cdot 0,70 = 7000\text{ reais}$$
@@ -980,7 +980,7 @@ e) Arrecadação cumulativa de 25.000 reais (10,00% do preço final) e não cumu
 ## Gabaritos e Resoluções (Difícil)
 
 **Questão 41**
-**Gabarito:** c
+**Gabarito:** D
 - **Etapa 1:** Identificação da sistemática de apuração tributária não cumulativa e cálculo dos créditos e débitos fiscais. No regime não cumulativo, o contribuinte credita-se do valor incidente na aquisição e debita o imposto devido na operação de saída. Para o lote adquirido por 200.000 reais, os créditos fiscais constituídos pela distribuidora são:
   - Crédito de ICMS ($18\%$): $0,18 \cdot 200.000 = 36.000\text{ reais}$.
   - Crédito de PIS/COFINS ($9,25\%$): $0,0925 \cdot 200.000 = 18.500\text{ reais}$.

@@ -11,7 +11,7 @@ status_de_revisao: "Produzido"
 palavras_chave: ["Ciclo Trigonométrico", "Seno", "Cosseno", "Tangente", "Radianos", "Arcos Côngruos"]
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); Fundamentos de Matemática Elementar (Iezzi)"
 ---
-# Capítulo 30: O Ciclo Trigonométrico
+# O Ciclo Trigonométrico
 
 ## Conceitos
 

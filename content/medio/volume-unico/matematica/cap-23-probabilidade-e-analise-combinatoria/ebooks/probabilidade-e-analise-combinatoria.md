@@ -12,6 +12,8 @@ palavras_chave: ["Probabilidade", "Análise Combinatória", "Permutação", "Arr
 fonte_bibliografica: "Base Nacional Comum Curricular (BNCC); HAZZAN, Samuel; MORGADO, Augusto Cesar; DANTE, Luiz Roberto; IEZZI, Gelson"
 ---
 
+# Probabilidade e Análise Combinatória
+
 ## Conceitos
 
 A Probabilidade e a Análise Combinatória representam dois dos pilares mais fundamentais e interconectados da matemática moderna, oferecendo o arcabouço teórico para a quantificação da incerteza e a contagem estruturada de possibilidades. Historicamente forjadas a partir de investigações sobre jogos de azar por expoentes como Pierre de Fermat e Blaise Pascal no século XVII, estas disciplinas evoluíram para sustentar campos como a estatística inferencial, a teoria da informação, a criptografia, a mecânica quântica e a inteligência artificial. Para compreender a essência do acaso, é imperativo primeiro dominar a arte da contagem, uma vez que a probabilidade, em sua concepção clássica, repousa sobre a razão cardinal entre o que desejamos observar e o que é globalmente possível de ocorrer.

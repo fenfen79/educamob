@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 18: A Invenção da Política Moderna: O Realismo de Maquiavel
+# A Invenção da Política Moderna: O Realismo de Maquiavel
 
 Até o início do século XVI, o pensamento político ocidental esteve intrinsecamente subordinado à moral religiosa ou à metafísica especulativa. Desde a pólis grega — onde a política era concebida por Platão e Aristóteles como o cultivo da virtude e a realização do Bem Supremo — até a Idade Média cristã — onde autores como Santo Agostinho e São Tomás de Aquino subordinavam o poder temporal dos reis à autoridade espiritual da Igreja e à Providência Divina —, a política era pensada a partir de um dever-ser idealizado. Governar era conduzir a comunidade à salvação eterna ou à perfeição moral, cabendo ao governante ser o espelho da santidade, da caridade e da piedade cristã.
 

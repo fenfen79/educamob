@@ -1,0 +1,4263 @@
+{
+  "total_arquivos": 120,
+  "total_teoria": 60,
+  "total_exercicios": 60,
+  "teoria": [
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c01-obj1-biologia-metodo-cientifico-organizacao.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-01-biologia-metodo-cientifico-organizacao\\ebooks\\em-bio-c01-obj1-biologia-metodo-cientifico-organizacao.md",
+      "capitulo": 1,
+      "slug": "biologia-metodo-cientifico-organizacao",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3212,
+        "flesch_score": 2.9,
+        "media_palavras_sentenca": 22.2,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 2.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c02-obj1-bioquimica-agua-sais-minerais.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-02-bioquimica-agua-sais-minerais\\ebooks\\em-bio-c02-obj1-bioquimica-agua-sais-minerais.md",
+      "capitulo": 2,
+      "slug": "bioquimica-agua-sais-minerais",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3400,
+        "flesch_score": 11.4,
+        "media_palavras_sentenca": 21.1,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 11.4 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c03-obj1-bioquimica-carboidratos-lipidios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-03-bioquimica-carboidratos-lipidios\\ebooks\\em-bio-c03-obj1-bioquimica-carboidratos-lipidios.md",
+      "capitulo": 3,
+      "slug": "bioquimica-carboidratos-lipidios",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3576,
+        "flesch_score": 4.3,
+        "media_palavras_sentenca": 20.5,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 4.3 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c04-obj1-bioquimica-proteinas-enzimas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-04-bioquimica-proteinas-enzimas\\ebooks\\em-bio-c04-obj1-bioquimica-proteinas-enzimas.md",
+      "capitulo": 4,
+      "slug": "bioquimica-proteinas-enzimas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3802,
+        "flesch_score": 5.4,
+        "media_palavras_sentenca": 20.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 5.4 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c05-obj1-acidos-nucleicos-dogma-central.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-05-acidos-nucleicos-dogma-central\\ebooks\\em-bio-c05-obj1-acidos-nucleicos-dogma-central.md",
+      "capitulo": 5,
+      "slug": "acidos-nucleicos-dogma-central",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4565,
+        "flesch_score": 19.9,
+        "media_palavras_sentenca": 21.5,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 19.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c06-obj1-vitaminas-nutricao-celular.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-06-vitaminas-nutricao-celular\\ebooks\\em-bio-c06-obj1-vitaminas-nutricao-celular.md",
+      "capitulo": 6,
+      "slug": "vitaminas-nutricao-celular",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3903,
+        "flesch_score": 3.1,
+        "media_palavras_sentenca": 23.1,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 3.1 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c07-obj1-origem-da-vida-evolucao-prebiotica.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-07-origem-da-vida-evolucao-prebiotica\\ebooks\\em-bio-c07-obj1-origem-da-vida-evolucao-prebiotica.md",
+      "capitulo": 7,
+      "slug": "origem-da-vida-evolucao-prebiotica",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4216,
+        "flesch_score": 5.6,
+        "media_palavras_sentenca": 26.5,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 5.6 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c08-obj1-organizacao-procariontes-eucariontes-virus.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-08-organizacao-procariontes-eucariontes-virus\\ebooks\\em-bio-c08-obj1-organizacao-procariontes-eucariontes-virus.md",
+      "capitulo": 8,
+      "slug": "organizacao-procariontes-eucariontes-virus",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4243,
+        "flesch_score": 5.5,
+        "media_palavras_sentenca": 20.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 5.5 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c09-obj1-membrana-plasmatica-permeabilidade.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-09-membrana-plasmatica-permeabilidade\\ebooks\\em-bio-c09-obj1-membrana-plasmatica-permeabilidade.md",
+      "capitulo": 9,
+      "slug": "membrana-plasmatica-permeabilidade",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4025,
+        "flesch_score": 4.9,
+        "media_palavras_sentenca": 22.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 4.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c10-obj1-transportes-membrana-osmose-difusao.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-10-transportes-membrana-osmose-difusao\\ebooks\\em-bio-c10-obj1-transportes-membrana-osmose-difusao.md",
+      "capitulo": 10,
+      "slug": "transportes-membrana-osmose-difusao",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4320,
+        "flesch_score": 11.9,
+        "media_palavras_sentenca": 21.5,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 11.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c11-obj1-sistema-endomembranoso-organelas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-11-sistema-endomembranoso-organelas\\ebooks\\em-bio-c11-obj1-sistema-endomembranoso-organelas.md",
+      "capitulo": 11,
+      "slug": "sistema-endomembranoso-organelas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3614,
+        "flesch_score": 2.3,
+        "media_palavras_sentenca": 21.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 2.3 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c12-obj1-citoesqueleto-peroxissomos-centriolos.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-12-citoesqueleto-peroxissomos-centriolos\\ebooks\\em-bio-c12-obj1-citoesqueleto-peroxissomos-centriolos.md",
+      "capitulo": 12,
+      "slug": "citoesqueleto-peroxissomos-centriolos",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4231,
+        "flesch_score": 5.2,
+        "media_palavras_sentenca": 22.7,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 5.2 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c13-obj1-bioenergetica-fotossintese-quimiossintese.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-13-bioenergetica-fotossintese-quimiossintese\\ebooks\\em-bio-c13-obj1-bioenergetica-fotossintese-quimiossintese.md",
+      "capitulo": 13,
+      "slug": "bioenergetica-fotossintese-quimiossintese",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4318,
+        "flesch_score": 20.3,
+        "media_palavras_sentenca": 22.1,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.3 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c14-obj1-bioenergetica-respiracao-fermentacao.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-14-bioenergetica-respiracao-fermentacao\\ebooks\\em-bio-c14-obj1-bioenergetica-respiracao-fermentacao.md",
+      "capitulo": 14,
+      "slug": "bioenergetica-respiracao-fermentacao",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4161,
+        "flesch_score": 15.6,
+        "media_palavras_sentenca": 21.6,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 15.6 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c15-obj1-nucleo-celular-cromossomos-cariotipo.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-15-nucleo-celular-cromossomos-cariotipo\\ebooks\\em-bio-c15-obj1-nucleo-celular-cromossomos-cariotipo.md",
+      "capitulo": 15,
+      "slug": "nucleo-celular-cromossomos-cariotipo",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4154,
+        "flesch_score": 10.0,
+        "media_palavras_sentenca": 20.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 10.0 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c16-obj1-ciclo-celular-mitose-cancer.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-16-ciclo-celular-mitose-cancer\\ebooks\\em-bio-c16-obj1-ciclo-celular-mitose-cancer.md",
+      "capitulo": 16,
+      "slug": "ciclo-celular-mitose-cancer",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4122,
+        "flesch_score": 20.0,
+        "media_palavras_sentenca": 22.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.0 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c17-obj1-meiose-crossing-over-gametogenese.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-17-meiose-crossing-over-gametogenese\\ebooks\\em-bio-c17-obj1-meiose-crossing-over-gametogenese.md",
+      "capitulo": 17,
+      "slug": "meiose-crossing-over-gametogenese",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3860,
+        "flesch_score": 14.7,
+        "media_palavras_sentenca": 21.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 14.7 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c18-obj1-embriologia-animal-anexos.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-18-embriologia-animal-anexos\\ebooks\\em-bio-c18-obj1-embriologia-animal-anexos.md",
+      "capitulo": 18,
+      "slug": "embriologia-animal-anexos",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5305,
+        "flesch_score": 6.8,
+        "media_palavras_sentenca": 21.2,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 6.8 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c19-obj1-histologia-epitelial-conjuntivo.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-19-histologia-epitelial-conjuntivo\\ebooks\\em-bio-c19-obj1-histologia-epitelial-conjuntivo.md",
+      "capitulo": 19,
+      "slug": "histologia-epitelial-conjuntivo",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5992,
+        "flesch_score": 0.0,
+        "media_palavras_sentenca": 19.1,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 0.0 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c20-obj1-histologia-muscular-nervoso.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-20-histologia-muscular-nervoso\\ebooks\\em-bio-c20-obj1-histologia-muscular-nervoso.md",
+      "capitulo": 20,
+      "slug": "histologia-muscular-nervoso",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5364,
+        "flesch_score": 12.4,
+        "media_palavras_sentenca": 19.5,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.4 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c21-obj1-taxonomia-reinos-cladistica.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-21-taxonomia-reinos-cladistica\\ebooks\\em-bio-c21-obj1-taxonomia-reinos-cladistica.md",
+      "capitulo": 21,
+      "slug": "taxonomia-reinos-cladistica",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4853,
+        "flesch_score": 15.2,
+        "media_palavras_sentenca": 18.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 15.2 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c22-obj1-virus-viroides-prions-viroses.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-22-virus-viroides-prions-viroses\\ebooks\\em-bio-c22-obj1-virus-viroides-prions-viroses.md",
+      "capitulo": 22,
+      "slug": "virus-viroides-prions-viroses",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4931,
+        "flesch_score": 16.3,
+        "media_palavras_sentenca": 18.6,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 16.3 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c23-obj1-bacterias-arqueas-bacterioses.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-23-bacterias-arqueas-bacterioses\\ebooks\\em-bio-c23-obj1-bacterias-arqueas-bacterioses.md",
+      "capitulo": 23,
+      "slug": "bacterias-arqueas-bacterioses",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5310,
+        "flesch_score": 2.6,
+        "media_palavras_sentenca": 22.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 2.6 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c24-obj1-protozoarios-protozooses.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-24-protozoarios-protozooses\\ebooks\\em-bio-c24-obj1-protozoarios-protozooses.md",
+      "capitulo": 24,
+      "slug": "protozoarios-protozooses",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5471,
+        "flesch_score": 7.0,
+        "media_palavras_sentenca": 19.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 7.0 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c25-obj1-algas-fungos-micoses.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-25-algas-fungos-micoses\\ebooks\\em-bio-c25-obj1-algas-fungos-micoses.md",
+      "capitulo": 25,
+      "slug": "algas-fungos-micoses",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6240,
+        "flesch_score": 3.8,
+        "media_palavras_sentenca": 22.1,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 3.8 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c26-obj1-botanica-briofitas-pteridofitas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-26-botanica-briofitas-pteridofitas\\ebooks\\em-bio-c26-obj1-botanica-briofitas-pteridofitas.md",
+      "capitulo": 26,
+      "slug": "botanica-briofitas-pteridofitas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4361,
+        "flesch_score": 11.1,
+        "media_palavras_sentenca": 20.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 11.1 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c27-obj1-botanica-gimnospermas-angiospermas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-27-botanica-gimnospermas-angiospermas\\ebooks\\em-bio-c27-obj1-botanica-gimnospermas-angiospermas.md",
+      "capitulo": 27,
+      "slug": "botanica-gimnospermas-angiospermas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4496,
+        "flesch_score": 14.2,
+        "media_palavras_sentenca": 21.5,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 14.2 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c28-obj1-anatomia-organografia-vegetal.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-28-anatomia-organografia-vegetal\\ebooks\\em-bio-c28-obj1-anatomia-organografia-vegetal.md",
+      "capitulo": 28,
+      "slug": "anatomia-organografia-vegetal",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5130,
+        "flesch_score": 11.0,
+        "media_palavras_sentenca": 21.7,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 11.0 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c29-obj1-fisiologia-vegetal-hormonios-movimentos.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-29-fisiologia-vegetal-hormonios-movimentos\\ebooks\\em-bio-c29-obj1-fisiologia-vegetal-hormonios-movimentos.md",
+      "capitulo": 29,
+      "slug": "fisiologia-vegetal-hormonios-movimentos",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5462,
+        "flesch_score": 24.7,
+        "media_palavras_sentenca": 21.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 24.7 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c30-obj1-zoologia-poriferos-cnidarios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-30-zoologia-poriferos-cnidarios\\ebooks\\em-bio-c30-obj1-zoologia-poriferos-cnidarios.md",
+      "capitulo": 30,
+      "slug": "zoologia-poriferos-cnidarios",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4574,
+        "flesch_score": 12.2,
+        "media_palavras_sentenca": 19.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.2 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c31-obj1-platelmintos-nematodeos-verminoses.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-31-platelmintos-nematodeos-verminoses\\ebooks\\em-bio-c31-obj1-platelmintos-nematodeos-verminoses.md",
+      "capitulo": 31,
+      "slug": "platelmintos-nematodeos-verminoses",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6051,
+        "flesch_score": 7.9,
+        "media_palavras_sentenca": 22.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 7.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c32-obj1-moluscos-anelideos.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-32-moluscos-anelideos\\ebooks\\em-bio-c32-obj1-moluscos-anelideos.md",
+      "capitulo": 32,
+      "slug": "moluscos-anelideos",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5202,
+        "flesch_score": 12.9,
+        "media_palavras_sentenca": 21.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c33-obj1-artropodes-sucesso-adaptativo.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-33-artropodes-sucesso-adaptativo\\ebooks\\em-bio-c33-obj1-artropodes-sucesso-adaptativo.md",
+      "capitulo": 33,
+      "slug": "artropodes-sucesso-adaptativo",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5040,
+        "flesch_score": 6.7,
+        "media_palavras_sentenca": 21.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 6.7 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c34-obj1-equinodermos-cordados-basais.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-34-equinodermos-cordados-basais\\ebooks\\em-bio-c34-obj1-equinodermos-cordados-basais.md",
+      "capitulo": 34,
+      "slug": "equinodermos-cordados-basais",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5442,
+        "flesch_score": 14.2,
+        "media_palavras_sentenca": 25.3,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 14.2 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c35-obj1-vertebrados-peixes-anfibios-repteis-aves-mamiferos.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-35-vertebrados-peixes-anfibios-repteis-aves-mamiferos\\ebooks\\em-bio-c35-obj1-vertebrados-peixes-anfibios-repteis-aves-mamiferos.md",
+      "capitulo": 35,
+      "slug": "vertebrados-peixes-anfibios-repteis-aves-mamiferos",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6857,
+        "flesch_score": 13.3,
+        "media_palavras_sentenca": 23.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 13.3 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c36-obj1-fisiologia-humana-digestao-nutricao.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-36-fisiologia-humana-digestao-nutricao\\ebooks\\em-bio-c36-obj1-fisiologia-humana-digestao-nutricao.md",
+      "capitulo": 36,
+      "slug": "fisiologia-humana-digestao-nutricao",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6038,
+        "flesch_score": 6.1,
+        "media_palavras_sentenca": 25.2,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 6.1 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c37-obj1-fisiologia-humana-respiracao-trocas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-37-fisiologia-humana-respiracao-trocas\\ebooks\\em-bio-c37-obj1-fisiologia-humana-respiracao-trocas.md",
+      "capitulo": 37,
+      "slug": "fisiologia-humana-respiracao-trocas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6094,
+        "flesch_score": 17.8,
+        "media_palavras_sentenca": 25.7,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 17.8 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c38-obj1-fisiologia-humana-circulacao-imunidade.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-38-fisiologia-humana-circulacao-imunidade\\ebooks\\em-bio-c38-obj1-fisiologia-humana-circulacao-imunidade.md",
+      "capitulo": 38,
+      "slug": "fisiologia-humana-circulacao-imunidade",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5960,
+        "flesch_score": 9.2,
+        "media_palavras_sentenca": 27.6,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 9.2 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c39-obj1-fisiologia-humana-excrecao-osmorregulacao.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-39-fisiologia-humana-excrecao-osmorregulacao\\ebooks\\em-bio-c39-obj1-fisiologia-humana-excrecao-osmorregulacao.md",
+      "capitulo": 39,
+      "slug": "fisiologia-humana-excrecao-osmorregulacao",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5032,
+        "flesch_score": 14.6,
+        "media_palavras_sentenca": 26.7,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 14.6 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c40-obj1-fisiologia-humana-nervoso-endocrino.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-40-fisiologia-humana-nervoso-endocrino\\ebooks\\em-bio-c40-obj1-fisiologia-humana-nervoso-endocrino.md",
+      "capitulo": 40,
+      "slug": "fisiologia-humana-nervoso-endocrino",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5656,
+        "flesch_score": 12.6,
+        "media_palavras_sentenca": 24.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.6 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c41-obj1-genetica-mendel-primeira-lei.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-41-genetica-mendel-primeira-lei\\ebooks\\em-bio-c41-obj1-genetica-mendel-primeira-lei.md",
+      "capitulo": 41,
+      "slug": "genetica-mendel-primeira-lei",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4393,
+        "flesch_score": 17.9,
+        "media_palavras_sentenca": 23.3,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 17.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c42-obj1-genetica-segunda-lei-interacoes-alelicas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-42-genetica-segunda-lei-interacoes-alelicas\\ebooks\\em-bio-c42-obj1-genetica-segunda-lei-interacoes-alelicas.md",
+      "capitulo": 42,
+      "slug": "genetica-segunda-lei-interacoes-alelicas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4103,
+        "flesch_score": 15.5,
+        "media_palavras_sentenca": 27.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 15.5 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c43-obj1-alelos-multiplos-grupos-sanguineos.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-43-alelos-multiplos-grupos-sanguineos\\ebooks\\em-bio-c43-obj1-alelos-multiplos-grupos-sanguineos.md",
+      "capitulo": 43,
+      "slug": "alelos-multiplos-grupos-sanguineos",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4461,
+        "flesch_score": 22.9,
+        "media_palavras_sentenca": 25.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 22.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c44-obj1-genetica-heranca-sexual-cromossomos.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-44-genetica-heranca-sexual-cromossomos\\ebooks\\em-bio-c44-obj1-genetica-heranca-sexual-cromossomos.md",
+      "capitulo": 44,
+      "slug": "genetica-heranca-sexual-cromossomos",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 7442,
+        "flesch_score": 15.4,
+        "media_palavras_sentenca": 21.2,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 15.4 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c45-obj1-ligacao-genica-linkage-mapeamento.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-45-ligacao-genica-linkage-mapeamento\\ebooks\\em-bio-c45-obj1-ligacao-genica-linkage-mapeamento.md",
+      "capitulo": 45,
+      "slug": "ligacao-genica-linkage-mapeamento",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4847,
+        "flesch_score": 26.1,
+        "media_palavras_sentenca": 19.2,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 26.1 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c46-obj1-interacao-genica-epistasia-poligenia.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-46-interacao-genica-epistasia-poligenia\\ebooks\\em-bio-c46-obj1-interacao-genica-epistasia-poligenia.md",
+      "capitulo": 46,
+      "slug": "interacao-genica-epistasia-poligenia",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3955,
+        "flesch_score": 19.4,
+        "media_palavras_sentenca": 18.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 19.4 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c47-obj1-mutacoes-genicas-cromossomicas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-47-mutacoes-genicas-cromossomicas\\ebooks\\em-bio-c47-obj1-mutacoes-genicas-cromossomicas.md",
+      "capitulo": 47,
+      "slug": "mutacoes-genicas-cromossomicas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5030,
+        "flesch_score": 16.7,
+        "media_palavras_sentenca": 18.6,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 16.7 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c48-obj1-biologia-molecular-dogma-central-regulacao.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-48-biologia-molecular-dogma-central-regulacao\\ebooks\\em-bio-c48-obj1-biologia-molecular-dogma-central-regulacao.md",
+      "capitulo": 48,
+      "slug": "biologia-molecular-dogma-central-regulacao",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5349,
+        "flesch_score": 12.1,
+        "media_palavras_sentenca": 21.7,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.1 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c49-obj1-engenharia-genetica-dna-recombinante-biotecnologia.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-49-engenharia-genetica-dna-recombinante-biotecnologia\\ebooks\\em-bio-c49-obj1-engenharia-genetica-dna-recombinante-biotecnologia.md",
+      "capitulo": 49,
+      "slug": "engenharia-genetica-dna-recombinante-biotecnologia",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5684,
+        "flesch_score": 20.3,
+        "media_palavras_sentenca": 23.2,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.3 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c50-obj1-biotecnologia-aplicada-transgenicos-crispr-bioetica.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-50-biotecnologia-aplicada-transgenicos-crispr-bioetica\\ebooks\\em-bio-c50-obj1-biotecnologia-aplicada-transgenicos-crispr-bioetica.md",
+      "capitulo": 50,
+      "slug": "biotecnologia-aplicada-transgenicos-crispr-bioetica",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6243,
+        "flesch_score": 11.4,
+        "media_palavras_sentenca": 23.9,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 11.4 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c51-obj1-origem-vida-teorias-evolutivas-lamarck-darwin.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-51-origem-vida-teorias-evolutivas-lamarck-darwin\\ebooks\\em-bio-c51-obj1-origem-vida-teorias-evolutivas-lamarck-darwin.md",
+      "capitulo": 51,
+      "slug": "origem-vida-teorias-evolutivas-lamarck-darwin",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5251,
+        "flesch_score": 14.1,
+        "media_palavras_sentenca": 24.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 14.1 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c52-obj1-teoria-sintetica-evolucao-neodarwinismo-fatores.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-52-teoria-sintetica-evolucao-neodarwinismo-fatores\\ebooks\\em-bio-c52-obj1-teoria-sintetica-evolucao-neodarwinismo-fatores.md",
+      "capitulo": 52,
+      "slug": "teoria-sintetica-evolucao-neodarwinismo-fatores",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 4374,
+        "flesch_score": 4.7,
+        "media_palavras_sentenca": 24.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 4.7 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c53-obj1-evidencias-evolucao-homologia-analogia-fosseis.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-53-evidencias-evolucao-homologia-analogia-fosseis\\ebooks\\em-bio-c53-obj1-evidencias-evolucao-homologia-analogia-fosseis.md",
+      "capitulo": 53,
+      "slug": "evidencias-evolucao-homologia-analogia-fosseis",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5259,
+        "flesch_score": 4.2,
+        "media_palavras_sentenca": 26.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 4.2 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c54-obj1-genetica-populacoes-equilibrio-hardy-weinberg.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-54-genetica-populacoes-equilibrio-hardy-weinberg\\ebooks\\em-bio-c54-obj1-genetica-populacoes-equilibrio-hardy-weinberg.md",
+      "capitulo": 54,
+      "slug": "genetica-populacoes-equilibrio-hardy-weinberg",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 3633,
+        "flesch_score": 19.0,
+        "media_palavras_sentenca": 18.1,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 19.0 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c55-obj1-especiacao-isolamento-reprodutivo-evolucao-humana.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-55-especiacao-isolamento-reprodutivo-evolucao-humana\\ebooks\\em-bio-c55-obj1-especiacao-isolamento-reprodutivo-evolucao-humana.md",
+      "capitulo": 55,
+      "slug": "especiacao-isolamento-reprodutivo-evolucao-humana",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5033,
+        "flesch_score": 9.9,
+        "media_palavras_sentenca": 25.1,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 9.9 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c56-obj1-ecologia-conceitos-fundamentais-cadeias-teias.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-56-ecologia-conceitos-fundamentais-cadeias-teias\\ebooks\\em-bio-c56-obj1-ecologia-conceitos-fundamentais-cadeias-teias.md",
+      "capitulo": 56,
+      "slug": "ecologia-conceitos-fundamentais-cadeias-teias",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 5104,
+        "flesch_score": 8.8,
+        "media_palavras_sentenca": 24.5,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 8.8 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c57-obj1-ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-57-ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo\\ebooks\\em-bio-c57-obj1-ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo.md",
+      "capitulo": 57,
+      "slug": "ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 7195,
+        "flesch_score": 10.4,
+        "media_palavras_sentenca": 24.6,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 10.4 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c58-obj1-dinamica-populacoes-relacoes-ecologicas.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-58-dinamica-populacoes-relacoes-ecologicas\\ebooks\\em-bio-c58-obj1-dinamica-populacoes-relacoes-ecologicas.md",
+      "capitulo": 58,
+      "slug": "dinamica-populacoes-relacoes-ecologicas",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6960,
+        "flesch_score": 6.3,
+        "media_palavras_sentenca": 21.8,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 6.3 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c59-obj1-sucessao-ecologica-biomas-brasileiros-mundiais.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-59-sucessao-ecologica-biomas-brasileiros-mundiais\\ebooks\\em-bio-c59-obj1-sucessao-ecologica-biomas-brasileiros-mundiais.md",
+      "capitulo": 59,
+      "slug": "sucessao-ecologica-biomas-brasileiros-mundiais",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6474,
+        "flesch_score": 12.6,
+        "media_palavras_sentenca": 23.4,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.6 (texto excessivamente rebuscado)."
+      ]
+    },
+    {
+      "tipo": "ebook_teorico",
+      "arquivo": "em-bio-c60-obj1-impactos-ambientais-crise-climatica-sustentabilidade.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-60-impactos-ambientais-crise-climatica-sustentabilidade\\ebooks\\em-bio-c60-obj1-impactos-ambientais-crise-climatica-sustentabilidade.md",
+      "capitulo": 60,
+      "slug": "impactos-ambientais-crise-climatica-sustentabilidade",
+      "score": 94,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_palavras": 6989,
+        "flesch_score": 13.7,
+        "media_palavras_sentenca": 24.0,
+        "tem_secao_exemplos": true,
+        "tem_exercicios_no_corpo": false
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 13.7 (texto excessivamente rebuscado)."
+      ]
+    }
+  ],
+  "exercicios": [
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c01-obj1-biologia-metodo-cientifico-organizacao-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-01-biologia-metodo-cientifico-organizacao\\ebooks\\em-bio-c01-obj1-biologia-metodo-cientifico-organizacao-exercicios.md",
+      "capitulo": 1,
+      "slug": "biologia-metodo-cientifico-organizacao",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 20.8,
+        "media_palavras_sentenca": 14.3,
+        "enunciado_medio_chars": 251.7,
+        "enunciado_max_chars": 495,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 67.4,
+        "alternativa_max_chars": 128,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c02-obj1-bioquimica-agua-sais-minerais-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-02-bioquimica-agua-sais-minerais\\ebooks\\em-bio-c02-obj1-bioquimica-agua-sais-minerais-exercicios.md",
+      "capitulo": 2,
+      "slug": "bioquimica-agua-sais-minerais",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 34.3,
+        "media_palavras_sentenca": 15.3,
+        "enunciado_medio_chars": 227.8,
+        "enunciado_max_chars": 485,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 69.2,
+        "alternativa_max_chars": 177,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 34.3 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c03-obj1-bioquimica-carboidratos-lipidios-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-03-bioquimica-carboidratos-lipidios\\ebooks\\em-bio-c03-obj1-bioquimica-carboidratos-lipidios-exercicios.md",
+      "capitulo": 3,
+      "slug": "bioquimica-carboidratos-lipidios",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 25.3,
+        "media_palavras_sentenca": 14.2,
+        "enunciado_medio_chars": 232.8,
+        "enunciado_max_chars": 481,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 65.8,
+        "alternativa_max_chars": 222,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 25.3 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c04-obj1-bioquimica-proteinas-enzimas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-04-bioquimica-proteinas-enzimas\\ebooks\\em-bio-c04-obj1-bioquimica-proteinas-enzimas-exercicios.md",
+      "capitulo": 4,
+      "slug": "bioquimica-proteinas-enzimas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 22.4,
+        "media_palavras_sentenca": 14.9,
+        "enunciado_medio_chars": 240.7,
+        "enunciado_max_chars": 499,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 67.9,
+        "alternativa_max_chars": 190,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 22.4 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c05-obj1-acidos-nucleicos-dogma-central-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-05-acidos-nucleicos-dogma-central\\ebooks\\em-bio-c05-obj1-acidos-nucleicos-dogma-central-exercicios.md",
+      "capitulo": 5,
+      "slug": "acidos-nucleicos-dogma-central",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 31.3,
+        "media_palavras_sentenca": 14.5,
+        "enunciado_medio_chars": 229.5,
+        "enunciado_max_chars": 447,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 59.8,
+        "alternativa_max_chars": 185,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 31.3 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c06-obj1-vitaminas-nutricao-celular-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-06-vitaminas-nutricao-celular\\ebooks\\em-bio-c06-obj1-vitaminas-nutricao-celular-exercicios.md",
+      "capitulo": 6,
+      "slug": "vitaminas-nutricao-celular",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 16.0,
+        "media_palavras_sentenca": 17.6,
+        "enunciado_medio_chars": 279.4,
+        "enunciado_max_chars": 490,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 97.6,
+        "alternativa_max_chars": 230,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 16.0 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c07-obj1-origem-da-vida-evolucao-prebiotica-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-07-origem-da-vida-evolucao-prebiotica\\ebooks\\em-bio-c07-obj1-origem-da-vida-evolucao-prebiotica-exercicios.md",
+      "capitulo": 7,
+      "slug": "origem-da-vida-evolucao-prebiotica",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 15.8,
+        "media_palavras_sentenca": 18.6,
+        "enunciado_medio_chars": 302.1,
+        "enunciado_max_chars": 494,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 102.9,
+        "alternativa_max_chars": 248,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 15.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c08-obj1-organizacao-procariontes-eucariontes-virus-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-08-organizacao-procariontes-eucariontes-virus\\ebooks\\em-bio-c08-obj1-organizacao-procariontes-eucariontes-virus-exercicios.md",
+      "capitulo": 8,
+      "slug": "organizacao-procariontes-eucariontes-virus",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 16.8,
+        "media_palavras_sentenca": 17.5,
+        "enunciado_medio_chars": 264.2,
+        "enunciado_max_chars": 477,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 100.0,
+        "alternativa_max_chars": 238,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 16.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c09-obj1-membrana-plasmatica-permeabilidade-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-09-membrana-plasmatica-permeabilidade\\ebooks\\em-bio-c09-obj1-membrana-plasmatica-permeabilidade-exercicios.md",
+      "capitulo": 9,
+      "slug": "membrana-plasmatica-permeabilidade",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 18.2,
+        "media_palavras_sentenca": 18.4,
+        "enunciado_medio_chars": 295.1,
+        "enunciado_max_chars": 474,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 102.4,
+        "alternativa_max_chars": 245,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 18.2 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c10-obj1-transportes-membrana-osmose-difusao-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-10-transportes-membrana-osmose-difusao\\ebooks\\em-bio-c10-obj1-transportes-membrana-osmose-difusao-exercicios.md",
+      "capitulo": 10,
+      "slug": "transportes-membrana-osmose-difusao",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 23.6,
+        "media_palavras_sentenca": 18.5,
+        "enunciado_medio_chars": 291.0,
+        "enunciado_max_chars": 483,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 102.2,
+        "alternativa_max_chars": 246,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 23.6 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c11-obj1-sistema-endomembranoso-organelas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-11-sistema-endomembranoso-organelas\\ebooks\\em-bio-c11-obj1-sistema-endomembranoso-organelas-exercicios.md",
+      "capitulo": 11,
+      "slug": "sistema-endomembranoso-organelas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 13.9,
+        "media_palavras_sentenca": 20.6,
+        "enunciado_medio_chars": 248.1,
+        "enunciado_max_chars": 469,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 108.2,
+        "alternativa_max_chars": 239,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 13.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c12-obj1-citoesqueleto-peroxissomos-centriolos-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-12-citoesqueleto-peroxissomos-centriolos\\ebooks\\em-bio-c12-obj1-citoesqueleto-peroxissomos-centriolos-exercicios.md",
+      "capitulo": 12,
+      "slug": "citoesqueleto-peroxissomos-centriolos",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 14.1,
+        "media_palavras_sentenca": 21.6,
+        "enunciado_medio_chars": 293.9,
+        "enunciado_max_chars": 478,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 103.2,
+        "alternativa_max_chars": 247,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 14.1 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c13-obj1-bioenergetica-fotossintese-quimiossintese-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-13-bioenergetica-fotossintese-quimiossintese\\ebooks\\em-bio-c13-obj1-bioenergetica-fotossintese-quimiossintese-exercicios.md",
+      "capitulo": 13,
+      "slug": "bioenergetica-fotossintese-quimiossintese",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 24.3,
+        "media_palavras_sentenca": 20.7,
+        "enunciado_medio_chars": 269.7,
+        "enunciado_max_chars": 477,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 99.3,
+        "alternativa_max_chars": 234,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 24.3 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c14-obj1-bioenergetica-respiracao-fermentacao-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-14-bioenergetica-respiracao-fermentacao\\ebooks\\em-bio-c14-obj1-bioenergetica-respiracao-fermentacao-exercicios.md",
+      "capitulo": 14,
+      "slug": "bioenergetica-respiracao-fermentacao",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 20.9,
+        "media_palavras_sentenca": 20.8,
+        "enunciado_medio_chars": 285.6,
+        "enunciado_max_chars": 497,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 92.8,
+        "alternativa_max_chars": 242,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c15-obj1-nucleo-celular-cromossomos-cariotipo-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-15-nucleo-celular-cromossomos-cariotipo\\ebooks\\em-bio-c15-obj1-nucleo-celular-cromossomos-cariotipo-exercicios.md",
+      "capitulo": 15,
+      "slug": "nucleo-celular-cromossomos-cariotipo",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 18.9,
+        "media_palavras_sentenca": 20.9,
+        "enunciado_medio_chars": 287.2,
+        "enunciado_max_chars": 494,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 88.7,
+        "alternativa_max_chars": 239,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 18.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c16-obj1-ciclo-celular-mitose-cancer-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-16-ciclo-celular-mitose-cancer\\ebooks\\em-bio-c16-obj1-ciclo-celular-mitose-cancer-exercicios.md",
+      "capitulo": 16,
+      "slug": "ciclo-celular-mitose-cancer",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 20.2,
+        "media_palavras_sentenca": 20.4,
+        "enunciado_medio_chars": 250.0,
+        "enunciado_max_chars": 490,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 83.9,
+        "alternativa_max_chars": 226,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.2 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c17-obj1-meiose-crossing-over-gametogenese-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-17-meiose-crossing-over-gametogenese\\ebooks\\em-bio-c17-obj1-meiose-crossing-over-gametogenese-exercicios.md",
+      "capitulo": 17,
+      "slug": "meiose-crossing-over-gametogenese",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 21.6,
+        "media_palavras_sentenca": 18.8,
+        "enunciado_medio_chars": 234.4,
+        "enunciado_max_chars": 485,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 74.9,
+        "alternativa_max_chars": 190,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 21.6 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c18-obj1-embriologia-animal-anexos-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-18-embriologia-animal-anexos\\ebooks\\em-bio-c18-obj1-embriologia-animal-anexos-exercicios.md",
+      "capitulo": 18,
+      "slug": "embriologia-animal-anexos",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 17.6,
+        "media_palavras_sentenca": 20.3,
+        "enunciado_medio_chars": 257.6,
+        "enunciado_max_chars": 480,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 71.8,
+        "alternativa_max_chars": 216,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 17.6 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c19-obj1-histologia-epitelial-conjuntivo-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-19-histologia-epitelial-conjuntivo\\ebooks\\em-bio-c19-obj1-histologia-epitelial-conjuntivo-exercicios.md",
+      "capitulo": 19,
+      "slug": "histologia-epitelial-conjuntivo",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 9.2,
+        "media_palavras_sentenca": 20.8,
+        "enunciado_medio_chars": 272.3,
+        "enunciado_max_chars": 496,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 85.8,
+        "alternativa_max_chars": 240,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 9.2 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c20-obj1-histologia-muscular-nervoso-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-20-histologia-muscular-nervoso\\ebooks\\em-bio-c20-obj1-histologia-muscular-nervoso-exercicios.md",
+      "capitulo": 20,
+      "slug": "histologia-muscular-nervoso",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 17.5,
+        "media_palavras_sentenca": 21.1,
+        "enunciado_medio_chars": 243.4,
+        "enunciado_max_chars": 447,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 83.3,
+        "alternativa_max_chars": 241,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 17.5 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c21-obj1-taxonomia-reinos-cladistica-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-21-taxonomia-reinos-cladistica\\ebooks\\em-bio-c21-obj1-taxonomia-reinos-cladistica-exercicios.md",
+      "capitulo": 21,
+      "slug": "taxonomia-reinos-cladistica",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 16.8,
+        "media_palavras_sentenca": 19.7,
+        "enunciado_medio_chars": 257.7,
+        "enunciado_max_chars": 473,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 93.3,
+        "alternativa_max_chars": 241,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 16.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c22-obj1-virus-viroides-prions-viroses-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-22-virus-viroides-prions-viroses\\ebooks\\em-bio-c22-obj1-virus-viroides-prions-viroses-exercicios.md",
+      "capitulo": 22,
+      "slug": "virus-viroides-prions-viroses",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 18.9,
+        "media_palavras_sentenca": 21.6,
+        "enunciado_medio_chars": 285.5,
+        "enunciado_max_chars": 486,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 104.8,
+        "alternativa_max_chars": 240,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 18.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c23-obj1-bacterias-arqueas-bacterioses-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-23-bacterias-arqueas-bacterioses\\ebooks\\em-bio-c23-obj1-bacterias-arqueas-bacterioses-exercicios.md",
+      "capitulo": 23,
+      "slug": "bacterias-arqueas-bacterioses",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 10.9,
+        "media_palavras_sentenca": 21.0,
+        "enunciado_medio_chars": 264.7,
+        "enunciado_max_chars": 444,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 99.7,
+        "alternativa_max_chars": 242,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 10.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c24-obj1-protozoarios-protozooses-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-24-protozoarios-protozooses\\ebooks\\em-bio-c24-obj1-protozoarios-protozooses-exercicios.md",
+      "capitulo": 24,
+      "slug": "protozoarios-protozooses",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 12.7,
+        "media_palavras_sentenca": 20.9,
+        "enunciado_medio_chars": 287.5,
+        "enunciado_max_chars": 497,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 104.6,
+        "alternativa_max_chars": 243,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.7 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c25-obj1-algas-fungos-micoses-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-25-algas-fungos-micoses\\ebooks\\em-bio-c25-obj1-algas-fungos-micoses-exercicios.md",
+      "capitulo": 25,
+      "slug": "algas-fungos-micoses",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 12.5,
+        "media_palavras_sentenca": 21.1,
+        "enunciado_medio_chars": 298.4,
+        "enunciado_max_chars": 440,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 93.0,
+        "alternativa_max_chars": 242,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 12.5 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c26-obj1-botanica-briofitas-pteridofitas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-26-botanica-briofitas-pteridofitas\\ebooks\\em-bio-c26-obj1-botanica-briofitas-pteridofitas-exercicios.md",
+      "capitulo": 26,
+      "slug": "botanica-briofitas-pteridofitas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 21.8,
+        "media_palavras_sentenca": 17.8,
+        "enunciado_medio_chars": 271.2,
+        "enunciado_max_chars": 392,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 82.2,
+        "alternativa_max_chars": 232,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 21.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c27-obj1-botanica-gimnospermas-angiospermas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-27-botanica-gimnospermas-angiospermas\\ebooks\\em-bio-c27-obj1-botanica-gimnospermas-angiospermas-exercicios.md",
+      "capitulo": 27,
+      "slug": "botanica-gimnospermas-angiospermas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 25.1,
+        "media_palavras_sentenca": 19.8,
+        "enunciado_medio_chars": 268.5,
+        "enunciado_max_chars": 460,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 96.4,
+        "alternativa_max_chars": 244,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 25.1 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c28-obj1-anatomia-organografia-vegetal-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-28-anatomia-organografia-vegetal\\ebooks\\em-bio-c28-obj1-anatomia-organografia-vegetal-exercicios.md",
+      "capitulo": 28,
+      "slug": "anatomia-organografia-vegetal",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 20.9,
+        "media_palavras_sentenca": 21.6,
+        "enunciado_medio_chars": 281.5,
+        "enunciado_max_chars": 435,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 103.9,
+        "alternativa_max_chars": 250,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c29-obj1-fisiologia-vegetal-hormonios-movimentos-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-29-fisiologia-vegetal-hormonios-movimentos\\ebooks\\em-bio-c29-obj1-fisiologia-vegetal-hormonios-movimentos-exercicios.md",
+      "capitulo": 29,
+      "slug": "fisiologia-vegetal-hormonios-movimentos",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 26.4,
+        "media_palavras_sentenca": 22.6,
+        "enunciado_medio_chars": 313.1,
+        "enunciado_max_chars": 475,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 99.7,
+        "alternativa_max_chars": 249,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 26.4 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c30-obj1-zoologia-poriferos-cnidarios-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-30-zoologia-poriferos-cnidarios\\ebooks\\em-bio-c30-obj1-zoologia-poriferos-cnidarios-exercicios.md",
+      "capitulo": 30,
+      "slug": "zoologia-poriferos-cnidarios",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 18.6,
+        "media_palavras_sentenca": 21.3,
+        "enunciado_medio_chars": 303.1,
+        "enunciado_max_chars": 490,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 94.0,
+        "alternativa_max_chars": 247,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 18.6 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c31-obj1-platelmintos-nematodeos-verminoses-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-31-platelmintos-nematodeos-verminoses\\ebooks\\em-bio-c31-obj1-platelmintos-nematodeos-verminoses-exercicios.md",
+      "capitulo": 31,
+      "slug": "platelmintos-nematodeos-verminoses",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 10.9,
+        "media_palavras_sentenca": 21.3,
+        "enunciado_medio_chars": 325.5,
+        "enunciado_max_chars": 475,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 120.1,
+        "alternativa_max_chars": 228,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 10.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c32-obj1-moluscos-anelideos-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-32-moluscos-anelideos\\ebooks\\em-bio-c32-obj1-moluscos-anelideos-exercicios.md",
+      "capitulo": 32,
+      "slug": "moluscos-anelideos",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 18.8,
+        "media_palavras_sentenca": 20.5,
+        "enunciado_medio_chars": 314.1,
+        "enunciado_max_chars": 484,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 103.2,
+        "alternativa_max_chars": 222,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 18.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c33-obj1-artropodes-sucesso-adaptativo-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-33-artropodes-sucesso-adaptativo\\ebooks\\em-bio-c33-obj1-artropodes-sucesso-adaptativo-exercicios.md",
+      "capitulo": 33,
+      "slug": "artropodes-sucesso-adaptativo",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 15.1,
+        "media_palavras_sentenca": 20.4,
+        "enunciado_medio_chars": 305.0,
+        "enunciado_max_chars": 482,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 103.0,
+        "alternativa_max_chars": 243,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 15.1 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c34-obj1-equinodermos-cordados-basais-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-34-equinodermos-cordados-basais\\ebooks\\em-bio-c34-obj1-equinodermos-cordados-basais-exercicios.md",
+      "capitulo": 34,
+      "slug": "equinodermos-cordados-basais",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 18.6,
+        "media_palavras_sentenca": 21.0,
+        "enunciado_medio_chars": 299.3,
+        "enunciado_max_chars": 490,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 106.5,
+        "alternativa_max_chars": 233,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 18.6 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c35-obj1-vertebrados-peixes-anfibios-repteis-aves-mamiferos-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-35-vertebrados-peixes-anfibios-repteis-aves-mamiferos\\ebooks\\em-bio-c35-obj1-vertebrados-peixes-anfibios-repteis-aves-mamiferos-exercicios.md",
+      "capitulo": 35,
+      "slug": "vertebrados-peixes-anfibios-repteis-aves-mamiferos",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 20.2,
+        "media_palavras_sentenca": 21.1,
+        "enunciado_medio_chars": 324.1,
+        "enunciado_max_chars": 473,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 101.8,
+        "alternativa_max_chars": 244,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.2 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c36-obj1-fisiologia-humana-digestao-nutricao-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-36-fisiologia-humana-digestao-nutricao\\ebooks\\em-bio-c36-obj1-fisiologia-humana-digestao-nutricao-exercicios.md",
+      "capitulo": 36,
+      "slug": "fisiologia-humana-digestao-nutricao",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 15.9,
+        "media_palavras_sentenca": 21.7,
+        "enunciado_medio_chars": 336.3,
+        "enunciado_max_chars": 494,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 107.0,
+        "alternativa_max_chars": 243,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 15.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c37-obj1-fisiologia-humana-respiracao-trocas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-37-fisiologia-humana-respiracao-trocas\\ebooks\\em-bio-c37-obj1-fisiologia-humana-respiracao-trocas-exercicios.md",
+      "capitulo": 37,
+      "slug": "fisiologia-humana-respiracao-trocas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 19.0,
+        "media_palavras_sentenca": 22.1,
+        "enunciado_medio_chars": 346.4,
+        "enunciado_max_chars": 485,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 107.5,
+        "alternativa_max_chars": 246,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 19.0 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c38-obj1-fisiologia-humana-circulacao-imunidade-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-38-fisiologia-humana-circulacao-imunidade\\ebooks\\em-bio-c38-obj1-fisiologia-humana-circulacao-imunidade-exercicios.md",
+      "capitulo": 38,
+      "slug": "fisiologia-humana-circulacao-imunidade",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 2,
+        "streak_letra": "E",
+        "etapas_resolucao": 20,
+        "flesch_score": 30.1,
+        "media_palavras_sentenca": 17.6,
+        "enunciado_medio_chars": 176.3,
+        "enunciado_max_chars": 313,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 91.9,
+        "alternativa_max_chars": 195,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 30.1 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c39-obj1-fisiologia-humana-excrecao-osmorregulacao-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-39-fisiologia-humana-excrecao-osmorregulacao\\ebooks\\em-bio-c39-obj1-fisiologia-humana-excrecao-osmorregulacao-exercicios.md",
+      "capitulo": 39,
+      "slug": "fisiologia-humana-excrecao-osmorregulacao",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 2,
+        "streak_letra": "E",
+        "etapas_resolucao": 20,
+        "flesch_score": 35.7,
+        "media_palavras_sentenca": 17.5,
+        "enunciado_medio_chars": 186.7,
+        "enunciado_max_chars": 290,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 85.4,
+        "alternativa_max_chars": 202,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 35.7 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c40-obj1-fisiologia-humana-nervoso-endocrino-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-40-fisiologia-humana-nervoso-endocrino\\ebooks\\em-bio-c40-obj1-fisiologia-humana-nervoso-endocrino-exercicios.md",
+      "capitulo": 40,
+      "slug": "fisiologia-humana-nervoso-endocrino",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 23.3,
+        "media_palavras_sentenca": 16.0,
+        "enunciado_medio_chars": 131.3,
+        "enunciado_max_chars": 191,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 78.5,
+        "alternativa_max_chars": 135,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 23.3 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c41-obj1-genetica-mendel-primeira-lei-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-41-genetica-mendel-primeira-lei\\ebooks\\em-bio-c41-obj1-genetica-mendel-primeira-lei-exercicios.md",
+      "capitulo": 41,
+      "slug": "genetica-mendel-primeira-lei",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 37.1,
+        "media_palavras_sentenca": 14.4,
+        "enunciado_medio_chars": 179.6,
+        "enunciado_max_chars": 313,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 79.3,
+        "alternativa_max_chars": 149,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 37.1 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c42-obj1-genetica-segunda-lei-interacoes-alelicas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-42-genetica-segunda-lei-interacoes-alelicas\\ebooks\\em-bio-c42-obj1-genetica-segunda-lei-interacoes-alelicas-exercicios.md",
+      "capitulo": 42,
+      "slug": "genetica-segunda-lei-interacoes-alelicas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 36.6,
+        "media_palavras_sentenca": 14.5,
+        "enunciado_medio_chars": 192.9,
+        "enunciado_max_chars": 367,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 86.8,
+        "alternativa_max_chars": 160,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 36.6 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c43-obj1-alelos-multiplos-grupos-sanguineos-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-43-alelos-multiplos-grupos-sanguineos\\ebooks\\em-bio-c43-obj1-alelos-multiplos-grupos-sanguineos-exercicios.md",
+      "capitulo": 43,
+      "slug": "alelos-multiplos-grupos-sanguineos",
+      "score": 100,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 53.4,
+        "media_palavras_sentenca": 14.1,
+        "enunciado_medio_chars": 171.5,
+        "enunciado_max_chars": 270,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 76.0,
+        "alternativa_max_chars": 164,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": []
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c44-obj1-genetica-heranca-sexual-cromossomos-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-44-genetica-heranca-sexual-cromossomos\\ebooks\\em-bio-c44-obj1-genetica-heranca-sexual-cromossomos-exercicios.md",
+      "capitulo": 44,
+      "slug": "genetica-heranca-sexual-cromossomos",
+      "score": 100,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 44.4,
+        "media_palavras_sentenca": 14.6,
+        "enunciado_medio_chars": 178.7,
+        "enunciado_max_chars": 326,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 81.7,
+        "alternativa_max_chars": 142,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": []
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c45-obj1-ligacao-genica-linkage-mapeamento-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-45-ligacao-genica-linkage-mapeamento\\ebooks\\em-bio-c45-obj1-ligacao-genica-linkage-mapeamento-exercicios.md",
+      "capitulo": 45,
+      "slug": "ligacao-genica-linkage-mapeamento",
+      "score": 100,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 43.2,
+        "media_palavras_sentenca": 13.2,
+        "enunciado_medio_chars": 172.1,
+        "enunciado_max_chars": 231,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 68.3,
+        "alternativa_max_chars": 100,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": []
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c46-obj1-interacao-genica-epistasia-poligenia-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-46-interacao-genica-epistasia-poligenia\\ebooks\\em-bio-c46-obj1-interacao-genica-epistasia-poligenia-exercicios.md",
+      "capitulo": 46,
+      "slug": "interacao-genica-epistasia-poligenia",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 38.3,
+        "media_palavras_sentenca": 12.5,
+        "enunciado_medio_chars": 163.5,
+        "enunciado_max_chars": 214,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 75.7,
+        "alternativa_max_chars": 112,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 38.3 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c47-obj1-mutacoes-genicas-cromossomicas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-47-mutacoes-genicas-cromossomicas\\ebooks\\em-bio-c47-obj1-mutacoes-genicas-cromossomicas-exercicios.md",
+      "capitulo": 47,
+      "slug": "mutacoes-genicas-cromossomicas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 25.5,
+        "media_palavras_sentenca": 15.7,
+        "enunciado_medio_chars": 158.6,
+        "enunciado_max_chars": 232,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 81.2,
+        "alternativa_max_chars": 121,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 25.5 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c48-obj1-biologia-molecular-dogma-central-regulacao-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-48-biologia-molecular-dogma-central-regulacao\\ebooks\\em-bio-c48-obj1-biologia-molecular-dogma-central-regulacao-exercicios.md",
+      "capitulo": 48,
+      "slug": "biologia-molecular-dogma-central-regulacao",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 27.6,
+        "media_palavras_sentenca": 17.1,
+        "enunciado_medio_chars": 166.6,
+        "enunciado_max_chars": 352,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 85.4,
+        "alternativa_max_chars": 160,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 27.6 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c49-obj1-engenharia-genetica-dna-recombinante-biotecnologia-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-49-engenharia-genetica-dna-recombinante-biotecnologia\\ebooks\\em-bio-c49-obj1-engenharia-genetica-dna-recombinante-biotecnologia-exercicios.md",
+      "capitulo": 49,
+      "slug": "engenharia-genetica-dna-recombinante-biotecnologia",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 31.2,
+        "media_palavras_sentenca": 17.1,
+        "enunciado_medio_chars": 176.0,
+        "enunciado_max_chars": 333,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 87.7,
+        "alternativa_max_chars": 171,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 31.2 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c50-obj1-biotecnologia-aplicada-transgenicos-crispr-bioetica-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-50-biotecnologia-aplicada-transgenicos-crispr-bioetica\\ebooks\\em-bio-c50-obj1-biotecnologia-aplicada-transgenicos-crispr-bioetica-exercicios.md",
+      "capitulo": 50,
+      "slug": "biotecnologia-aplicada-transgenicos-crispr-bioetica",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 19.1,
+        "media_palavras_sentenca": 19.2,
+        "enunciado_medio_chars": 203.7,
+        "enunciado_max_chars": 419,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 92.6,
+        "alternativa_max_chars": 186,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 19.1 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c51-obj1-origem-vida-teorias-evolutivas-lamarck-darwin-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-51-origem-vida-teorias-evolutivas-lamarck-darwin\\ebooks\\em-bio-c51-obj1-origem-vida-teorias-evolutivas-lamarck-darwin-exercicios.md",
+      "capitulo": 51,
+      "slug": "origem-vida-teorias-evolutivas-lamarck-darwin",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 22.9,
+        "media_palavras_sentenca": 19.6,
+        "enunciado_medio_chars": 206.7,
+        "enunciado_max_chars": 442,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 95.3,
+        "alternativa_max_chars": 225,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 22.9 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c52-obj1-teoria-sintetica-evolucao-neodarwinismo-fatores-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-52-teoria-sintetica-evolucao-neodarwinismo-fatores\\ebooks\\em-bio-c52-obj1-teoria-sintetica-evolucao-neodarwinismo-fatores-exercicios.md",
+      "capitulo": 52,
+      "slug": "teoria-sintetica-evolucao-neodarwinismo-fatores",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 19.8,
+        "media_palavras_sentenca": 19.4,
+        "enunciado_medio_chars": 267.3,
+        "enunciado_max_chars": 488,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 94.4,
+        "alternativa_max_chars": 190,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 19.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c53-obj1-evidencias-evolucao-homologia-analogia-fosseis-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-53-evidencias-evolucao-homologia-analogia-fosseis\\ebooks\\em-bio-c53-obj1-evidencias-evolucao-homologia-analogia-fosseis-exercicios.md",
+      "capitulo": 53,
+      "slug": "evidencias-evolucao-homologia-analogia-fosseis",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 20.8,
+        "media_palavras_sentenca": 20.3,
+        "enunciado_medio_chars": 257.4,
+        "enunciado_max_chars": 467,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 95.2,
+        "alternativa_max_chars": 212,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 20.8 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c54-obj1-genetica-populacoes-equilibrio-hardy-weinberg-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-54-genetica-populacoes-equilibrio-hardy-weinberg\\ebooks\\em-bio-c54-obj1-genetica-populacoes-equilibrio-hardy-weinberg-exercicios.md",
+      "capitulo": 54,
+      "slug": "genetica-populacoes-equilibrio-hardy-weinberg",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 38.3,
+        "media_palavras_sentenca": 10.4,
+        "enunciado_medio_chars": 232.4,
+        "enunciado_max_chars": 392,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 35.7,
+        "alternativa_max_chars": 175,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 38.3 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c55-obj1-especiacao-isolamento-reprodutivo-evolucao-humana-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-55-especiacao-isolamento-reprodutivo-evolucao-humana\\ebooks\\em-bio-c55-obj1-especiacao-isolamento-reprodutivo-evolucao-humana-exercicios.md",
+      "capitulo": 55,
+      "slug": "especiacao-isolamento-reprodutivo-evolucao-humana",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 19.1,
+        "media_palavras_sentenca": 17.1,
+        "enunciado_medio_chars": 227.6,
+        "enunciado_max_chars": 480,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 72.8,
+        "alternativa_max_chars": 220,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 19.1 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c56-obj1-ecologia-conceitos-fundamentais-cadeias-teias-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-56-ecologia-conceitos-fundamentais-cadeias-teias\\ebooks\\em-bio-c56-obj1-ecologia-conceitos-fundamentais-cadeias-teias-exercicios.md",
+      "capitulo": 56,
+      "slug": "ecologia-conceitos-fundamentais-cadeias-teias",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 28.4,
+        "media_palavras_sentenca": 14.2,
+        "enunciado_medio_chars": 230.1,
+        "enunciado_max_chars": 480,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 68.9,
+        "alternativa_max_chars": 196,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 28.4 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c57-obj1-ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-57-ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo\\ebooks\\em-bio-c57-obj1-ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo-exercicios.md",
+      "capitulo": 57,
+      "slug": "ciclos-biogeoquimicos-agua-carbono-nitrogenio-oxigenio-fosforo",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 25.0,
+        "media_palavras_sentenca": 17.5,
+        "enunciado_medio_chars": 215.7,
+        "enunciado_max_chars": 467,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 80.2,
+        "alternativa_max_chars": 235,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 25.0 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c58-obj1-dinamica-populacoes-relacoes-ecologicas-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-58-dinamica-populacoes-relacoes-ecologicas\\ebooks\\em-bio-c58-obj1-dinamica-populacoes-relacoes-ecologicas-exercicios.md",
+      "capitulo": 58,
+      "slug": "dinamica-populacoes-relacoes-ecologicas",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 21.0,
+        "media_palavras_sentenca": 15.9,
+        "enunciado_medio_chars": 273.6,
+        "enunciado_max_chars": 481,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 65.9,
+        "alternativa_max_chars": 247,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 21.0 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c59-obj1-sucessao-ecologica-biomas-brasileiros-mundiais-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-59-sucessao-ecologica-biomas-brasileiros-mundiais\\ebooks\\em-bio-c59-obj1-sucessao-ecologica-biomas-brasileiros-mundiais-exercicios.md",
+      "capitulo": 59,
+      "slug": "sucessao-ecologica-biomas-brasileiros-mundiais",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 25.5,
+        "media_palavras_sentenca": 18.7,
+        "enunciado_medio_chars": 200.5,
+        "enunciado_max_chars": 473,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 2,
+        "alternativa_media_chars": 87.3,
+        "alternativa_max_chars": 223,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 25.5 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    },
+    {
+      "tipo": "exercicios",
+      "arquivo": "em-bio-c60-obj1-impactos-ambientais-crise-climatica-sustentabilidade-exercicios.md",
+      "caminho": "C:\\Users\\nepov\\Documents\\Pessoal\\Antigravity\\🚀 Educamob - DevOps e Infra\\content\\medio\\volume-unico\\biologia\\cap-60-impactos-ambientais-crise-climatica-sustentabilidade\\ebooks\\em-bio-c60-obj1-impactos-ambientais-crise-climatica-sustentabilidade-exercicios.md",
+      "capitulo": 60,
+      "slug": "impactos-ambientais-crise-climatica-sustentabilidade",
+      "score": 95,
+      "status": "OURO (Excelente / Totalmente Calibrado)",
+      "classe": "calibrado_ouro",
+      "metricas": {
+        "total_questoes": 60,
+        "total_gabaritos": 60,
+        "total_tags": 60,
+        "gabaritos_freq": {
+          "A": 12,
+          "B": 12,
+          "C": 12,
+          "D": 12,
+          "E": 12
+        },
+        "max_streak": 1,
+        "streak_letra": "",
+        "etapas_resolucao": 20,
+        "flesch_score": 26.2,
+        "media_palavras_sentenca": 17.3,
+        "enunciado_medio_chars": 207.2,
+        "enunciado_max_chars": 482,
+        "enunciados_longos_gt700": 0,
+        "enunciados_curtos_lt50": 0,
+        "alternativa_media_chars": 88.1,
+        "alternativa_max_chars": 235,
+        "alternativas_longas_gt250": 0
+      },
+      "desvios": {
+        "pedantismo_termos": [],
+        "pedantismo_total": 0,
+        "medicina_termos": [],
+        "medicina_total": 0,
+        "cifrao_r_cifrao": 0
+      },
+      "alertas": [
+        "LEGIBILIDADE BAIXA: Índice Flesch = 26.2 (texto excessivamente árido/denso para Ensino Médio)."
+      ]
+    }
+  ]
+}

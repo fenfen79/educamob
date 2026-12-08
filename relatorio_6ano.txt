@@ -1,0 +1,354 @@
+==================== ef06ma01-ef06ma02-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 22 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 0 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 5 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  4. Pareamento Teórico Quebrado: O e-book fonte 'ef06ma03.md' não foi encontrado no disco.
+  5. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 658 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 534 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 427 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 615 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 534 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 471 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 568 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 490 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 654 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 695 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 523 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 572 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 518 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 513 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 676 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 797 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma04-ef06ma05-ef06ma06-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 20 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 19 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 1 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 4 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  5. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 436 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 424 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Violação de Pareamento Teórico (Mundo Fechado): A Questão 42 cobra a entidade/modelo 'ciclo de Beta', mas esse conceito NÃO foi ensinado no e-book base 'content/fundamental-2/6-ano/matematica\cap-03-divisibilidade-primos\ebooks\ef06ma04-ef06ma05-ef06ma06.md'. Exercícios devem derivar estritamente da teoria ensinada.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 423 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 543 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 478 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 452 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 522 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 512 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 504 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 528 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 584 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 487 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 449 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 499 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 451 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 487 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 708 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma07-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 24 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 17 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (D) possui 4 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 0 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 5 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 38 possui 538 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 39 possui 501 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 40 possui 469 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 544 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 646 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 586 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 458 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 539 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 461 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 425 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 558 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 525 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 623 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 539 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 475 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 497 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 481 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  23. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 575 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  24. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 460 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  25. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 796 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma11-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (A) possui 19 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 23 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (D) possui 4 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 1 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 497 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 423 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 479 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 471 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 581 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 433 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 534 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 502 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 581 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 556 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 537 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 604 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 522 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 662 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 779 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 797 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 542 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma12-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (A) possui 20 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 18 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 17 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (D) possui 5 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 0 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  6. Repetição Viciada de Gabarito: A alternativa (A) repetiu-se 10 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 546 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 624 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 613 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 669 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 644 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 667 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 672 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 782 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 868 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 944 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 1058 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 1120 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 1473 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 1596 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 1090 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 1055 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  23. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 840 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  24. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 788 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  25. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 845 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  26. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 808 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma13-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 22 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 22 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (D) possui 6 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 2 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Repetição Viciada de Gabarito: A alternativa (B) repetiu-se 4 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 450 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 436 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 425 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 494 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 506 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 528 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 462 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 625 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 662 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 816 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Alternativa Longa): A Questão 59 tem uma alternativa com 422 caracteres (limite máximo: 210).
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 1074 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma15-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (A) possui 5 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 18 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (D) possui 18 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 5 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 4 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 40 possui 460 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 540 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 494 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 583 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 596 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 589 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 628 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 643 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 995 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 1307 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 1482 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 1798 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 457 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 610 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 1343 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 439 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 1270 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  23. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 1627 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma16-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 23 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 20 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (D) possui 6 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 2 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Inadequação de Faixa Etária (Enunciado Longo): A Questão 40 possui 506 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 492 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 592 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 707 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 507 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 624 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 619 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 618 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 700 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 645 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 571 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 593 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 508 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 674 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 654 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 760 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 659 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 618 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  23. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 699 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  24. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 686 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  25. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 614 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma17-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (A) possui 1 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 20 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 26 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 2 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 4 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 525 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 601 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 648 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 666 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 667 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 702 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 834 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 880 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 1034 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 1353 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 1542 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 2656 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 2025 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 3983 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 4542 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 2608 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Alternativa Longa): A Questão 56 tem uma alternativa com 533 caracteres (limite máximo: 210).
+  23. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 3183 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  24. Inadequação de Faixa Etária (Alternativa Longa): A Questão 57 tem uma alternativa com 319 caracteres (limite máximo: 210).
+  25. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 2082 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  26. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 2413 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  27. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 2824 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma18-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (A) possui 2 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 27 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 7 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 5 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  5. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 494 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 543 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 543 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 480 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 500 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 484 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 469 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 510 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 515 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 449 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 543 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 487 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 493 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 665 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 509 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Alternativa Longa): A Questão 58 tem uma alternativa com 231 caracteres (limite máximo: 210).
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 522 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 714 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma21-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 24 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 2 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 4 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  4. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 456 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  5. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 442 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 425 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 429 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 517 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 421 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 530 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 564 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 531 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 500 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 481 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 883 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 740 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 788 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 1148 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+
+==================== ef06ma22-ef06ma23-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (A) possui 3 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 18 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 31 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 0 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Repetição Viciada de Gabarito: A alternativa (C) repetiu-se 4 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  6. Inadequação de Faixa Etária (Alternativa Longa): A Questão 34 tem uma alternativa com 226 caracteres (limite máximo: 210).
+  7. Inadequação de Faixa Etária (Alternativa Longa): A Questão 39 tem uma alternativa com 321 caracteres (limite máximo: 210).
+  8. Inadequação de Faixa Etária (Alternativa Longa): A Questão 40 tem uma alternativa com 316 caracteres (limite máximo: 210).
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 438 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 43 possui 447 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 547 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 484 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 46 possui 645 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 664 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Alternativa Longa): A Questão 47 tem uma alternativa com 295 caracteres (limite máximo: 210).
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 1006 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Alternativa Longa): A Questão 48 tem uma alternativa com 222 caracteres (limite máximo: 210).
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 976 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Alternativa Longa): A Questão 49 tem uma alternativa com 372 caracteres (limite máximo: 210).
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 843 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Alternativa Longa): A Questão 50 tem uma alternativa com 217 caracteres (limite máximo: 210).
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 51 possui 833 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  23. Inadequação de Faixa Etária (Alternativa Longa): A Questão 51 tem uma alternativa com 319 caracteres (limite máximo: 210).
+  24. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 673 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  25. Inadequação de Faixa Etária (Alternativa Longa): A Questão 52 tem uma alternativa com 271 caracteres (limite máximo: 210).
+  26. Inadequação de Faixa Etária (Alternativa Longa): A Questão 54 tem uma alternativa com 224 caracteres (limite máximo: 210).
+  27. Inadequação de Faixa Etária (Alternativa Longa): A Questão 55 tem uma alternativa com 255 caracteres (limite máximo: 210).
+  28. Inadequação de Faixa Etária (Alternativa Longa): A Questão 56 tem uma alternativa com 334 caracteres (limite máximo: 210).
+  29. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 478 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  30. Inadequação de Faixa Etária (Alternativa Longa): A Questão 57 tem uma alternativa com 267 caracteres (limite máximo: 210).
+  31. Inadequação de Faixa Etária (Alternativa Longa): A Questão 58 tem uma alternativa com 428 caracteres (limite máximo: 210).
+  32. Inadequação de Faixa Etária (Alternativa Longa): A Questão 59 tem uma alternativa com 351 caracteres (limite máximo: 210).
+  33. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 778 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  34. Inadequação de Faixa Etária (Alternativa Longa): A Questão 60 tem uma alternativa com 241 caracteres (limite máximo: 210).
+
+==================== ef06ma31-ma32-exercicios.md ====================
+[BLOQUEIO SISTÊMICO] O arquivo foi rejeitado por falhar nas seguintes regras da Educamob:
+  1. Desbalanceamento Crítico de Gabarito: A alternativa (B) possui 25 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  2. Desbalanceamento Crítico de Gabarito: A alternativa (C) possui 21 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  3. Desbalanceamento Crítico de Gabarito: A alternativa (D) possui 5 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  4. Desbalanceamento Crítico de Gabarito: A alternativa (E) possui 0 respostas corretas (esperado: equilibrado em ~12 por letra, tolerância de 8 a 16). Elimine vícios de resposta.
+  5. Repetição Viciada de Gabarito: A alternativa (B) repetiu-se 4 vezes consecutivas (o limite máximo permitido é 3 repetições consecutivas).
+  6. Inadequação de Faixa Etária (Enunciado Longo): A Questão 22 possui 465 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  7. Inadequação de Faixa Etária (Enunciado Longo): A Questão 29 possui 586 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  8. Inadequação de Faixa Etária (Enunciado Longo): A Questão 33 possui 441 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  9. Inadequação de Faixa Etária (Enunciado Longo): A Questão 34 possui 453 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  10. Inadequação de Faixa Etária (Enunciado Longo): A Questão 35 possui 444 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  11. Inadequação de Faixa Etária (Alternativa Longa): A Questão 36 tem uma alternativa com 219 caracteres (limite máximo: 210).
+  12. Inadequação de Faixa Etária (Enunciado Longo): A Questão 37 possui 467 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  13. Inadequação de Faixa Etária (Enunciado Longo): A Questão 38 possui 496 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  14. Inadequação de Faixa Etária (Enunciado Longo): A Questão 39 possui 592 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  15. Inadequação de Faixa Etária (Alternativa Longa): A Questão 39 tem uma alternativa com 239 caracteres (limite máximo: 210).
+  16. Inadequação de Faixa Etária (Enunciado Longo): A Questão 40 possui 811 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  17. Inadequação de Faixa Etária (Alternativa Longa): A Questão 40 tem uma alternativa com 230 caracteres (limite máximo: 210).
+  18. Inadequação de Faixa Etária (Enunciado Longo): A Questão 41 possui 549 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  19. Inadequação de Faixa Etária (Enunciado Longo): A Questão 42 possui 644 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  20. Inadequação de Faixa Etária (Enunciado Longo): A Questão 44 possui 508 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  21. Inadequação de Faixa Etária (Enunciado Longo): A Questão 45 possui 505 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  22. Inadequação de Faixa Etária (Enunciado Longo): A Questão 47 possui 425 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  23. Inadequação de Faixa Etária (Enunciado Longo): A Questão 48 possui 518 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  24. Inadequação de Faixa Etária (Enunciado Longo): A Questão 49 possui 460 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  25. Inadequação de Faixa Etária (Enunciado Longo): A Questão 50 possui 483 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  26. Inadequação de Faixa Etária (Enunciado Longo): A Questão 52 possui 476 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  27. Inadequação de Faixa Etária (Enunciado Longo): A Questão 53 possui 460 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  28. Inadequação de Faixa Etária (Enunciado Longo): A Questão 54 possui 472 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  29. Inadequação de Faixa Etária (Alternativa Longa): A Questão 54 tem uma alternativa com 214 caracteres (limite máximo: 210).
+  30. Inadequação de Faixa Etária (Enunciado Longo): A Questão 55 possui 492 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  31. Inadequação de Faixa Etária (Enunciado Longo): A Questão 56 possui 495 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  32. Inadequação de Faixa Etária (Enunciado Longo): A Questão 57 possui 512 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  33. Inadequação de Faixa Etária (Enunciado Longo): A Questão 58 possui 467 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  34. Inadequação de Faixa Etária (Enunciado Longo): A Questão 59 possui 574 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+  35. Inadequação de Faixa Etária (Enunciado Longo): A Questão 60 possui 585 caracteres (limite máximo para esta série: 420). Use linguagem direta e adequada à idade.
+

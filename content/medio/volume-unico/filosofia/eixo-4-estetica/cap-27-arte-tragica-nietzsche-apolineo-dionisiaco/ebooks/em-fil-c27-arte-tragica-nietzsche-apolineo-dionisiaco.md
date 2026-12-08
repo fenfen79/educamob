@@ -49,7 +49,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 27: A Arte Trágica em Nietzsche: Apolíneo e Dionisíaco
+# A Arte Trágica em Nietzsche: Apolíneo e Dionisíaco
 
 A historiografia do Iluminismo e do Classicismo europeu (encabeçada por historiadores da arte como Johann Joachim Winckelmann e poetas como Johann Wolfgang von Goethe) consagrou uma imagem solar, plácida e idealizada da Grécia Antiga. Ensinava-se nas universidades que o espírito helênico se caracterizava pela "nobre simplicidade e serena grandeza", um povo equilibrado, racional e harmonioso que vivia banhado pela claridade límpida do Mediterrâneo, criando estátuas de mármore branco impecáveis e templos de proporções matemáticas perfeitas.
 

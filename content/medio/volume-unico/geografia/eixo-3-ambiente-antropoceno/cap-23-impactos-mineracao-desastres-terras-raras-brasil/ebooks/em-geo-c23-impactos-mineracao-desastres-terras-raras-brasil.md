@@ -18,7 +18,7 @@ fonte_bibliografica: [
 ]
 ---
 
-# Capítulo 23: Impactos da Mineração, Desastres Ambientais e Terras Raras no Brasil
+# Impactos da Mineração, Desastres Ambientais e Terras Raras no Brasil
 
 ## Conceitos Fundamentais e Aprofundamento Teórico
 

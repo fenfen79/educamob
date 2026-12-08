@@ -50,7 +50,7 @@ fonte_bibliografica:
   - "BRASIL. Ministério da Educação. Base Nacional Comum Curricular: Ensino Médio. Brasília: MEC, 2018."
 ---
 
-# Capítulo 21: Poder, Disciplina e Biopolítica: Foucault e Agamben
+# Poder, Disciplina e Biopolítica: Foucault e Agamben
 
 A teoria política clássica acostumou a filosofia a pensar o poder sob o prisma da soberania jurídica: o poder concebido como um atributo concentrado no topo do Estado (o monarca, o presidente ou a assembleia legislativa), exercido de cima para baixo através da promulgação de leis formais e do monopólio da coerção armada. Na segunda metade do século XX e nas primeiras décadas do século XXI, essa concepção revelou-se insuficiente para explicar os mecanismos refinados de vigilância, adestramento e controle que operam no tecido invisível da vida cotidiana moderna.
 

@@ -810,7 +810,7 @@ e) 6 kg de feno e 4 kg de farelo de soja
 ## Gabaritos e Resoluções (Intermediário)
 
 **Questão 21**
-**Gabarito:** c
+**Gabarito:** E
 **Resolução:**
 O sistema está apresentado na forma escalonada triangular superior:
 1. Da terceira equação: $2z = 6 \implies z = \frac{6}{2} = 3$ toneladas.
@@ -1150,7 +1150,7 @@ $3p = 8 - 2 \implies 3p = 6 \implies p = 2$.
 Logo, o parâmetro $p$ deve ser igual a 2. A alternativa correta é a letra a.
 
 **Questão 40**
-**Gabarito:** e
+**Gabarito:** E
 **Resolução:**
 A região factível é ilimitada superiormente no primeiro quadrante ($x \ge 0, y \ge 0$), delimitada pelas retas $r_1: x + 2y = 14$ e $r_2: 2x + y = 16$.
 Determinando os vértices da fronteira:
