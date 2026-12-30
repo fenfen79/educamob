@@ -3,7 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
   <title>Login - Educamob Escola Digital</title>
+
+  <!-- EDUCAMOB_EVOLUCAO_CONFIG_START -->
+  <script src="../../shared/js/evolucao-config.js?v=1798640185946"></script>
+  <!-- EDUCAMOB_EVOLUCAO_CONFIG_END -->
+  <script>
+    if (window.EDUCAMOB_EVOLUCAO_CONFIG && window.EDUCAMOB_EVOLUCAO_CONFIG.ativo === true) {
+      document.documentElement.classList.add('evolucao-ativa');
+    }
+  </script>
   
   <!-- Design System Base -->
   <link rel="stylesheet" href="../../shared/css/design-system.css">
@@ -169,6 +181,169 @@
     @keyframes spin {
       to { transform: rotate(360deg); }
     }
+
+    @keyframes pulseDot {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.35); opacity: 0.55; }
+    }
+
+    /* --- Modo Evolução Programada 2027 --- */
+    html.evolucao-ativa #login-forms-wrapper {
+      display: none !important;
+    }
+
+    html.evolucao-ativa #evolucao-view {
+      display: block !important;
+    }
+
+    html.evolucao-ativa .login-container {
+      max-width: 390px;
+      padding: 20px 26px 22px;
+      overflow: hidden;
+    }
+
+    html.evolucao-ativa .login-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, #ff6b00 0%, #ff8c00 100%);
+    }
+
+    html.evolucao-ativa .logo {
+      margin-bottom: 0;
+    }
+
+    html.evolucao-ativa .logo img {
+      width: 170px;
+      margin: -22px auto -16px auto;
+    }
+
+    @media (max-width: 480px) {
+      html.evolucao-ativa .login-container {
+        max-width: 340px;
+        padding: 18px 20px 20px;
+      }
+      html.evolucao-ativa .logo img {
+        width: 142px;
+        margin: -18px auto -12px auto;
+      }
+    }
+
+    .evolucao-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #d95800;
+      margin-bottom: 6px;
+    }
+
+    .evolucao-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #ff6b00;
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+
+    .evolucao-title {
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+      color: #111111;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 0;
+    }
+
+    .evolucao-year-chip {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2px 10px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #ff6b00 0%, #ff8c00 100%);
+      color: #ffffff;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      line-height: 1.25;
+      box-shadow: 0 4px 14px rgba(255, 107, 0, 0.35);
+    }
+
+    @media (max-width: 480px) {
+      .evolucao-title {
+        font-size: 21px;
+        gap: 6px;
+      }
+      .evolucao-year-chip {
+        font-size: 19px;
+        padding: 2px 9px;
+      }
+    }
+
+    .evolucao-divider {
+      width: 48px;
+      height: 3px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #ff6b00 0%, #ff8c00 100%);
+      margin: 12px auto 14px auto;
+    }
+
+    .evolucao-message {
+      font-size: 14px;
+      color: #4a4a4a;
+      line-height: 1.6;
+      margin: 0 0 14px 0;
+    }
+
+    .evolucao-info-box {
+      background: #fff7f0;
+      border: 1px solid rgba(255, 107, 0, 0.22);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      text-align: left;
+      margin-bottom: 12px;
+    }
+
+    .evolucao-info-box svg {
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .evolucao-info-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin: 0 0 2px 0;
+      line-height: 1.35;
+    }
+
+    .evolucao-info-sub {
+      font-size: 12px;
+      color: #5c5c5c;
+      margin: 0;
+      line-height: 1.45;
+    }
+
+    .evolucao-footer {
+      font-size: 12px;
+      color: #7a7a7a;
+      margin: 0;
+    }
   </style>
 </head>
 <body>
@@ -178,6 +353,42 @@
       <img src="../../shared/assets/BASE-V1-cropped.png" alt="Educamob BASE">
     </div>
     
+    <div id="evolucao-view" style="display: none;" role="status" aria-live="polite">
+      <div>
+        <span class="evolucao-eyebrow">
+          <span class="evolucao-dot" aria-hidden="true"></span>
+          <span id="evolucao-eyebrow-text">Atualização em andamento</span>
+        </span>
+      </div>
+
+      <h1 class="evolucao-title">
+        <span id="evolucao-titulo-text">Evolução Programada</span>
+        <span id="evolucao-ano-text" class="evolucao-year-chip">2027</span>
+      </h1>
+
+      <div class="evolucao-divider" aria-hidden="true"></div>
+
+      <p id="evolucao-mensagem-text" class="evolucao-message">
+        A Mob.me está passando por uma grande atualização de início de ano para deixar seus estudos ainda melhores em 2027.
+      </p>
+
+      <div class="evolucao-info-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ff6b00" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          <path d="m9 12 2 2 4-4"></path>
+        </svg>
+        <div>
+          <p id="evolucao-destaque-titulo" class="evolucao-info-title">Em breve estaremos de volta!</p>
+          <p id="evolucao-destaque-subtitulo" class="evolucao-info-sub">Seu acesso, histórico e progresso continuam 100% salvos.</p>
+        </div>
+      </div>
+
+      <p id="evolucao-rodape-text" class="evolucao-footer">
+        Equipe Educamob · Feliz 2027!
+      </p>
+    </div>
+
+    <div id="login-forms-wrapper">
     <div id="error-message" class="error-box"></div>
 
     <form id="login-form">
@@ -223,6 +434,7 @@
         <span id="btn-reset-text">Salvar e Entrar</span>
       </button>
     </form>
+    </div>
   </div>
 
   <!-- Supabase SDK (Carregado via CDN) -->
@@ -230,8 +442,11 @@
   
   <!-- Configuração e Cliente -->
   <script src="../../shared/js/supabase-client.js"></script>
+  <!-- EDUCAMOB_EVOLUCAO_GUARD_START -->
+  <script src="../../shared/js/evolucao-guard.js?v=1798640185946"></script>
+  <!-- EDUCAMOB_EVOLUCAO_GUARD_END -->
   <!-- Lógica da Tela de Login -->
   <!-- Cache buster for new mobme redirect -->
-  <script src="login.js?v=2"></script>
+  <script src="login.js?v=1798640185946"></script>
 </body>
 </html>

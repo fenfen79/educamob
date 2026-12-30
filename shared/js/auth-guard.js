@@ -16,6 +16,47 @@
         return;
     }
 
+    // Verifica Modo Evolução Programada antes de liberar a rota
+    let evolucaoAtiva = Boolean(
+        window.EDUCAMOB_EVOLUCAO_CONFIG && window.EDUCAMOB_EVOLUCAO_CONFIG.ativo === true
+    );
+    if (!evolucaoAtiva) {
+        try {
+            const statusRes = await fetch(`../../shared/js/evolucao-status.json?t=${Date.now()}`, {
+                cache: 'no-store',
+                headers: { 'Cache-Control': 'no-cache' }
+            });
+            if (statusRes.ok) {
+                const statusData = await statusRes.json();
+                if (statusData && statusData.ativo === true) {
+                    evolucaoAtiva = true;
+                }
+            }
+        } catch (e) {
+            // Silencioso caso o arquivo não exista em ambiente local
+        }
+    }
+
+    if (evolucaoAtiva) {
+        try {
+            const keysToRemove = [];
+            for (let i = 0; i < localStorage.length; i++) {
+                const k = localStorage.key(i);
+                if (k && (k.startsWith('sb-') || k.includes('supabase.auth.token'))) {
+                    keysToRemove.push(k);
+                }
+            }
+            keysToRemove.forEach((k) => localStorage.removeItem(k));
+        } catch (e) {}
+
+        try {
+            await window.supabaseClient.auth.signOut();
+        } catch (e) {}
+
+        window.location.replace('../login/index.html');
+        return;
+    }
+
     const { data, error } = await window.supabaseClient.auth.getSession();
     
     if (error || !data.session) {

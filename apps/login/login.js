@@ -18,6 +18,37 @@ document.addEventListener('DOMContentLoaded', () => {
     const forgotPasswordLink = document.getElementById('forgot-password-link');
     const backToLoginLink = document.getElementById('back-to-login');
 
+    // Modo Evolução Programada 2027: bloqueia login e desconecta sessões ativas
+    const evolucaoConfig = window.EDUCAMOB_EVOLUCAO_CONFIG;
+    if (evolucaoConfig && evolucaoConfig.ativo === true) {
+        document.documentElement.classList.add('evolucao-ativa');
+
+        const setText = (id, val) => {
+            const el = document.getElementById(id);
+            if (el && typeof val === 'string') el.textContent = val;
+        };
+        setText('evolucao-eyebrow-text', evolucaoConfig.eyebrow);
+        setText('evolucao-titulo-text', evolucaoConfig.titulo);
+        setText('evolucao-ano-text', evolucaoConfig.ano);
+        setText('evolucao-mensagem-text', evolucaoConfig.mensagem);
+        setText('evolucao-destaque-titulo', evolucaoConfig.destaqueTitulo);
+        setText('evolucao-destaque-subtitulo', evolucaoConfig.destaqueSubtitulo);
+        setText('evolucao-rodape-text', evolucaoConfig.rodape);
+
+        [emailInput, passwordInput, recoveryEmailInput, newPasswordInput, btnSubmit, btnRecoverySubmit, btnResetSubmit].forEach((el) => {
+            if (el) el.disabled = true;
+        });
+
+        [loginForm, recoveryForm, resetPasswordForm].forEach((form) => {
+            if (form) form.addEventListener('submit', (e) => e.preventDefault());
+        });
+
+        if (window.EducamobEvolucao && typeof window.EducamobEvolucao.forceLogout === 'function') {
+            window.EducamobEvolucao.forceLogout(null);
+        }
+        return;
+    }
+
     // Se as chaves do Supabase não foram configuradas
     if (SUPABASE_URL.includes('COLE_AQUI')) {
         showError("⚠️ Sistema em Manutenção. O banco de dados (Supabase) ainda não foi conectado. Insira as chaves no código.");
